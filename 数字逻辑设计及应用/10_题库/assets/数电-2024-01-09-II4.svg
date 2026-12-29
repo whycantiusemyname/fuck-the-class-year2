@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="114" viewBox="0 0 824 114" role="img"><title>II.4 · XOR gate symbols</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<text x="22" y="64.5" stroke="none" font-size="22" fill="#076997" text-anchor="middle" font-weight="700">A</text>
+<path d="M46 44 90 44" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="77" cy="44" r="5" fill="white" stroke="#18314c"/>
+<path d="M46 70 90 70" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="77" cy="70" r="5" fill="white" stroke="#18314c"/>
+<path d="M84 33 Q127 29 148 57 Q127 85 84 81 Q102 57 84 33Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M76 33 q18 24 0 48" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M148 57 184 57" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="153" cy="57" r="5" fill="white" stroke="#18314c"/>
+<text x="224" y="64.5" stroke="none" font-size="22" fill="#076997" text-anchor="middle" font-weight="700">B</text>
+<path d="M248 44 292 44" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="279" cy="44" r="5" fill="white" stroke="#18314c"/>
+<path d="M248 70 292 70" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M286 33 Q329 29 350 57 Q329 85 286 81 Q304 57 286 33Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M278 33 q18 24 0 48" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M350 57 386 57" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="355" cy="57" r="5" fill="white" stroke="#18314c"/>
+<text x="426" y="64.5" stroke="none" font-size="22" fill="#076997" text-anchor="middle" font-weight="700">C</text>
+<path d="M450 44 494 44" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M450 70 494 70" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="481" cy="70" r="5" fill="white" stroke="#18314c"/>
+<path d="M488 33 Q531 29 552 57 Q531 85 488 81 Q506 57 488 33Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M480 33 q18 24 0 48" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M552 57 588 57" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="557" cy="57" r="5" fill="white" stroke="#18314c"/>
+<text x="628" y="64.5" stroke="none" font-size="22" fill="#076997" text-anchor="middle" font-weight="700">D</text>
+<path d="M652 44 696 44" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="683" cy="44" r="5" fill="white" stroke="#18314c"/>
+<path d="M652 70 696 70" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="683" cy="70" r="5" fill="white" stroke="#18314c"/>
+<path d="M690 33 Q733 29 754 57 Q733 85 690 81 Q708 57 690 33Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M682 33 q18 24 0 48" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M754 57 790 57" stroke="#18314c" stroke-width="2" fill="none"/>
+</g></svg>

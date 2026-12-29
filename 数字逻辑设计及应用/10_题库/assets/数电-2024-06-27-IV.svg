@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="257" viewBox="0 0 894 257" role="img"><title>IV · Three clocked D flip-flops</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<rect x="100" y="81" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="145" y="69.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 0</text>
+<text x="110" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="180" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="180" y="145.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M100 129 110 139 100 149" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="116" y="143.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="195" cy="140" r="5" fill="white" stroke="#18314c"/>
+<path d="M100 139 80 139 80 213" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="80" cy="213" r="3" fill="#18314c" stroke="#18314c"/>
+<text x="217" y="87.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">Q0</text>
+<rect x="310" y="81" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="355" y="69.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 1</text>
+<text x="320" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="390" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="390" y="145.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M310 129 320 139 310 149" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="326" y="143.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="405" cy="140" r="5" fill="white" stroke="#18314c"/>
+<path d="M310 139 290 139 290 213" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="290" cy="213" r="3" fill="#18314c" stroke="#18314c"/>
+<text x="427" y="87.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">Q1</text>
+<rect x="520" y="81" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="565" y="69.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 2</text>
+<text x="530" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="600" y="105.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="600" y="145.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M520 129 530 139 520 149" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="536" y="143.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="615" cy="140" r="5" fill="white" stroke="#18314c"/>
+<path d="M520 139 500 139 500 213" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="500" cy="213" r="3" fill="#18314c" stroke="#18314c"/>
+<text x="637" y="87.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">Q2</text>
+<path d="M100 100 69 100" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="62" y="105.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">A</text>
+<path d="M190 100 310 100" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M400 100 520 100" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M43 213 500 213" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="38" y="217.8" stroke="none" font-size="14" fill="#076997" text-anchor="end" font-weight="700">CLK</text>
+<path d="M737 33 h36 a24 24 0 0 1 0 48 h-36Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M797 57 828 57" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="835" y="62.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Z</text>
+<path d="M410 140 472 140 472 44 737 44" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M610 100 677 100 677 70 737 70" stroke="#18314c" stroke-width="2" fill="none"/>
+</g></svg>

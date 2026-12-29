@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="518" viewBox="0 0 842 518" role="img"><title>III · D flip-flops, module m and state diagram</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<rect x="100" y="70" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="145" y="58.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 0</text>
+<text x="110" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="180" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="180" y="134.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M100 118 110 128 100 138" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="116" y="132.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="195" cy="129" r="5" fill="white" stroke="#18314c"/>
+<path d="M100 89 69 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="62" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">X</text>
+<path d="M190 89 221 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="228" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q0</text>
+<path d="M100 128 84 128 84 187" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="84" cy="187" r="3" fill="#18314c" stroke="#18314c"/>
+<rect x="309" y="70" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="354" y="58.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 1</text>
+<text x="319" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="389" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="389" y="134.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M309 118 319 128 309 138" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="325" y="132.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="404" cy="129" r="5" fill="white" stroke="#18314c"/>
+<path d="M309 89 278 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="271" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Y</text>
+<path d="M399 89 430 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="437" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q1</text>
+<path d="M309 128 293 128 293 187" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="293" cy="187" r="3" fill="#18314c" stroke="#18314c"/>
+<rect x="515" y="70" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="560" y="58.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 2</text>
+<text x="525" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="595" y="94.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="595" y="134.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M515 118 525 128 515 138" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="531" y="132.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="610" cy="129" r="5" fill="white" stroke="#18314c"/>
+<path d="M515 89 484 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="477" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Z</text>
+<path d="M605 89 636 89" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="643" y="94.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q2</text>
+<path d="M515 128 499 128 499 187" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="499" cy="187" r="3" fill="#18314c" stroke="#18314c"/>
+<path d="M68 187 499 187" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="58" y="192.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">CLK</text>
+<rect x="726" y="42" width="84" height="143" fill="#edf7fb" rx="2"/>
+<text x="768" y="28.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">Module m</text>
+<text x="739" y="79.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">A</text>
+<text x="797" y="79.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">X</text>
+<path d="M726 74 711 74" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="704" y="79.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q0</text>
+<path d="M810 74 825 74" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="739" y="119.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">B</text>
+<text x="797" y="119.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Y</text>
+<path d="M726 114 711 114" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="704" y="119.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q1</text>
+<path d="M810 114 825 114" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="739" y="159.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">C</text>
+<text x="797" y="159.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Z</text>
+<path d="M726 154 711 154" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="704" y="159.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q2</text>
+<path d="M810 154 825 154" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M24 219 818 219" stroke="#abc5d5" stroke-width="1" fill="none"/>
+<text x="55" y="263.8" stroke="none" font-size="17" fill="#087e76" text-anchor="start" font-weight="700">Q2 Q1 Q0</text>
+<circle cx="132" cy="316" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="132" y="321.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">000</text>
+<circle cx="316" cy="316" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="316" y="321.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">001</text>
+<circle cx="500" cy="316" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="500" y="321.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">010</text>
+<circle cx="684" cy="316" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="684" y="321.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">101</text>
+<circle cx="684" cy="409" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="684" y="414.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">011</text>
+<circle cx="500" cy="409" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="500" y="414.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">110</text>
+<circle cx="316" cy="409" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="316" y="414.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">100</text>
+<circle cx="500" cy="485" r="29" fill="#edf7fb" stroke="#18314c"/>
+<text x="500" y="490.8" stroke="none" font-size="17" fill="#18314c" text-anchor="middle" font-weight="700">111</text>
+<path d="M162 316 286 316" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M286 316 l-11.0 -4.0 l-0.0 8.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M346 316 470 316" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M470 316 l-11.0 -4.0 l-0.0 8.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M530 316 654 316" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M654 316 l-11.0 -4.0 l-0.0 8.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M684 346 684 379" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M684 379 l4.0 -11.0 l-8.0 0.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M654 409 530 409" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M530 409 l11.0 4.0 l-0.0 -8.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M470 409 346 409" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M346 409 l11.0 4.0 l-0.0 -8.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M316 379 316 346" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M316 346 l-4.0 11.0 l8.0 0.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+<path d="M500 455 500 439" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M500 439 l-4.0 11.0 l8.0 0.0 Z" stroke="#18314c" stroke-width="2" fill="#18314c"/>
+</g></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="442" viewBox="0 0 570 442" role="img"><title>74×163 · Fixed inputs</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<rect x="220" y="54" width="160" height="348" fill="#edf7fb" rx="2"/>
+<text x="300" y="41.8" stroke="none" font-size="20" fill="#18314c" text-anchor="middle" font-weight="700">74×163</text>
+<path d="M220 74 231 83 220 92" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="236" y="88.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="215" cy="119" r="5" fill="white" stroke="#18314c"/>
+<text x="236" y="124.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">CLR</text>
+<circle cx="215" cy="155" r="5" fill="white" stroke="#18314c"/>
+<text x="236" y="160.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">LD</text>
+<text x="236" y="196.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">ENP</text>
+<text x="236" y="232.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">ENT</text>
+<text x="236" y="268.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">A</text>
+<text x="236" y="304.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">B</text>
+<text x="236" y="340.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">C</text>
+<text x="236" y="376.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="365" y="233.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">QA</text>
+<text x="365" y="269.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">QB</text>
+<text x="365" y="305.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">QC</text>
+<text x="365" y="341.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">QD</text>
+<text x="365" y="377.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">RCO</text>
+<path d="M220 83 175 83" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M210 119 175 119" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M210 155 175 155" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 191 175 191" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 227 175 227" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 263 121 263" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="121" cy="263" r="3" fill="#18314c" stroke="#18314c"/>
+<path d="M380 228 430 228" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 299 121 299" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="121" cy="299" r="3" fill="#18314c" stroke="#18314c"/>
+<path d="M380 264 430 264" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 335 62 335" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M380 300 430 300" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M220 371 121 371" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="121" cy="371" r="3" fill="#18314c" stroke="#18314c"/>
+<path d="M380 336 430 336" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M380 372 413 372" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M121 263 121 371" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M121 263 121 222 91 222" stroke="#18314c" stroke-width="2" fill="none"/>
+<rect x="56" y="214" width="35" height="16" fill="#edf7fb" rx="2"/>
+<path d="M56 222 35 222 35 173" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M20 173 50 173" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="35" y="164.8" stroke="none" font-size="17" fill="#087e76" text-anchor="middle" font-weight="400">VCC</text>
+<path d="M62 335 62 372" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M49 372 h26 l-13 14 Z" stroke="#18314c" stroke-width="2" fill="none"/>
+</g></svg>

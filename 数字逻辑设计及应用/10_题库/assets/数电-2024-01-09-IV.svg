@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="326" viewBox="0 0 864 326" role="img"><title>IV · Synchronous state machine</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<path d="M109 82 Q152 78 173 106 Q152 134 109 130 Q127 106 109 82Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M101 82 q18 24 0 48" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M107 93 76 93" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="69" y="98.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q0</text>
+<path d="M107 119 76 119" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="69" y="124.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q1</text>
+<path d="M220 49 h36 a24 24 0 0 1 0 48 h-36Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M220 60 189 60" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="182" y="65.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">A</text>
+<path d="M173 106 194 106 194 86 220 86" stroke="#18314c" stroke-width="2" fill="none"/>
+<rect x="324" y="54" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="369" y="42.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 1</text>
+<text x="334" y="78.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="404" y="78.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="404" y="118.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M324 102 334 112 324 122" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="340" y="116.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="419" cy="113" r="5" fill="white" stroke="#18314c"/>
+<path d="M280 73 324 73" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="302" y="59.8" stroke="none" font-size="14" fill="#18314c" text-anchor="middle" font-weight="400">D1</text>
+<path d="M414 73 445 73" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="452" y="78.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q1</text>
+<path d="M324 112 255 112 255 282" stroke="#18314c" stroke-width="2" fill="none"/>
+<circle cx="255" cy="282" r="3" fill="#18314c" stroke="#18314c"/>
+<path d="M350 166 L350 206 L395 186 Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<circle cx="400" cy="186" r="5" fill="white" stroke="#18314c"/>
+<path d="M350 186 319 186" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="312" y="191.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">A</text>
+<path d="M353 213 h36 a24 24 0 0 1 0 48 h-36Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M353 224 322 224" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="315" y="229.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q1</text>
+<path d="M353 250 322 250" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="315" y="255.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q0′</text>
+<path d="M490 185 Q533 181 554 209 Q533 237 490 233 Q508 209 490 185Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M405 186 450 186 450 196 497 196" stroke="#18314c" stroke-width="2" fill="none"/>
+<path d="M413 237 450 237 450 222 497 222" stroke="#18314c" stroke-width="2" fill="none"/>
+<rect x="603" y="190" width="90" height="80" fill="#edf7fb" rx="2"/>
+<text x="648" y="178.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="700">FF 0</text>
+<text x="613" y="214.8" stroke="none" font-size="17" fill="#18314c" text-anchor="start" font-weight="400">D</text>
+<text x="683" y="214.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<text x="683" y="254.8" stroke="none" font-size="17" fill="#18314c" text-anchor="end" font-weight="400">Q</text>
+<path d="M603 238 613 248 603 258" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="619" y="252.8" stroke="none" font-size="14" fill="#18314c" text-anchor="start" font-weight="400">CLK</text>
+<circle cx="698" cy="249" r="5" fill="white" stroke="#18314c"/>
+<path d="M554 209 603 209" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="577" y="196.8" stroke="none" font-size="14" fill="#18314c" text-anchor="middle" font-weight="400">D0</text>
+<path d="M693 209 724 209" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="731" y="214.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q0</text>
+<path d="M703 249 724 249" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="731" y="254.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Q0′</text>
+<path d="M603 248 583 248 583 282 220 282" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="208" y="287.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">CLK</text>
+<path d="M690 55 h36 a24 24 0 0 1 0 48 h-36Z" stroke="#18314c" stroke-width="2" fill="#edf7fb"/>
+<path d="M690 66 659 66" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="652" y="71.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q1</text>
+<path d="M690 92 659 92" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="652" y="97.8" stroke="none" font-size="17" fill="#076997" text-anchor="end" font-weight="700">Q0</text>
+<path d="M750 79 781 79" stroke="#18314c" stroke-width="2" fill="none"/>
+<text x="788" y="84.8" stroke="none" font-size="17" fill="#076997" text-anchor="start" font-weight="700">Z</text>
+</g></svg>

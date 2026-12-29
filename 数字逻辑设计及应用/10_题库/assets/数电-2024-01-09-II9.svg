@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="292" viewBox="0 0 850 292" role="img"><title>Fig. 2 · Timing diagram, 0–800 ns</title><rect width="100%" height="100%" fill="white"/><g stroke="#18314c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" font-family="Arial, sans-serif">
+<text x="32" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">Name</text>
+<text x="90" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">Value</text>
+<path d="M146 40 146 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="146" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">0</text>
+<path d="M228 40 228 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="228" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">100</text>
+<path d="M310 40 310 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="310" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">200</text>
+<path d="M392 40 392 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="392" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">300</text>
+<path d="M474 40 474 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="474" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">400</text>
+<path d="M556 40 556 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="556" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">500</text>
+<path d="M638 40 638 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="638" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">600</text>
+<path d="M720 40 720 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="720" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">700</text>
+<path d="M802 40 802 273" stroke="#bccfda" stroke-width="1" fill="none"/>
+<text x="802" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">800</text>
+<text x="828" y="28.1" stroke="none" font-size="15" fill="#18314c" text-anchor="middle" font-weight="400">ns</text>
+<text x="32" y="77.8" stroke="none" font-size="20" fill="#18314c" text-anchor="middle" font-weight="700">x</text>
+<text x="90" y="76.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="400">0</text>
+<path d="M146 87 146 87 228 87 228 55 310 55 310 87 392 87 392 55 474 55 474 87 556 87 556 55 638 55 638 87 720 87 720 55 802 55" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<path d="M802 55 802 87 822 87" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<text x="32" y="134.8" stroke="none" font-size="20" fill="#18314c" text-anchor="middle" font-weight="700">y</text>
+<text x="90" y="133.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="400">1</text>
+<path d="M146 144 146 144 228 144 228 144 310 144 310 112 392 112 392 112 474 112 474 144 556 144 556 144 638 144 638 112 720 112 720 112 802 112" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<path d="M802 112 802 144 822 144" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<text x="32" y="191.8" stroke="none" font-size="20" fill="#18314c" text-anchor="middle" font-weight="700">z</text>
+<text x="90" y="190.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="400">0</text>
+<path d="M146 201 146 201 228 201 228 201 310 201 310 201 392 201 392 201 474 201 474 169 556 169 556 169 638 169 638 169 720 169 720 169 802 169" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<path d="M802 169 802 201 822 201" stroke="#087e76" stroke-width="2.8" fill="none"/>
+<text x="32" y="248.8" stroke="none" font-size="20" fill="#18314c" text-anchor="middle" font-weight="700">f</text>
+<text x="90" y="247.8" stroke="none" font-size="17" fill="#076997" text-anchor="middle" font-weight="400">0</text>
+<path d="M146 258 146 258 228 258 228 258 310 258 310 258 392 258 392 226 474 226 474 258 556 258 556 226 638 226 638 226 720 226 720 226 802 226" stroke="#ac4918" stroke-width="2.8" fill="none"/>
+<path d="M802 226 802 258 822 258" stroke="#ac4918" stroke-width="2.8" fill="none"/>
+</g></svg>
