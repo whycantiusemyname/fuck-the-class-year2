@@ -1041,18 +1041,18 @@
   },
   {
     "path": "数值计算方法与算法/20_知识/README.md",
-    "bytes": 4725,
-    "sha256": "500252673d970de55b0c3fe6f2b440c7ff7ee0bb3f470e8c1c29b7a20e721cbc"
+    "bytes": 7814,
+    "sha256": "5ee09beaf40d087323e47ca8308ab766fa35f2c5f4db979f84092649a2ddded1"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第00章_绪论_S10启动卡.md",
-    "bytes": 1658,
-    "sha256": "2a3bff6fa02b253dda65dd4d69a700732555c9c93862db2940ccccad03b573cd"
+    "bytes": 2101,
+    "sha256": "415295f5f10b13c64a0c81d9dffe13ce2caac148caef44b36f9cd60e9f67c857"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第01章_插值_S10启动卡.md",
-    "bytes": 2144,
-    "sha256": "2a5c053132e45e17740348775b7ab13607315432193a79f4cc3032cc034e91e1"
+    "bytes": 2634,
+    "sha256": "ec77f425f6fe229ab1b1202f15f80d5ee72144f7d8ae30167702c4861c36b24c"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第02章_最小二乘拟合_S10启动卡.md",
@@ -1061,28 +1061,28 @@
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第03章_非线性方程求解_S10启动卡.md",
-    "bytes": 1704,
-    "sha256": "e6b1e47b43f6cb491d9459891cbf1c3fec15bf745dffa133fb43f8ff59f157f9"
+    "bytes": 2255,
+    "sha256": "aeaa386766f09bf0eabd4b0f55c56536e0f82dae4ea445ac64b7cfd43a6ce5a3"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第04章_线性方程组直接法_S10启动卡.md",
-    "bytes": 1993,
-    "sha256": "d84bd3a51afadfa4b5f6ee0a0e9987ef36dc366deaa650a915d17c2036f8fe27"
+    "bytes": 2728,
+    "sha256": "6343ea39cf90e1f5cc59c846c5431e5e15959fa31f97b7e225e90e71ac7660e2"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第05章_线性方程组迭代法_S10启动卡.md",
-    "bytes": 1626,
-    "sha256": "af8ec1bf6e21c49a084c6cbf5a072e6356f19557a166cf08dc643828ee3d5834"
+    "bytes": 2329,
+    "sha256": "a0989f6f26fa64defff631dfff93e72ed06bac157c1f655eb3544cc699305811"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第06章_数值积分与数值微分_S10启动卡.md",
-    "bytes": 1171,
-    "sha256": "68ba28680bae78bf2454f3137279df6f97ca3b5c99403bd414e26b434af716db"
+    "bytes": 1487,
+    "sha256": "df98f3216fa382a154aa830206cb98a5260124a0be483d85d8bb05bd4a2578ba"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第07章_常微分方程数值解_S10启动卡.md",
-    "bytes": 2670,
-    "sha256": "09c8a1888e16cb663f8a9723c47d98a591b6916fc0449d57f38cd54388911b6c"
+    "bytes": 3196,
+    "sha256": "de39662dd14b1a0508d662f511971c88d9ea889d9aaa7914406ea08fef2c3d1b"
   },
   {
     "path": "数值计算方法与算法/20_知识/S10启动卡/第08章_矩阵特征值与特征向量_S10启动卡.md",
@@ -1091,58 +1091,58 @@
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第00章_绪论_grounding.md",
-    "bytes": 3318,
-    "sha256": "048ae3f48674a1caba5f01c7107d03a2828ff0ea431a4a9a6c813adf4154d989"
+    "bytes": 4571,
+    "sha256": "6a1d92819599503e24d583eb6c546ff548b3b3c4c6998219deba352194565a9d"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第01章_插值_grounding.md",
-    "bytes": 4278,
-    "sha256": "6a8f48da0c020bc311912245d9685b6896ca53bafe79c3bd2698bf600dd9ed17"
+    "bytes": 5940,
+    "sha256": "15580d5b2850021bd013160ae1bf497c84615b1a0c798b3fa38aad204ad8fdc2"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第02章_最小二乘拟合_grounding.md",
-    "bytes": 2637,
-    "sha256": "d432482723c922e508e40d0a15e762873fb71a8efd11d42b70bdf474b91e110e"
+    "bytes": 2893,
+    "sha256": "b0cf624807b6d947350b46c0c68a7e60fc850aa021c422fcbefbecd41ab2d04c"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第03章_非线性方程求解_grounding.md",
-    "bytes": 3326,
-    "sha256": "eef38be9234f0bab6bbd3ca9c35691355afa2d15ce32fa960b2b9c844db65b47"
+    "bytes": 5068,
+    "sha256": "d8808bf097831c0de046ff36bd32b2d81099a1915b510eebd09935067fbde980"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第04章_线性方程组直接法_grounding.md",
-    "bytes": 3787,
-    "sha256": "0a8c33944ef336f84611d5cc1806d40af82c3ddd5b1e8abb848ce41102902de6"
+    "bytes": 7167,
+    "sha256": "648c11077b73bfa3f4ee494be5f59d1d294ef1b0f798d6b748896da1d149a09c"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第05章_线性方程组迭代法_grounding.md",
-    "bytes": 3057,
-    "sha256": "c9037ca361dd39506d7295f42c69cf4675baa881c9a74ce2f2a3d111d0e95436"
+    "bytes": 6168,
+    "sha256": "b1fdc4585bd9913462c50dc43dc113889a98f4b12a11618e301af6506dc45225"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第06章_数值积分与数值微分_grounding.md",
-    "bytes": 1345,
-    "sha256": "d0b9d993c4ad4f36c8784b04bff7ee80fc3b70570afd015a06082753425b5dff"
+    "bytes": 4313,
+    "sha256": "0ada77c0d53e957dcd339fd350eea4175f904ef367bf1c9abfbbd34ea70f8b67"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第07章_常微分方程数值解_grounding.md",
-    "bytes": 5231,
-    "sha256": "8e2181619d57379fc72b41bc1c63453ccbfa815b6fb7fad2a039452a4500def3"
+    "bytes": 7276,
+    "sha256": "6b8df73e7aa8cee903b111e9c0297a9347774f375f62c491a02eefb23818bd64"
   },
   {
     "path": "数值计算方法与算法/20_知识/grounding/第08章_矩阵特征值与特征向量_grounding.md",
-    "bytes": 1357,
-    "sha256": "6082ee0ebf0f8b4f8066642c075f6438b5485b3b411e3d73807e595a084a9aff"
+    "bytes": 1612,
+    "sha256": "d5f90bf807e99dc77df350a08485c9a4bd2ab399265978b1d6cf89ecff00a9be"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第00章_绪论_主干讲解.md",
-    "bytes": 17092,
-    "sha256": "982b54b9ca5962e46928843495c194eacab04a33dda8dfa8a578280b48b2785c"
+    "bytes": 18646,
+    "sha256": "886a45205f8fc6787e0efd9b390439ef704956f880e20e719403abf9b6a6207a"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第01章_插值_主干讲解.md",
-    "bytes": 17533,
-    "sha256": "f64471eb1cb89cb053159346d5a1f27714d8ac9883d01bc078f5279d71567c8c"
+    "bytes": 21579,
+    "sha256": "791f1a830174984e54b0a3c0ed45df8df8f83ac2671dddcebd31ec882e05af04"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第02章_最小二乘拟合_主干讲解.md",
@@ -1151,28 +1151,28 @@
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第03章_非线性方程求解_主干讲解.md",
-    "bytes": 16113,
-    "sha256": "f913e28b331dac78869341f4ae6db568adad45a762e2f3610ba0ecdfd11ff96d"
+    "bytes": 18717,
+    "sha256": "7c79752a01134aa7512595c2799bfd92365a26676e35d6195a1d07aefaaeb851"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第04章_线性方程组直接法_主干讲解.md",
-    "bytes": 15683,
-    "sha256": "35bb2493e86a06a79fa6fb46c50b315055787dc09910dfb8a6ea5d659cf1f772"
+    "bytes": 22030,
+    "sha256": "9361ef14c66556b333bc3588de6db82891047c45e2dbaf8e7992ca9fd2cbb219"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第05章_线性方程组迭代法_主干讲解.md",
-    "bytes": 13103,
-    "sha256": "ad335725abc8d895d9181587070e2761e85575b3256d9f8ebcf62b72b89d01f2"
+    "bytes": 17500,
+    "sha256": "1e8a7041f2bb773cfbbf6d6bc6d3a05d9cf0da73ebcc0099591a43438537ed27"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第06章_数值积分与数值微分_主干讲解.md",
-    "bytes": 10149,
-    "sha256": "2685b4c1739c6fd93cbf33792f7de919559b65b9bcbfeffb18b1c3732e0720ac"
+    "bytes": 17115,
+    "sha256": "86036d2a993dfd229c3230ce3722dcc454660e42f8809787fa8af78f9e22771f"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第07章_常微分方程数值解_主干讲解.md",
-    "bytes": 18021,
-    "sha256": "5011973cb26dfb15fdd0eb3f28c60e8d88432d9f841902dbc75e3be4fa5fbba4"
+    "bytes": 21756,
+    "sha256": "88626ff779c5cc485517f88f6247019f83d3a1f4d8d8d92a80441622c3c65ab7"
   },
   {
     "path": "数值计算方法与算法/20_知识/主干讲解/第08章_矩阵特征值与特征向量_主干讲解.md",
@@ -1501,8 +1501,8 @@
   },
   {
     "path": "数值计算方法与算法/README.md",
-    "bytes": 1544,
-    "sha256": "0b25f971d5007cac7f71295e0a21dd40b0447c9208c8c292897e25478b17b941"
+    "bytes": 1452,
+    "sha256": "b6671e26411ce02cb93b91837fca42a2e2e8acad9e8d800bcbf94bc75564eb21"
   },
   {
     "path": "数值计算方法与算法/课程口径.md",
