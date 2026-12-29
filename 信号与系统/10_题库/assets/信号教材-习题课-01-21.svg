@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" role="img"><title>图 P1.21</title><desc>连续信号在 −2、−1、0、1 处跳变，最后一段从 (1,1) 降至 (2,0)。</desc>
+<rect width="740" height="300" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="370,265 370,29" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="370,29 373.68,37.0 366.32,37.0"/>
+<text x="383" y="32" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,183 694,183" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,183 686.0,186.68 686.0,179.32"/>
+<text x="706" y="189" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="144,179 144,187" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="144" y="173" text-anchor="middle" font-size="18" fill="#213446">−2</text>
+<polyline points="257,179 257,187" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="257" y="205" text-anchor="middle" font-size="18" fill="#213446">−1</text>
+<polyline points="370,179 370,187" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="205" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="483,179 483,187" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="483" y="205" text-anchor="middle" font-size="18" fill="#213446">1</text>
+<polyline points="596,179 596,187" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="596" y="205" text-anchor="middle" font-size="18" fill="#213446">2</text>
+<polyline points="366,247 374,247" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="253" text-anchor="end" font-size="17" fill="#213446">−1</text>
+<polyline points="366,119 374,119" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="125" text-anchor="start" font-size="17" fill="#213446">1</text>
+<polyline points="366,55 374,55" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="61" text-anchor="end" font-size="17" fill="#213446">2</text>
+<polyline points="70.55000000000001,183 144,183 144,247 257,183 257,119 370,119 370,55 483,55 483,119 596,183 669.45,183" fill="none" stroke="#006b76" stroke-width="3.8"/>
+</g></svg>

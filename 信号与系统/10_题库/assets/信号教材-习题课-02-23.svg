@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="387" viewBox="0 0 740 387" role="img"><title>图 P2.23</title><desc>图 (a) 单位高度三角脉冲，图 (b) 间距 T 的单位冲激串。</desc>
+<rect width="740" height="387" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="30" y="30" text-anchor="middle" font-size="20" fill="#213446">(a)</text>
+<polyline points="370,169 370,34" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="370,34 373.68,42.0 366.32,42.0"/>
+<text x="383" y="37" text-anchor="start" font-size="20" fill="#213446">h(t)</text>
+<polyline points="55,151 694,151" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,151 686.0,154.68 686.0,147.32"/>
+<text x="706" y="157" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="246,147 246,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="246" y="173" text-anchor="middle" font-size="18" fill="#213446">−1</text>
+<polyline points="370,147 370,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="173" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="494,147 494,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="494" y="173" text-anchor="middle" font-size="18" fill="#213446">1</text>
+<polyline points="366,60 374,60" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="52" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="78.59999999999997,151 246,151 370,60 494,151 661.4000000000001,151" fill="none" stroke="#006b76" stroke-width="3.8"/>
+<text x="30" y="220" text-anchor="middle" font-size="20" fill="#213446">(b)</text>
+<polyline points="370,355 370,226" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="370,226 373.68,234.0 366.32,234.0"/>
+<text x="383" y="229" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,337 694,337" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,337 686.0,340.68 686.0,333.32"/>
+<text x="706" y="343" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="211,333 211,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="211" y="359" text-anchor="middle" font-size="18" fill="#213446">−3T</text>
+<polyline points="264,333 264,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="264" y="359" text-anchor="middle" font-size="18" fill="#213446">−2T</text>
+<polyline points="317,333 317,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="317" y="359" text-anchor="middle" font-size="18" fill="#213446">−T</text>
+<polyline points="370,333 370,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="359" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="423,333 423,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="423" y="359" text-anchor="middle" font-size="18" fill="#213446">T</text>
+<polyline points="476,333 476,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="476" y="359" text-anchor="middle" font-size="18" fill="#213446">2T</text>
+<polyline points="529,333 529,341" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="529" y="359" text-anchor="middle" font-size="18" fill="#213446">3T</text>
+<polyline points="366,252 374,252" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="258" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="105,337 105,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="105,252 110.06,263.0 99.94,263.0"/>
+<polyline points="158,337 158,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="158,252 163.06,263.0 152.94,263.0"/>
+<polyline points="211,337 211,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="211,252 216.06,263.0 205.94,263.0"/>
+<polyline points="264,337 264,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="264,252 269.06,263.0 258.94,263.0"/>
+<polyline points="317,337 317,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="317,252 322.06,263.0 311.94,263.0"/>
+<polyline points="370,337 370,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="370,252 375.06,263.0 364.94,263.0"/>
+<polyline points="423,337 423,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="423,252 428.06,263.0 417.94,263.0"/>
+<polyline points="476,337 476,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="476,252 481.06,263.0 470.94,263.0"/>
+<polyline points="529,337 529,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="529,252 534.06,263.0 523.94,263.0"/>
+<polyline points="582,337 582,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="582,252 587.06,263.0 576.94,263.0"/>
+<polyline points="635,337 635,252" fill="none" stroke="#006b76" stroke-width="2.7"/>
+<polygon fill="#006b76" points="635,252 640.06,263.0 629.94,263.0"/>
+<text x="78.5" y="309.0" text-anchor="middle" font-size="24" fill="#006b76">⋯</text>
+<text x="661.5" y="309.0" text-anchor="middle" font-size="24" fill="#006b76">⋯</text>
+</g></svg>

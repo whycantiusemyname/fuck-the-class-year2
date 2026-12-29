@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-labelledby="t d">
+<title id="t">图 P8.28(a) 上边带调制系统</title><desc id="d">输入分成两路。上路乘余弦，下路先通过正频率为正 j、负频率为负 j 的网络，再乘正弦。两路相加输出。</desc>
+<rect width="860" height="330" fill="#ffffff"/>
+<g fill="#193149" font-family="Cambria, Times New Roman, serif" font-size="24" stroke-linejoin="round" stroke-linecap="round">
+<path d="M25 165 H114 V84 H524 M114 165 V246 H161 M437 246 H524 M546 43 V62 M546 287 V268 M568 84 H691 V143 M568 246 H691 V187 M713 165 H828" fill="none" stroke="#193149" stroke-width="2.6"/>
+<path transform="translate(524 84) rotate(0)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(161 246) rotate(0)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(524 246) rotate(0)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(546 62) rotate(90)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(546 268) rotate(-90)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(691 143) rotate(90)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(691 187) rotate(-90)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<path transform="translate(828 165) rotate(0)" d="M0 0 L-13 -5.8500000000000005 V5.8500000000000005 Z" fill="#193149"/>
+<circle cx="114" cy="165" r="3.6" stroke="#193149" stroke-width="2.3" fill="#193149"/>
+<circle cx="546" cy="84" r="21" stroke="#006B70" stroke-width="2.3" fill="#eff8f8"/>
+<path d="M538 76 l16 16 M538 92 l16 -16" fill="none" stroke="#006B70" stroke-width="2.6"/>
+<circle cx="546" cy="246" r="21" stroke="#006B70" stroke-width="2.3" fill="#eff8f8"/>
+<path d="M538 238 l16 16 M538 254 l16 -16" fill="none" stroke="#006B70" stroke-width="2.6"/>
+<circle cx="691" cy="165" r="21" stroke="#006B70" stroke-width="2.3" fill="#eff8f8"/>
+<path d="M681 165 h20 M691 155 v20" fill="none" stroke="#006B70" stroke-width="2.6"/>
+<rect x="162" y="192" width="274" height="108" rx="4" fill="#f6fbfb" stroke="#006B70" stroke-width="2.3"/>
+<text x="68" y="152" text-anchor="middle" font-size="24" fill="#193149">x(t)</text>
+<text x="771" y="151" text-anchor="middle" font-size="24" fill="#193149">y(t)</text>
+<text x="625" y="69" text-anchor="middle" font-size="24" fill="#193149">y<tspan dy="6" font-size="17">1</tspan><tspan dy="-6">&#8203;</tspan>(t)</text>
+<text x="625" y="231" text-anchor="middle" font-size="24" fill="#193149">y<tspan dy="6" font-size="17">2</tspan><tspan dy="-6">&#8203;</tspan>(t)</text>
+<text x="546" y="31" text-anchor="middle" font-size="24" fill="#193149">cos(ω<tspan dy="6" font-size="17">c</tspan><tspan dy="-6">&#8203;</tspan>t)</text>
+<text x="546" y="315" text-anchor="middle" font-size="24" fill="#193149">sin(ω<tspan dy="6" font-size="17">c</tspan><tspan dy="-6">&#8203;</tspan>t)</text>
+<text x="480" y="231" text-anchor="middle" font-size="24" fill="#193149">x<tspan dy="6" font-size="17">p</tspan><tspan dy="-6">&#8203;</tspan>(t)</text>
+<text x="220" y="254" text-anchor="middle" font-size="23" fill="#193149">H(jω) =</text>
+<path d="M292 207 C279 207 282 220 282 232 Q282 246 271 246 Q282 246 282 260 C282 272 279 285 292 285" fill="none" stroke="#006B70" stroke-width="2.1"/>
+<text x="314" y="230" text-anchor="middle" font-size="24" fill="#006B70">+j</text>
+<text x="381" y="230" text-anchor="middle" font-size="22" fill="#193149">ω > 0</text>
+<text x="314" y="275" text-anchor="middle" font-size="24" fill="#006B70">−j</text>
+<text x="381" y="275" text-anchor="middle" font-size="22" fill="#193149">ω &lt; 0</text>
+</g></svg>

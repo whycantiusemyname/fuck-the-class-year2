@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="194" viewBox="0 0 500 194" role="img" aria-labelledby="title desc"><title id="title">P9.60</title><desc id="desc">t=T 和 3T 处分别有强度为 α 和 α³ 的冲激。</desc>
+<rect width="500" height="194" fill="white"/>
+<defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#172d42"/></marker></defs>
+<path d="M25 148H472" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M52 159V20" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<text x="86" y="31" fill="#172d42" text-anchor="middle" font-size="21" font-family="Times New Roman, serif" font-style="italic">h(t)</text>
+<text x="471" y="175" fill="#172d42" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" font-style="italic">t</text>
+<text x="50" y="175" fill="#172d42" text-anchor="middle" font-size="19" font-family="Times New Roman, serif" font-style="normal">0</text>
+<path d="M162 148V46" fill="none" stroke="#172d42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<text x="162" y="35" fill="#006888" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="italic">α</text>
+<text x="162" y="175" fill="#172d42" text-anchor="middle" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<path d="M382 148V82" fill="none" stroke="#172d42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<text x="382" y="71" fill="#006888" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="italic">α³</text>
+<text x="382" y="175" fill="#172d42" text-anchor="middle" font-size="21" font-family="Times New Roman, serif" font-style="italic">3T</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="222" viewBox="0 0 680 222" role="img" aria-labelledby="title">
+<title id="title">单位负反馈，输入与输出相减后通过 B(z)</title>
+<rect width="680" height="222" fill="white"/>
+<defs>
+ <marker id="head" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+  <path d="M0 0 12 5 0 10 3 5Z" fill="#142c43"/>
+ </marker>
+</defs>
+
+<g stroke="#142c43" stroke-width="2.4" fill="none" stroke-linejoin="round">
+ <g marker-end="url(#head)">
+  <path d="M43 82H171"/><path d="M213 82H331"/><path d="M450 82H638"/>
+  <path d="M542 82V182H192V103"/>
+ </g>
+ <circle cx="192" cy="82" r="20"/><path d="M172 82H212M192 62V102"/>
+ <circle cx="542" cy="82" r="3" fill="#142c43"/>
+ <rect x="332" y="48" width="118" height="68" fill="#f1f6fa"/>
+</g>
+<g font-family="Times New Roman,serif" font-size="29" fill="#10273d" text-anchor="middle">
+ <text x="69" y="60" font-style="italic">x[n]</text><text x="600" y="60" font-style="italic">y[n]</text>
+ <text x="269" y="60" font-style="italic">e[n]</text><text x="391" y="92" font-style="italic">B(z)</text>
+ <text x="149" y="64">+</text><text x="163" y="125">−</text>
+</g>
+</svg>

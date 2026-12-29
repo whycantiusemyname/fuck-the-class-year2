@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="158" viewBox="0 0 740 158" role="img"><title>图 P2.19</title><desc>x[n] 输入 S₁，w[n] 输入 S₂，输出 y[n]。</desc>
+<rect width="740" height="158" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="147" y="32" width="138" height="94" rx="4" fill="#eef8f8" stroke="#006b76" stroke-width="2.2"/>
+<rect x="455" y="32" width="138" height="94" rx="4" fill="#eef8f8" stroke="#006b76" stroke-width="2.2"/>
+<polyline points="26,79 147,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="147,79 137.0,83.6 137.0,74.4"/>
+<text x="86.5" y="61" text-anchor="middle" font-size="22" fill="#213446">x[n]</text>
+<polyline points="285,79 455,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="455,79 445.0,83.6 445.0,74.4"/>
+<text x="370.0" y="61" text-anchor="middle" font-size="22" fill="#213446">w[n]</text>
+<polyline points="593,79 714,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="714,79 704.0,83.6 704.0,74.4"/>
+<text x="653.5" y="61" text-anchor="middle" font-size="22" fill="#213446">y[n]</text>
+<text x="216" y="89" text-anchor="middle" font-size="30" fill="#006b76">S₁</text>
+<text x="524" y="89" text-anchor="middle" font-size="30" fill="#006b76">S₂</text>
+</g></svg>

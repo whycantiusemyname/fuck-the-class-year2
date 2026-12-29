@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="304" viewBox="0 0 630 304" role="img" aria-labelledby="title desc"><title id="title">P10.18</title><desc id="desc">z⁻¹ 串联两级，反馈增益 2/3、−1/9，前馈增益 −6、8，另有直通支路。</desc>
+<rect width="630" height="304" fill="white"/>
+<defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#172d42"/></marker></defs>
+<circle cx="112" cy="38" r="16" fill="white" stroke="#172d42" stroke-width="2"/>
+<text x="112" y="45" fill="#172d42" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="normal">+</text>
+<circle cx="112" cy="158" r="16" fill="white" stroke="#172d42" stroke-width="2"/>
+<text x="112" y="165" fill="#172d42" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="normal">+</text>
+<path d="M112 142V55" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<circle cx="518" cy="38" r="16" fill="white" stroke="#172d42" stroke-width="2"/>
+<text x="518" y="45" fill="#172d42" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="normal">+</text>
+<circle cx="518" cy="158" r="16" fill="white" stroke="#172d42" stroke-width="2"/>
+<text x="518" y="165" fill="#172d42" text-anchor="middle" font-size="24" font-family="Times New Roman, serif" font-style="normal">+</text>
+<path d="M518 142V55" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M62 38H95" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<text x="34" y="44" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="italic">x[n]</text>
+<path d="M128 38H502" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M534 38H573" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<text x="601" y="44" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="italic">y[n]</text>
+<circle cx="315" cy="38" r="3" fill="#172d42" stroke="#172d42" stroke-width="2"/>
+<circle cx="315" cy="158" r="3" fill="#172d42" stroke="#172d42" stroke-width="2"/>
+<circle cx="315" cy="268" r="3" fill="#172d42" stroke="#172d42" stroke-width="2"/>
+<path d="M315 38V76" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="282.0" y="77.0" width="66" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="315" y="105" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">z⁻¹</text>
+<path d="M315 119V158" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M315 158V191" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="282.0" y="192.0" width="66" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="315" y="220" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">z⁻¹</text>
+<path d="M315 234V268" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M315 158H252" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="179.0" y="137.0" width="72" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="215" y="165" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">2/3</text>
+<path d="M179 158H129" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M315 268H252" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="179.0" y="247.0" width="72" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="215" y="275" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">−1/9</text>
+<path d="M179 268H112V175" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M315 158H378" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="379.0" y="137.0" width="72" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="415" y="165" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">−6</text>
+<path d="M451 158H501" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M315 268H378" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<rect x="379.0" y="247.0" width="72" height="42" rx="3" fill="#eef7fc" stroke="#172d42" stroke-width="2"/>
+<text x="415" y="275" fill="#172d42" text-anchor="middle" font-size="22" font-family="Times New Roman, serif" font-style="normal">8</text>
+<path d="M451 268H518V175" fill="none" stroke="#172d42" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+</svg>

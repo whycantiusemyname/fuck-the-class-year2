@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="219" viewBox="0 0 900 219" role="img" aria-labelledby="title desc">
+<title id="title">图 P3.34</title><desc id="desc">矩形脉冲中心为整数，每个脉冲宽二分之一。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#283e55"/></marker></defs>
+<rect width="900" height="219" fill="white"/>
+<g font-family="Microsoft YaHei, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="8" y="4" width="884" height="211" rx="12" fill="#f4f8fa"/>
+<text x="28" y="30" font-size="19" font-weight="600" fill="#006d73" text-anchor="start">P3.34</text>
+<path fill="none" stroke="#283e55" stroke-width="1.35" d="M43 180.0H857 M402.6511627906977 193V40" marker-end="url(#arr)"/>
+<text x="871" y="186.0" font-size="18" font-weight="400" fill="#283e55" text-anchor="middle">t</text>
+<text x="415.6511627906977" y="41" font-size="17" font-weight="400" fill="#283e55" text-anchor="start">x(t)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M130.5581395348837 180.0v5" />
+<text x="130.5581395348837" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−3</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M221.25581395348834 180.0v5" />
+<text x="221.25581395348834" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−2</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M311.95348837209303 180.0v5" />
+<text x="311.95348837209303" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M402.6511627906977 180.0v5" />
+<text x="390.6511627906977" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">0</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M493.34883720930236 180.0v5" />
+<text x="493.34883720930236" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M584.046511627907 180.0v5" />
+<text x="584.046511627907" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">2</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M674.7441860465117 180.0v5" />
+<text x="674.7441860465117" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">3</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M765.4418604651163 180.0v5" />
+<text x="765.4418604651163" y="209" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">4</text>
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M107.88 180.00 L107.88 93.79 L153.23 93.79 L153.23 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M198.58 180.00 L198.58 93.79 L243.93 93.79 L243.93 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M289.28 180.00 L289.28 93.79 L334.63 93.79 L334.63 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M379.98 180.00 L379.98 93.79 L425.33 93.79 L425.33 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M470.67 180.00 L470.67 93.79 L516.02 93.79 L516.02 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M561.37 180.00 L561.37 93.79 L606.72 93.79 L606.72 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M652.07 180.00 L652.07 93.79 L697.42 93.79 L697.42 180.00" />
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M742.77 180.00 L742.77 93.79 L788.12 93.79 L788.12 180.00" />
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M470.6744186046512 81.79310344827586H516.0232558139535 M470.6744186046512 76.79310344827586v10 M516.0232558139535 76.79310344827586v10" />
+<text x="493.34883720930236" y="74.79310344827586" font-size="17" font-weight="400" fill="#283e55" text-anchor="middle">1/2</text></g></svg>

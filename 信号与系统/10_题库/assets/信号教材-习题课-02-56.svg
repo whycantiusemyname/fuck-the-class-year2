@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="982" height="158" viewBox="0 0 982 158" role="img"><title>图 P2.56</title><desc>第一级以对 w 的各阶导数加权之和等于 x 来确定 w，第二级对 w 各阶导数加权求和得到 y。</desc>
+<rect width="982" height="158" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="105" y="32" width="321" height="94" rx="4" fill="#eef8f8" stroke="#006b76" stroke-width="2.2"/>
+<rect x="556" y="32" width="321" height="94" rx="4" fill="#eef8f8" stroke="#006b76" stroke-width="2.2"/>
+<polyline points="14,79 105,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="105,79 95.0,83.6 95.0,74.4"/>
+<text x="59.5" y="61" text-anchor="middle" font-size="22" fill="#213446">x(t)</text>
+<polyline points="426,79 556,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="556,79 546.0,83.6 546.0,74.4"/>
+<text x="491.0" y="61" text-anchor="middle" font-size="22" fill="#213446">w(t)</text>
+<polyline points="877,79 968,79" fill="none" stroke="#213446" stroke-width="2.1"/>
+<polygon fill="#213446" points="968,79 958.0,83.6 958.0,74.4"/>
+<text x="922.5" y="61" text-anchor="middle" font-size="22" fill="#213446">y(t)</text>
+<text x="151" y="57" text-anchor="middle" font-size="16" fill="#213446">N</text>
+<text x="151" y="88" text-anchor="middle" font-size="32" fill="#213446">∑</text>
+<text x="151" y="109" text-anchor="middle" font-size="15" fill="#213446">k = 0</text>
+<text x="177" y="86" font-size="24" fill="#006b76">aₖ w<tspan dy="-10" font-size="16">(k)</tspan><tspan dy="10" font-size="24">(t)</tspan></text>
+<text x="342" y="86" text-anchor="middle" font-size="24" fill="#006b76">= x(t)</text>
+<text x="682" y="57" text-anchor="middle" font-size="16" fill="#213446">M</text>
+<text x="682" y="88" text-anchor="middle" font-size="32" fill="#213446">∑</text>
+<text x="682" y="109" text-anchor="middle" font-size="15" fill="#213446">k = 0</text>
+<text x="708" y="86" font-size="24" fill="#006b76">bₖ w<tspan dy="-10" font-size="16">(k)</tspan><tspan dy="10" font-size="24">(t)</tspan></text>
+<text x="615" y="86" text-anchor="middle" font-size="24" fill="#006b76">y(t) =</text>
+</g></svg>

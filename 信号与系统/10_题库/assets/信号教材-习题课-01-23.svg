@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="550" viewBox="0 0 740 550" role="img"><title>图 P1.23</title><desc>三幅连续时间信号，依次为三角脉冲、折线接恒定值和过原点的两条射线。</desc>
+<rect width="740" height="550" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="30" y="30" text-anchor="middle" font-size="20" fill="#213446">(a)</text>
+<polyline points="267,145 267,31" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="267,31 270.68,39.0 263.32,39.0"/>
+<text x="280" y="34" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,127 694,127" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,127 686.0,130.68 686.0,123.32"/>
+<text x="706" y="133" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="377,127 377,57 267,57" fill="none" stroke="#8094a4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="267,123 267,131" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="277" y="149" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="377,123 377,131" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="377" y="149" text-anchor="middle" font-size="18" fill="#213446">1</text>
+<polyline points="487,123 487,131" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="487" y="149" text-anchor="middle" font-size="18" fill="#213446">2</text>
+<polyline points="263,57 271,57" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="257" y="63" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="80.0,127 267,127 377,57 487,127 663.0,127" fill="none" stroke="#006b76" stroke-width="3.8"/>
+<text x="30" y="200" text-anchor="middle" font-size="20" fill="#213446">(b)</text>
+<polyline points="370,314 370,200" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="370,200 373.68,208.0 366.32,208.0"/>
+<text x="383" y="203" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,296 694,296" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,296 686.0,299.68 686.0,292.32"/>
+<text x="706" y="302" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="260,296 260,226 480,226 480,296" fill="none" stroke="#8094a4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="150,292 150,300" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="150" y="318" text-anchor="middle" font-size="18" fill="#213446">−2</text>
+<polyline points="260,292 260,300" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="260" y="318" text-anchor="middle" font-size="18" fill="#213446">−1</text>
+<polyline points="370,292 370,300" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="318" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="480,292 480,300" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="480" y="318" text-anchor="middle" font-size="18" fill="#213446">1</text>
+<polyline points="366,226 374,226" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="218" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="84.0,296 150,296 260,226 370,296 480,226 656.0,226" fill="none" stroke="#006b76" stroke-width="3.8"/>
+<text x="30" y="370" text-anchor="middle" font-size="20" fill="#213446">(c)</text>
+<polyline points="370,524 370,360.0" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="370,360.0 373.68,368.0 366.32,368.0"/>
+<text x="383" y="363.0" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,506 694,506" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,506 686.0,509.68 686.0,502.32"/>
+<text x="706" y="512" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="270,506 270,406 370,406" fill="none" stroke="#8094a4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="370,456 470,456 470,506" fill="none" stroke="#8094a4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="270,502 270,510" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="270" y="528" text-anchor="middle" font-size="18" fill="#213446">−1</text>
+<polyline points="370,502 370,510" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="380" y="528" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="470,502 470,510" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="470" y="528" text-anchor="middle" font-size="18" fill="#213446">1</text>
+<polyline points="570,502 570,510" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="570" y="528" text-anchor="middle" font-size="18" fill="#213446">2</text>
+<polyline points="366,456 374,456" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="462" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="366,406 374,406" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="360" y="398" text-anchor="end" font-size="17" fill="#213446">2</text>
+<polyline points="250.0,386.0 370,506 610.0,386.0" fill="none" stroke="#006b76" stroke-width="3.8"/>
+<text x="192" y="401" text-anchor="middle" font-size="20" fill="#213446">x(t) = −2t</text>
+<text x="585" y="451" text-anchor="middle" font-size="20" fill="#213446">x(t) = t</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="365" viewBox="0 0 680 365" role="img" aria-labelledby="title">
+<title id="title">因果离散系统，两个延时抽头分别经 1 和 2−K 相加反馈</title>
+<rect width="680" height="365" fill="white"/>
+<defs>
+ <marker id="head" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+  <path d="M0 0 12 5 0 10 3 5Z" fill="#142c43"/>
+ </marker>
+</defs>
+
+<g stroke="#142c43" stroke-width="2.4" fill="none" stroke-linejoin="round">
+ <g marker-end="url(#head)">
+  <path d="M45 60H174"/><path d="M216 60H636"/>
+  <path d="M498 60V102"/><path d="M498 154V230"/>
+  <path d="M498 192H402"/><path d="M290 192H216"/>
+  <path d="M498 282V324H402"/><path d="M290 324H195V213"/>
+  <path d="M195 171V81"/>
+ </g>
+ <circle cx="195" cy="60" r="20"/><path d="M175 60H215M195 40V80"/>
+ <circle cx="195" cy="192" r="20"/><path d="M175 192H215M195 172V212"/>
+ <g fill="#142c43"><circle cx="498" cy="60" r="3"/><circle cx="498" cy="192" r="3"/></g>
+ <g fill="#f1f6fa">
+  <rect x="450" y="103" width="96" height="51"/><rect x="450" y="231" width="96" height="51"/>
+  <rect x="290" y="166" width="111" height="52"/><rect x="290" y="298" width="111" height="52"/>
+ </g>
+</g>
+<g font-family="Times New Roman,serif" font-size="29" fill="#10273d" text-anchor="middle">
+ <text x="70" y="40" font-style="italic">x[n]</text><text x="603" y="40" font-style="italic">y[n]</text>
+ <text x="498" y="138"><tspan font-style="italic">z</tspan><tspan dy="-10" font-size="20">−1</tspan></text>
+ <text x="498" y="266"><tspan font-style="italic">z</tspan><tspan dy="-10" font-size="20">−1</tspan></text>
+ <text x="345" y="202">1</text><text x="345" y="334">2 − <tspan font-style="italic">K</tspan></text>
+</g>
+</svg>

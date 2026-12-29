@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 194" width="760" height="194" role="img" aria-labelledby="ttl desc">
+<title id="ttl">3.40 附题的原信号示意</title><desc id="desc">原课件第 122 页上图。矩形中心间隔 4，原图没有标出幅度。</desc>
+<defs>
+<marker id="end" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#293950"/></marker>
+<marker id="pulse" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#086873"/></marker>
+</defs>
+<rect width="760" height="194" fill="white"/>
+<g fill="none" stroke="#293950" stroke-width="1.8" stroke-linejoin="round">
+
+<path marker-end="url(#end)" d="M25 135H728"/><path marker-end="url(#end)" d="M380 173V20"/>
+<path stroke="#086873" stroke-width="3.5" d="M65 135V61H135V135 M205 135V61H275V135 M345 135V61H415V135 M485 135V61H555V135 M625 135V61H695V135"/>
+<path d="M240 135v7M520 135v7"/><text x="742" y="141" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">t</text><text x="411" y="33" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">X(t)</text><text x="240" y="164" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">−4</text><text x="345" y="164" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">−1</text><text x="415" y="164" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">1</text><text x="520" y="164" text-anchor="middle" font-size="20" font-family="Times New Roman, serif" fill="#192a40" stroke="none">4</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" role="img" aria-labelledby="title desc">
+<title id="title">图 P4.25</title><desc id="desc">信号在 −1 至 3 间的两个平台高 2，中心处凹口最低为 1。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#283e55"/></marker></defs>
+<rect width="900" height="246" fill="white"/>
+<g font-family="Microsoft YaHei, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="8" y="4" width="884" height="238" rx="12" fill="#f4f8fa"/>
+<text x="28" y="30" font-size="19" font-weight="600" fill="#006d73" text-anchor="start">P4.25</text>
+<path fill="none" stroke="#283e55" stroke-width="1.35" d="M43 207.0H857 M318.0 220V40" marker-end="url(#arr)"/>
+<text x="871" y="213.0" font-size="18" font-weight="400" fill="#283e55" text-anchor="middle">t</text>
+<text x="331.0" y="41" font-size="17" font-weight="400" fill="#283e55" text-anchor="start">x(t)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M188.0 207.0v5" />
+<text x="188.0" y="236" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M318.0 207.0v5" />
+<text x="306.0" y="236" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">0</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M448.0 207.0v5" />
+<text x="448.0" y="236" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M578.0 207.0v5" />
+<text x="578.0" y="236" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">2</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M708.0 207.0v5" />
+<text x="708.0" y="236" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">3</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M313.0 131.0h5" />
+<text x="308.0" y="136.0" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M313.0 55.0h5" />
+<text x="308.0" y="49.0" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">2</text>
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M71.00 207.00 L188.00 207.00 L188.00 55.00 L318.00 55.00 L448.00 131.00 L578.00 55.00 L708.00 55.00 L708.00 207.00 L825.00 207.00" /></g></svg>

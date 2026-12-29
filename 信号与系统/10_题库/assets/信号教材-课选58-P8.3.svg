@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 190" width="650" height="190" font-family="Times New Roman, serif" role="img" aria-labelledby="name" aria-describedby="detail">
+<title id="name">图 P8.3　余弦相乘后经低通滤波器解调</title>
+<desc id="detail">输入 g(t) 乘以余弦 cos(2000πt)，通过截止角频率 2000π、通带增益 2 的理想低通滤波器，输出 y(t)。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M75 66H152 M170 142V84 M188 66H303 M486 66H572" fill="none" stroke="#182a3d" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(152 66) rotate(0)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(170 84) rotate(-90)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(303 66) rotate(0)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(572 66) rotate(0)" fill="#182a3d"/>
+<circle cx="170" cy="66" r="18" stroke="#182a3d" fill="white" stroke-width="2.3"/><text x="170" y="75" text-anchor="middle" font-size="30" font-style="normal" fill="#182a3d">×</text>
+<rect x="303" y="18" width="183" height="96" fill="white" stroke="#182a3d" stroke-width="2"/>
+<text x="42" y="73" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">g(t)</text>
+<text x="605" y="73" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">y(t)</text>
+<text x="170" y="168" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">cos(2000πt)</text>
+<text font-family="Microsoft YaHei, SimSun, sans-serif" x="395" y="53" text-anchor="middle" font-size="21" font-style="normal" fill="#182a3d">理想低通滤波器</text>
+<text font-family="Microsoft YaHei, SimSun, sans-serif" x="395" y="87" text-anchor="middle" font-size="19" font-style="normal" fill="#182a3d">增益 2</text>
+</svg>

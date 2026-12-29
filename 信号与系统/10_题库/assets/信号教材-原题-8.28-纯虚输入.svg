@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="338" viewBox="0 0 700 338" role="img" aria-labelledby="t d">
+<title id="t">图 P8.28(b) 纯虚输入谱</title><desc id="d">纯虚奇谱穿过原点。正频率侧先升至 j，然后降到非零正虚值，在带边跳到零。负频率侧与之关于原点对称。</desc>
+<rect width="700" height="338" fill="#ffffff"/>
+<g fill="#193149" font-family="Cambria, Times New Roman, serif" font-size="24" stroke-linejoin="round" stroke-linecap="round">
+<path d="M27 169 H665 M350 311 V26" fill="none" stroke="#193149" stroke-width="2"/>
+<path transform="translate(668 169) rotate(0)" d="M0 0 L-11 -4.95 V4.95 Z" fill="#193149"/>
+<path transform="translate(350 23) rotate(-90)" d="M0 0 L-11 -4.95 V4.95 Z" fill="#193149"/>
+<text x="368" y="35" text-anchor="start" font-size="24" fill="#193149">X(jω)</text>
+<text x="671" y="194" text-anchor="middle" font-size="24" fill="#193149">ω</text>
+<text x="331" y="158" text-anchor="end" font-size="19" fill="#193149">0</text>
+<path d="M342 67 H350 M350 271 H358" fill="none" stroke="#193149" stroke-width="2"/>
+<text x="332" y="73" text-anchor="end" font-size="23" fill="#193149">j</text>
+<text x="366" y="278" text-anchor="start" font-size="23" fill="#193149">−j</text>
+<path d="M48 169 H171 V192 C279 195 251 271 292 271 C326 271 338 214 350 169 C362 124 374 67 408 67 C449 67 421 143 529 146 V169 H640" fill="none" stroke="#006B70" stroke-width="4"/>
+</g></svg>

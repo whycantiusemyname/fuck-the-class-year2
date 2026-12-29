@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="657" viewBox="0 0 900 657" role="img" aria-labelledby="title desc">
+<title id="title">图 P4.22</title><desc id="desc">图 (a) 给出带限 V 形幅度谱及斜率 −3 的相位直线。图 (b) 为具有两端跳变的实奇频谱。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#283e55"/></marker></defs>
+<rect width="900" height="657" fill="white"/>
+<g font-family="Microsoft YaHei, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="8" y="4" width="884" height="175" rx="12" fill="#f4f8fa"/>
+<text x="28" y="30" font-size="19" font-weight="600" fill="#006d73" text-anchor="start">(a)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.35" d="M43 144.0H857 M448.0 157V40" marker-end="url(#arr)"/>
+<text x="871" y="150.0" font-size="18" font-weight="400" fill="#283e55" text-anchor="middle">ω</text>
+<text x="461.0" y="41" font-size="17" font-weight="400" fill="#283e55" text-anchor="start">|X(jω)|</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M211.63636363636363 144.0v5" />
+<text x="211.63636363636363" y="173" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M448.0 144.0v5" />
+<text x="436.0" y="173" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">0</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M684.3636363636364 144.0v5" />
+<text x="684.3636363636364" y="173" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M443.0 55.0h5" />
+<text x="438.0" y="60.0" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">1</text>
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M65.09 144.00 L211.64 144.00 L211.64 55.00 L448.00 144.00 L684.36 55.00 L684.36 144.00 L830.91 144.00" />
+<rect x="8" y="187" width="884" height="239" rx="12" fill="#f4f8fa"/>
+<text x="28" y="213" font-size="19" font-weight="600" fill="#006d73" text-anchor="start">(a)     −3ω</text>
+<path fill="none" stroke="#283e55" stroke-width="1.35" d="M43 314.5H857 M448.0 404V223" marker-end="url(#arr)"/>
+<text x="871" y="320.5" font-size="18" font-weight="400" fill="#283e55" text-anchor="middle">ω</text>
+<text x="461.0" y="224" font-size="17" font-weight="400" fill="#283e55" text-anchor="start">∠X(jω)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M211.63636363636363 314.5v5" />
+<text x="211.63636363636363" y="420" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M448.0 314.5v5" />
+<text x="436.0" y="420" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">0</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M684.3636363636364 314.5v5" />
+<text x="684.3636363636364" y="420" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M443.0 293.25h5" />
+<text x="438.0" y="298.25" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">1</text>
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M164.36 238.00 L731.64 391.00" />
+<rect x="8" y="434" width="884" height="219" rx="12" fill="#f4f8fa"/>
+<text x="28" y="460" font-size="19" font-weight="600" fill="#006d73" text-anchor="start">(b)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.35" d="M43 551.5H857 M448.0 631V470" marker-end="url(#arr)"/>
+<text x="871" y="557.5" font-size="18" font-weight="400" fill="#283e55" text-anchor="middle">ω</text>
+<text x="461.0" y="471" font-size="17" font-weight="400" fill="#283e55" text-anchor="start">X(jω)</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M136.0 551.5v5" />
+<text x="136.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−3</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M240.0 551.5v5" />
+<text x="240.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−2</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M344.0 551.5v5" />
+<text x="344.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M448.0 551.5v5" />
+<text x="436.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">0</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M552.0 551.5v5" />
+<text x="552.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M656.0 551.5v5" />
+<text x="656.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">2</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M760.0 551.5v5" />
+<text x="760.0" y="647" font-size="16" font-weight="400" fill="#283e55" text-anchor="middle">3</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M443.0 618.0h5" />
+<text x="438.0" y="623.0" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">−1</text>
+<path fill="none" stroke="#283e55" stroke-width="1.45" d="M443.0 485.0h5" />
+<text x="438.0" y="490.0" font-size="16" font-weight="400" fill="#283e55" text-anchor="end">1</text>
+<path fill="none" stroke="#006d73" stroke-width="3.2" d="M63.20 551.50 L136.00 551.50 L136.00 618.00 L240.00 618.00 L344.00 551.50 L552.00 551.50 L656.00 485.00 L760.00 485.00 L760.00 551.50 L832.80 551.50" /></g></svg>

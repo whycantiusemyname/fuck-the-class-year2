@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="217" viewBox="0 0 740 217" role="img"><title>图 P2.47</title><desc>输出 y₀ 从原点线性上升至 (2,1)，之后维持为 1。</desc>
+<rect width="740" height="217" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="229,184 229,41" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="229,41 232.68,49.0 225.32,49.0"/>
+<text x="242" y="44" text-anchor="start" font-size="20" fill="#213446">y₀(t)</text>
+<polyline points="55,166 694,166" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,166 686.0,169.68 686.0,162.32"/>
+<text x="706" y="172" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="229,67 451,67 451,166" fill="none" stroke="#8094a4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="229,162 229,170" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="239" y="188" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="451,162 451,170" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="451" y="188" text-anchor="middle" font-size="18" fill="#213446">2</text>
+<polyline points="225,67 233,67" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="219" y="73" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="84.69999999999999,166 229,166 451,67 661.9,67" fill="none" stroke="#006b76" stroke-width="3.8"/>
+</g></svg>

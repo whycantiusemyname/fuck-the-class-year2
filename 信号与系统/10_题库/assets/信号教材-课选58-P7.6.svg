@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 404" width="770" height="404" font-family="Times New Roman, serif" role="img" aria-labelledby="name" aria-describedby="detail">
+<title id="name">图 P7.6　两个带限信号相乘后采样及各自的输入频谱</title>
+<desc id="detail">两个带限信号 x₁(t)、x₂(t) 相乘成 w(t)，再乘以间隔为 T 的冲激串。两输入频谱分别在 |ω| ≥ ω₁、|ω| ≥ ω₂ 时为零。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M126 67H232V109 M126 187H232V145 M250 127H455 M473 70V109 M491 127H631" fill="none" stroke="#182a3d" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(232 109) rotate(90)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(232 145) rotate(-90)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(455 127) rotate(0)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(473 109) rotate(90)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(631 127) rotate(0)" fill="#182a3d"/>
+<text x="94" y="73" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">x₁(t)</text>
+<text x="94" y="193" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">x₂(t)</text>
+<text x="347" y="111" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">w(t)</text>
+<text x="669" y="133" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">wₚ(t)</text>
+<circle cx="232" cy="127" r="18" stroke="#182a3d" fill="white" stroke-width="2.3"/><text x="232" y="136" text-anchor="middle" font-size="30" font-style="normal" fill="#182a3d">×</text>
+<circle cx="473" cy="127" r="18" stroke="#182a3d" fill="white" stroke-width="2.3"/><text x="473" y="136" text-anchor="middle" font-size="30" font-style="normal" fill="#182a3d">×</text>
+<text x="404" y="48" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">p(t) =</text>
+<text x="470" y="49" text-anchor="middle" font-size="31" font-style="italic" fill="#182a3d">∑</text>
+<text x="470" y="18" text-anchor="middle" font-size="16" font-style="italic" fill="#182a3d">+∞</text>
+<text x="470" y="66" text-anchor="middle" font-size="16" font-style="italic" fill="#182a3d">n = −∞</text>
+<text x="548" y="47" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">δ(t − nT)</text>
+<path d="M32 351H346 M185 361V248 M412 351H726 M565 361V248" fill="none" stroke="#182a3d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(346 351) rotate(0)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(726 351) rotate(0)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(185 248) rotate(-90)" fill="#182a3d"/>
+<path d="M0 0L-12 -5V5Z" transform="translate(565 248) rotate(-90)" fill="#182a3d"/>
+<text x="185" y="233" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">X₁(jω)</text>
+<text x="565" y="233" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">X₂(jω)</text>
+<text x="347" y="377" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">ω</text>
+<text x="725" y="377" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">ω</text>
+<text x="185" y="378" text-anchor="middle" font-size="19" font-style="italic" fill="#182a3d">0</text>
+<text x="565" y="378" text-anchor="middle" font-size="19" font-style="italic" fill="#182a3d">0</text>
+<text x="78" y="378" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">−ω₁</text>
+<text x="292" y="378" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">ω₁</text>
+<text x="458" y="378" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">−ω₂</text>
+<text x="672" y="378" text-anchor="middle" font-size="22" font-style="italic" fill="#182a3d">ω₂</text>
+<path d="M78 351 Q105 251 150 286 Q185 318 220 286 Q265 251 292 351 M458 351V333 C500 333 516 275 565 275 S630 333 672 333 V351" fill="none" stroke="#005c90" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

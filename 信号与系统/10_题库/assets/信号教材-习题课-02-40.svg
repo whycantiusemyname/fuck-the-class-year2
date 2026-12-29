@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="200" viewBox="0 0 740 200" role="img"><title>图 P2.40</title><desc>从 −1 到 2 的单位高度矩形脉冲。</desc>
+<rect width="740" height="200" fill="#fff"/>
+<g font-family="Cambria, Times New Roman, serif" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="300,169 300,35" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="300,35 303.68,43.0 296.32,43.0"/>
+<text x="313" y="38" text-anchor="start" font-size="20" fill="#213446">x(t)</text>
+<polyline points="55,151 694,151" fill="none" stroke="#213446" stroke-width="1.6"/>
+<polygon fill="#213446" points="694,151 686.0,154.68 686.0,147.32"/>
+<text x="706" y="157" text-anchor="middle" font-size="19" fill="#213446">t</text>
+<polyline points="181,147 181,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="181" y="173" text-anchor="middle" font-size="18" fill="#213446">−1</text>
+<polyline points="300,147 300,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="310" y="173" text-anchor="middle" font-size="18" fill="#213446">0</text>
+<polyline points="538,147 538,155" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="538" y="173" text-anchor="middle" font-size="18" fill="#213446">2</text>
+<polyline points="296,61 304,61" fill="none" stroke="#213446" stroke-width="1.6"/>
+<text x="290" y="53" text-anchor="end" font-size="17" fill="#213446">1</text>
+<polyline points="85.79999999999998,151 181,151 181,61 538,61 538,151 657,151" fill="none" stroke="#006b76" stroke-width="3.8"/>
+</g></svg>
