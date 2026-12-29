@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 388" width="450" height="388" role="img" aria-labelledby="title desc">
+<title id="title">74x138 三线八线译码器的待接端口</title>
+<desc id="desc">左侧 G1 为高有效，G2A 和 G2B 带反相圆，地址 A、B、C 自上而下。右侧 Y0 至 Y7 都带反相圆，低电平有效。原题未连线。</desc>
+<rect width="450" height="388" fill="white"/>
+<g stroke="#142b46" stroke-width="2.4" fill="white"><rect x="106" y="46" width="238" height="318"/>
+<path d="M43 79H106"/>
+<path d="M43 115H94"/>
+<circle cx="100" cy="115" r="6"/>
+<path d="M43 151H94"/>
+<circle cx="100" cy="151" r="6"/>
+<path d="M43 253H106"/>
+<path d="M43 289H106"/>
+<path d="M43 325H106"/>
+<circle cx="350" cy="78" r="6"/><path d="M356 78H407"/>
+<circle cx="350" cy="114" r="6"/><path d="M356 114H407"/>
+<circle cx="350" cy="150" r="6"/><path d="M356 150H407"/>
+<circle cx="350" cy="186" r="6"/><path d="M356 186H407"/>
+<circle cx="350" cy="222" r="6"/><path d="M356 222H407"/>
+<circle cx="350" cy="258" r="6"/><path d="M356 258H407"/>
+<circle cx="350" cy="294" r="6"/><path d="M356 294H407"/>
+<circle cx="350" cy="330" r="6"/><path d="M356 330H407"/>
+</g><g font-family="Arial, sans-serif" fill="#102940" font-size="22" font-weight="600"><text x="225" y="31" text-anchor="middle" font-size="26">74x138</text>
+<text x="122" y="86">G1</text>
+<text x="122" y="122">G2A</text>
+<text x="122" y="158">G2B</text>
+<text x="122" y="260">A</text>
+<text x="122" y="296">B</text>
+<text x="122" y="332">C</text>
+<text x="328" y="85" text-anchor="end">Y0</text>
+<text x="328" y="121" text-anchor="end">Y1</text>
+<text x="328" y="157" text-anchor="end">Y2</text>
+<text x="328" y="193" text-anchor="end">Y3</text>
+<text x="328" y="229" text-anchor="end">Y4</text>
+<text x="328" y="265" text-anchor="end">Y5</text>
+<text x="328" y="301" text-anchor="end">Y6</text>
+<text x="328" y="337" text-anchor="end">Y7</text>
+</g></svg>

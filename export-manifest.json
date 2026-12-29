@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3036,
-    "sha256": "a039b23b6d9389e1720869bc3ecef4cdb25d46695ced88576bc471a6fc71bb8a"
+    "bytes": 3051,
+    "sha256": "1a408a8669787c4fb3f7d60281a78c3596badc1af46a18839baa546ec0a783c3"
   },
   {
     "path": "tools/publish_policy.py",
@@ -1701,13 +1701,13 @@
   },
   {
     "path": "数字逻辑设计及应用/10_题库/README.md",
-    "bytes": 5053,
-    "sha256": "2ddc200b349cbecd26c5ed0f80a0ce61b2b54dd72e564fc879c2fe13d0e82afb"
+    "bytes": 6152,
+    "sha256": "18973947f1c4517900e3cd200e367f151c7bc68822ea08d05b23317a38ff2d91"
   },
   {
     "path": "数字逻辑设计及应用/10_题库/_标签库.md",
-    "bytes": 5862,
-    "sha256": "a8dc86cd71e15d3656bda80cc77b887f92fbaaf0c0fecd48cccb3f73f24e232c"
+    "bytes": 6131,
+    "sha256": "7866e1831f2666296982a2ec8c75f5cf923f86dcaf44080fbd6f7e7e44b4ea33"
   },
   {
     "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-I5.svg",
@@ -2205,6 +2205,11 @@
     "sha256": "61ab5c6046a8c7c53d8c1e2afa1527ec6bde518c2421f5ba5dd9c7646768dd7c"
   },
   {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电课件-组合-每课一题.svg",
+    "bytes": 1952,
+    "sha256": "305d046fa7a69d3bc87a408eaa28da6c7be988d76f679fc417b85371f1931d2c"
+  },
+  {
     "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2012-07-02_数电期末A卷_题面整理.md",
     "bytes": 12883,
     "sha256": "2cfe19cf8337e1ff0320fc06c99a5de5e1ecc566bd929fba900a325f5fab166d"
@@ -2285,6 +2290,11 @@
     "sha256": "43ababd0bc73e10053edca987e3128c7bafd6c52a37046e7c354ea682599e6d6"
   },
   {
+    "path": "数字逻辑设计及应用/10_题库/实验与课设/组合逻辑电路_课程设计_题面整理.md",
+    "bytes": 3386,
+    "sha256": "5fc2d1952bcf5a2bc531a81d6383eb1963d0dc5df376952503f83df6533eb827"
+  },
+  {
     "path": "数字逻辑设计及应用/10_题库/教材第2章_2.1至2.6题面整理.md",
     "bytes": 8826,
     "sha256": "055a341021317a3834aaa763bac82bef2e33f22b055bd89c3b2ef9d87f7be3d5"
@@ -2295,9 +2305,29 @@
     "sha256": "e092064791fe1cac3984db9648dda254512718ec8977bd087e7b7b7f5864e5a5"
   },
   {
+    "path": "数字逻辑设计及应用/10_题库/课堂练习/Verilog可综合设计_优先编码器_题面整理.md",
+    "bytes": 964,
+    "sha256": "a76052e79ce93a3b0d51fc43cede08960a324f2f57ceba6c46939923b5e0313e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/课堂练习/Vivado入门与仿真_多数表决器_题面整理.md",
+    "bytes": 857,
+    "sha256": "67e4626159ba8e41093e5dae92f4599877e8b5cb649cc143a8a9603756a5f883"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/课堂练习/存储器与可编程逻辑器件_课堂例题_题面整理.md",
+    "bytes": 3722,
+    "sha256": "3a8f6bd261f947ea96b08d659d2e5476f31a4ec24e3ceceb108564bb65df4d3d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/课堂练习/组合逻辑电路_预习与课堂练习_题面整理.md",
+    "bytes": 2948,
+    "sha256": "636af67a60b745a920b55b3431fe8e3abdbde851ad78712ee3dccd8c2cede5cb"
+  },
+  {
     "path": "数字逻辑设计及应用/20_知识/README.md",
-    "bytes": 4582,
-    "sha256": "b70f43166e64bdaa5593f9717ab5fd41afcce2bfec5b00263d9eecc17c5ec2fe"
+    "bytes": 5834,
+    "sha256": "7f2e674acb67e2b93733ca079166cb7abd097fe7603aa963269667f5cd9dc59e"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第01章_引论_S10启动卡.md",
@@ -2321,8 +2351,8 @@
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第05章_组合逻辑电路设计_S10启动卡.md",
-    "bytes": 1727,
-    "sha256": "5a8ba26e0c2daf3eb682e92aeef627d6bbf90ab1b1221daa80fe0217b32f7246"
+    "bytes": 2070,
+    "sha256": "f56ff4fedaaaa2147d4a1ae258cdc95f09b02df64412b56b355afb76a5599db9"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第06章_存储电路_S10启动卡.md",
@@ -2336,68 +2366,68 @@
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第08章_半导体存储器与可编程逻辑器件_S10启动卡.md",
-    "bytes": 1713,
-    "sha256": "3689685e311846edcc09b34228de302b6af818d8469a2693974c3f8660b935c2"
+    "bytes": 2054,
+    "sha256": "4e2789fdeb62725349012609b7b7dec0eb646d439319090898b7d1e12093fcd4"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第09章_数模和模数转换器_S10启动卡.md",
-    "bytes": 1537,
-    "sha256": "9e776c7a2b5af3924f46c3d90518573a0d758b968e33e7a8bc0be38b1aaa20cd"
+    "bytes": 1832,
+    "sha256": "65cdb240a00ebc1f77b736ca8f9e7e371c84519aa43ee9f24fe04f325da98de3"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/S10启动卡/第10章_现代数字系统设计_S10启动卡.md",
-    "bytes": 1582,
-    "sha256": "10e15880437ac06bca0a70b0c63e4aab8694b82ac18045d120329d8452196a9b"
+    "bytes": 2724,
+    "sha256": "682c8554d1897a6856b6c57adbf6dcbadbe77051651f32c8e92d062a546a5c69"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第01章_引论_grounding.md",
-    "bytes": 2590,
-    "sha256": "5d69ea6c50efe030d0cbfc9a30631081c30a85a35c20e9bf1f550c88c6e4854a"
+    "bytes": 2937,
+    "sha256": "dd81e10a15ffbafeaaff4a10a275c1bba39764ff772a6df9d9be4869ee8eb7ab"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第02章_信息的二进制表达_grounding.md",
-    "bytes": 2460,
-    "sha256": "4a7a73a4ee7082cd56b51db2ae1529fc3774adf1c50ae99016563515f4a064e3"
+    "bytes": 2886,
+    "sha256": "567d42e7eb8635018cd686da03da73f689a822a7bd79d50e19af12b45c981c19"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第03章_逻辑代数基础_grounding.md",
-    "bytes": 2445,
-    "sha256": "9919fa93b17ebb02f9c1a399457d790e273d6fe7db87d0dc3eb11e90cdfe4484"
+    "bytes": 2868,
+    "sha256": "d570fe1c98be4842f43d6a8e487a45f3671b4cb64b0261ca90b386acffc4a545"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第04章_逻辑门电路_grounding.md",
-    "bytes": 2208,
-    "sha256": "a342464bab79e40582193e9043049b90d6a6163688d5908cda4cf458cf36a412"
+    "bytes": 2653,
+    "sha256": "a6300d8046e11a9d4b0054988efdd476d7b9ff6bed9ec6b58a5a17d3fec114e5"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第05章_组合逻辑电路设计_grounding.md",
-    "bytes": 2319,
-    "sha256": "03ee250d93114589e08c3d4746ab026e0db5f426a4b6050f4dda53a5ccb53e30"
+    "bytes": 3922,
+    "sha256": "76062ae48be41f06f1b95f99386421161f27cd25937594796f3e6cfe8b6534f9"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第06章_存储电路_grounding.md",
-    "bytes": 2133,
-    "sha256": "1dc55a36e8c19ab093aa1fd3641b5f24fffa9a574af5c6053ab4cd9ed680f664"
+    "bytes": 2582,
+    "sha256": "7a7612d859d1427fbb1afccbca3d12c90ca7a3a07183cf99fdafc92adf98124a"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第07章_时序逻辑电路设计_grounding.md",
-    "bytes": 2184,
-    "sha256": "7ef826c7b9daeb1dac82574f5b9d19db0ee5a1e3f4df147855df7d7b7709e6c6"
+    "bytes": 2636,
+    "sha256": "54cf3217edb8e60686b6638a71d4d4dd86e8994b5cf36fddcd73ba47d6c84ab6"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第08章_半导体存储器与可编程逻辑器件_grounding.md",
-    "bytes": 2172,
-    "sha256": "89388b7821a4d21db1356e1f1bd07868f3a37449bd49b18631d1e81e18bd39ed"
+    "bytes": 4092,
+    "sha256": "99d00117736375ed2bc78de861f851679426d276cdf882a379b3bc7ed02d258e"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第09章_数模和模数转换器_grounding.md",
-    "bytes": 2057,
-    "sha256": "823a45f321d071f4fedf5f4ca009fed9975519f776f756ceb8529bb1cbbf4b3e"
+    "bytes": 3367,
+    "sha256": "01c038063f961aa3ade7de8b4b7fa2fde7324d01aa8b5fd7911f2e9957fb05a0"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/grounding/第10章_现代数字系统设计_grounding.md",
-    "bytes": 2308,
-    "sha256": "b4398cadff74167cb040a88d63065750483cb124a9ec9a14e44a22b4295f9a81"
+    "bytes": 5777,
+    "sha256": "d61b87f46b230cd5cc5db7291f5ae7150620f05972dad3d1f5ee5f2b0e6f2a2c"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第01章_引论_主干讲解.md",
@@ -2421,8 +2451,8 @@
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第05章_组合逻辑电路设计_主干讲解.md",
-    "bytes": 11651,
-    "sha256": "ef2c5fbf410580b86147b8eba9fde35175be2913b35f93c1c352013e6b17b443"
+    "bytes": 13784,
+    "sha256": "1324e27312a068659d2359bf59420c410c4fddd8b28797bd4a999de3df83da95"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第06章_存储电路_主干讲解.md",
@@ -2436,28 +2466,28 @@
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第08章_半导体存储器与可编程逻辑器件_主干讲解.md",
-    "bytes": 9998,
-    "sha256": "bae7272f5d18402d018831ed39d3df3253b71d288d7df693d0a001a1c9e34c4d"
+    "bytes": 12791,
+    "sha256": "aea20504863844d00d7b1eb4d52432485887e4ba00e010410573f9409f6b84dd"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第09章_数模和模数转换器_主干讲解.md",
-    "bytes": 11419,
-    "sha256": "01b0c6fb25ae462a21135bd16c07a31ebc887f298ba5342aed73afde850f6e14"
+    "bytes": 13173,
+    "sha256": "0f32ef94e5630bab42a91c48d5a6b180b78a1adae01de892f0efe9430c7eb0fd"
   },
   {
     "path": "数字逻辑设计及应用/20_知识/主干讲解/第10章_现代数字系统设计_主干讲解.md",
-    "bytes": 12881,
-    "sha256": "a6c3839d030e424c35da43dffa69562d3b8e40c8ed2972be2c17009c65fc039f"
+    "bytes": 21518,
+    "sha256": "c68547909b40a75335b39a2136eff46ae6cc1050f29b5a287ebccd4776b70450"
   },
   {
     "path": "数字逻辑设计及应用/40_派生视图/主题题表.md",
-    "bytes": 20160,
-    "sha256": "79113ea4220fa8b3b2e6071adc5367d459406822de282c0a527786c680129abe"
+    "bytes": 122749,
+    "sha256": "5fd9d9b1c701ec6fc43c3e52a28bb9d9353bd037c58eaaf91e04fe2f1be7d968"
   },
   {
     "path": "数字逻辑设计及应用/40_派生视图/考频矩阵.md",
-    "bytes": 42343,
-    "sha256": "9ac273e1f26ef4fdfdbf8f1592c09e2eff8c66a5b3ab5abc8c4acdd9875e7ad6"
+    "bytes": 44031,
+    "sha256": "dfe965dd8415b695f322290d6d0f21c88a988855f4cc5a155b053e85d6fd53b4"
   },
   {
     "path": "数字逻辑设计及应用/90_缓存/s2-frequency-analysis.json",
@@ -2471,8 +2501,8 @@
   },
   {
     "path": "数字逻辑设计及应用/README.md",
-    "bytes": 2668,
-    "sha256": "f7aa175b4463609b609dde7f47041ebe8b88bfce78539b67d454b0354a465c51"
+    "bytes": 979,
+    "sha256": "a8311f59315d4342c5c956246f0e5dd3eff0b09aecff6e79cbfb25df7771f665"
   },
   {
     "path": "数字逻辑设计及应用/课程口径.md",
