@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="189" viewBox="0 0 416 189" role="img" aria-labelledby="title desc">
+<title id="title">图 3　给定频谱</title><desc id="desc">F(j\omega) 在 \omega=-2 和 2 处为零，两端向外保持为零。两点之间为关于纵轴对称的三角形，峰值位于 \omega=0，原图未标峰高。</desc>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" orient="auto" refX="5.8" refY="3"><path d="M0 0L6 3L0 6Z" fill="#20344a"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g stroke="#20344a" stroke-width="2" stroke-linejoin="round" fill="none" font-family="Cambria,Times New Roman,Microsoft YaHei,sans-serif"><path d="M26 138H373" stroke="#20344a" stroke-width="2" marker-end="url(#arr)"/><path d="M203 148V26" stroke="#20344a" stroke-width="2" marker-end="url(#arr)"/><text x="213" y="22" font-size="19" text-anchor="start" stroke="none" fill="#20344a">F(jω)</text><text x="388" y="142" font-size="20" text-anchor="middle" stroke="none" fill="#20344a">ω</text><text x="85" y="164" font-size="17" text-anchor="middle" stroke="none" fill="#20344a">−2</text><text x="203" y="164" font-size="17" text-anchor="middle" stroke="none" fill="#20344a">0</text><text x="321" y="164" font-size="17" text-anchor="middle" stroke="none" fill="#20344a">2</text><path d="M85 138 203 58 321 138" stroke="#006c80" stroke-width="3" /></g>
+</svg>
