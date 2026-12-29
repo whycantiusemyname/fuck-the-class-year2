@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="353" viewBox="0 0 360 353" role="img" aria-labelledby="t d">
+<title id="t">图 5.1　B 源频率调节旋钮</title><desc id="d">旋钮外圈按顺时针方向依次标 0.1 至 1.0，相邻标线差 0.1，无更细分度。三角指针位于左下方，略低于 0.1 刻线。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Cambria,Microsoft YaHei,sans-serif" font-size="19" text-anchor="middle" fill="#102339">
+<path d="M100 338A160 160 0 1 1 260 338L225 277A90 90 0 1 0 135 277Z" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<circle cx="180" cy="199" r="76" stroke="#102339" stroke-width="2.3" fill="white"/>
+<circle cx="155" cy="238" r="12" stroke="#102339" stroke-width="2.3" fill="white"/>
+<path d="M133 259L130 282L151 269Z" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<path d="M116.36 262.64L97.27 281.73" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="85.95" y="299.05" font-size="23">0.1</text>
+<path d="M93.07 222.29L66.99 229.28" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="51.53" y="239.42" font-size="23">0.2</text>
+<path d="M93.07 175.71L66.99 168.72" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="51.53" y="170.58" font-size="23">0.3</text>
+<path d="M116.36 135.36L97.27 116.27" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="85.95" y="110.95" font-size="23">0.4</text>
+<path d="M156.71 112.07L149.72 85.99" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="145.58" y="76.53" font-size="23">0.5</text>
+<path d="M203.29 112.07L210.28 85.99" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="214.42" y="76.53" font-size="23">0.6</text>
+<path d="M243.64 135.36L262.73 116.27" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="274.05" y="110.95" font-size="23">0.7</text>
+<path d="M266.93 175.71L293.01 168.72" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="308.47" y="170.58" font-size="23">0.8</text>
+<path d="M266.93 222.29L293.01 229.28" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="308.47" y="239.42" font-size="23">0.9</text>
+<path d="M243.64 262.64L262.73 281.73" stroke="#102339" stroke-width="2.5" fill="none"/>
+<text x="274.05" y="299.05" font-size="23">1.0</text>
+<text x="180" y="208" font-size="23">旋钮</text>
+
+</g></svg>

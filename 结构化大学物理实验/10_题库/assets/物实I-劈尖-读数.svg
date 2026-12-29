@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="299" viewBox="0 0 704 299" role="img" aria-labelledby="t d">
+<title id="t">图 7-2　劈尖与条纹读数位置</title><desc id="d">沿垂直于条纹的方向，依次读取劈尖端头、选定条纹、相隔 n 条的条纹和纸边的位置。两条纹间距为 Lₙ，端头至纸边的总长为 L，纸厚为 d。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Cambria,Microsoft YaHei,sans-serif" font-size="19" text-anchor="middle" fill="#102339">
+<path d="M42 91L604 21L606 35L42 105H610V119H42Z M570 40V104H579V39Z" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<path d="M42 194L680 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M42 150L42 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M102 150L102 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M132 150L132 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M162 150L162 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M282 150L282 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M312 150L312 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M342 150L342 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M470 150L470 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M500 150L500 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M530 150L530 194" stroke="#102339" stroke-width="2" fill="none"/>
+<path d="M570 150L570 194" stroke="#102339" stroke-width="2" fill="none"/>
+<text x="42" y="217" font-size="21">x₀</text>
+<text x="102" y="217" font-size="21">xᵢ</text>
+<text x="342" y="217" font-size="21">xᵢ₊ₙ</text>
+<text x="570" y="217" font-size="21">x<tspan dy="5" font-size="14">L</tspan></text><path d="M102 229V248H342V229 M42 232V280H570V232 M614 37H653V105H614" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<text x="222" y="242" font-size="19">Lₙ</text>
+<text x="305" y="274" font-size="19">L</text>
+<text x="669" y="78" font-size="19">d</text>
+<text x="580" y="144" font-size="19">夹纸处</text>
+<text x="225" y="172" font-size="19">…</text>
+<text x="410" y="172" font-size="19">…</text>
+
+</g></svg>

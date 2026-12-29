@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="312" viewBox="0 0 1012 312" role="img" aria-labelledby="t d">
+<title id="t">图 6-5、6-6　稳压二极管接线</title><desc id="d">电源经开关接滑线变阻器固定端 A、B，从滑片 C 和 B 取电。左图电流表外接，电压表只跨被测元件。右图电流表内接，电压表跨电流表与被测元件的串联支路。左图二极管正向，右图反向。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Cambria,Microsoft YaHei,sans-serif" font-size="19" text-anchor="middle" fill="#102339">
+<g transform="translate(0,0)"><path d="M40 144V113L21 79 M40 76V53H147V91 M133 91H161V201H133Z M147 201V249H451V181 M40 158V249H147 M17 144H63 M29 158H51 M161 170H199V53H451V117 M188 162L161 170L188 178 M372 53V249" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<circle cx="372" cy="53" r="3"/>
+<circle cx="372" cy="249" r="3"/>
+<circle cx="147" cy="249" r="3"/>
+<circle cx="308" cy="53" r="23" stroke="#102339" stroke-width="2.3" fill="white"/>
+<circle cx="372" cy="151" r="23" stroke="#102339" stroke-width="2.3" fill="white"/>
+<text x="372" y="158" font-size="19">V</text>
+<text x="308" y="60" font-size="19">mA</text>
+<text x="275" y="42" font-size="19">+</text>
+<text x="341" y="42" font-size="19">−</text>
+<text x="356" y="119" font-size="19">+</text>
+<text x="356" y="192" font-size="19">−</text>
+<text x="68" y="157" font-size="19">E</text>
+<text x="64" y="99" font-size="19">K</text>
+<text x="117" y="90" font-size="19">A</text>
+<text x="117" y="215" font-size="19">B</text>
+<text x="181" y="153" font-size="19">C</text>
+<text x="104" y="151" font-size="19">R₀</text>
+<path d="M451 117V131 M451 167V181 M430 131H472L451 167Z M430 167H472" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<text x="478" y="122" font-size="19">+</text>
+<text x="478" y="191" font-size="19">−</text>
+<text x="250" y="291" font-size="19">正向</text>
+</g><g transform="translate(506,0)"><path d="M40 144V113L21 79 M40 76V53H147V91 M133 91H161V201H133Z M147 201V249H451V181 M40 158V249H147 M17 144H63 M29 158H51 M161 170H199V53H451V117 M188 162L161 170L188 178 M244 53V249" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<circle cx="244" cy="53" r="3"/>
+<circle cx="244" cy="249" r="3"/>
+<circle cx="147" cy="249" r="3"/>
+<circle cx="308" cy="53" r="23" stroke="#102339" stroke-width="2.3" fill="white"/>
+<circle cx="244" cy="151" r="23" stroke="#102339" stroke-width="2.3" fill="white"/>
+<text x="244" y="158" font-size="19">V</text>
+<text x="308" y="60" font-size="19">mA</text>
+<text x="275" y="42" font-size="19">+</text>
+<text x="341" y="42" font-size="19">−</text>
+<text x="228" y="119" font-size="19">+</text>
+<text x="228" y="192" font-size="19">−</text>
+<text x="68" y="157" font-size="19">E</text>
+<text x="64" y="99" font-size="19">K</text>
+<text x="117" y="90" font-size="19">A</text>
+<text x="117" y="215" font-size="19">B</text>
+<text x="181" y="153" font-size="19">C</text>
+<text x="104" y="151" font-size="19">R₀</text>
+<path d="M451 117V131 M451 167V181 M430 167H472L451 131Z M430 131H472" stroke="#102339" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<text x="478" y="122" font-size="19">−</text>
+<text x="478" y="191" font-size="19">+</text>
+<text x="250" y="291" font-size="19">反向</text>
+</g>
+</g></svg>

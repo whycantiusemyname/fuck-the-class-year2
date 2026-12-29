@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2987,
-    "sha256": "f911115813e9eae39ff078c29d8dd2e4a8097bab242f3a5524f59a22b9b845ed"
+    "bytes": 2996,
+    "sha256": "8fe8dea32c4624540312c1755f0d07646512f8ffd152b1dee00373a3c5d70e77"
   },
   {
     "path": "tools/publish_policy.py",
@@ -176,13 +176,13 @@
   },
   {
     "path": "信号与系统/10_题库/README.md",
-    "bytes": 3404,
-    "sha256": "9e96951ed20cd14de25d976d0837b5cb3ae19e387c46b6db97f76f65d5ca0349"
+    "bytes": 3574,
+    "sha256": "d9ecdbd2bfce249e442f1ee30e87ac347a7da316c121651fcb23aa4830dbc53e"
   },
   {
     "path": "信号与系统/10_题库/_标签库.md",
-    "bytes": 3843,
-    "sha256": "85a55456d83b482247d21cb5986abd792c51ae785ead1ddfd6c14740d683c86f"
+    "bytes": 4036,
+    "sha256": "2a29b32c5bd3349ef34d4cc48eefd6954a78cc75ba836a2de9265b09723ee64a"
   },
   {
     "path": "信号与系统/10_题库/assets/信号-2019-2020-2_信号与系统期末A卷-1.svg",
@@ -385,6 +385,46 @@
     "sha256": "d8b7113e2d6f49ad8103d3048e84648bdf1c9c1f858b085f8b1975f5e83c48a5"
   },
   {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-1.svg",
+    "bytes": 5120,
+    "sha256": "258f2db6348ef1a7105965080d71eacb989f358ec087e48ad0395157cc39ad88"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-2.svg",
+    "bytes": 1494,
+    "sha256": "69528cb245a9b221c333b27a881dda5dc664a504d25cae02b589e30d012d7bb8"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-3.svg",
+    "bytes": 2360,
+    "sha256": "7e653d7dbb497c5051c384effab26a110f15a88db75c27c3174348987c767a13"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-4.svg",
+    "bytes": 3320,
+    "sha256": "ff83fe54d8d91135462a57e9baa0608bb8ab36a8f635ec811cede2363142e8aa"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-5.svg",
+    "bytes": 1725,
+    "sha256": "e78bbff3cd735bcabec9ab3f4a1a10b4520c2777adbb44708c9e9428cc00b357"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-6.svg",
+    "bytes": 2895,
+    "sha256": "89c6931374607b2bf297329163093bb80a4d4a7c714432d7f54e955d0ebb7411"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-7.svg",
+    "bytes": 1631,
+    "sha256": "9e69f086d291b50f70f972f2631bad4fa03b363c4aae4098e3588cb1dfa2d7b9"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习三-8.svg",
+    "bytes": 2729,
+    "sha256": "bcfb901b7b40947df4be0626b243c9e6375ac394b761eb29e4b08caff1c94c16"
+  },
+  {
     "path": "信号与系统/10_题库/assets/信号-期末练习二-1.svg",
     "bytes": 2461,
     "sha256": "39f02545d1ffed2699095e625c5ddd43dbdbd48ac0ad3e64dba386fb8ef5f948"
@@ -398,6 +438,21 @@
     "path": "信号与系统/10_题库/assets/信号-期末练习二-3.svg",
     "bytes": 1619,
     "sha256": "db1519772448abbc312020ae2c498042078fe83dac809b67088b01eb7f015232"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习四-1.svg",
+    "bytes": 1566,
+    "sha256": "63ad6a0d6c68837d37642bc85aca3d8fdf33ade8546c7f47b971ba191a1f2442"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习四-2.svg",
+    "bytes": 1433,
+    "sha256": "d960195fa0cb8342a71db27dcc3f43bfa4f36bcd95949aa4d356c4d0e0ea1a60"
+  },
+  {
+    "path": "信号与系统/10_题库/assets/信号-期末练习四-3.svg",
+    "bytes": 2932,
+    "sha256": "241463f80195f7b3db7994726aa4029bf7da88a464e27922c5c37949ca81d217"
   },
   {
     "path": "信号与系统/10_题库/历年试卷/期末/2019-2020-2_信号与系统期末A卷_题面整理.md",
@@ -430,9 +485,19 @@
     "sha256": "95bd66df1dbf6a0bad4d2b46328a23658976dae141e71a92e623f3c9ba06d998"
   },
   {
+    "path": "信号与系统/10_题库/复习资料/期末练习三_题面整理.md",
+    "bytes": 12472,
+    "sha256": "452489dea7545a7f22572e90f4424673d8f86671b685f5f362c655fa53c1980f"
+  },
+  {
     "path": "信号与系统/10_题库/复习资料/期末练习二_题面整理.md",
     "bytes": 4251,
     "sha256": "50e08044d78b308ba8416458f276e2321914e3e2a0c43547b58522d06ebe318e"
+  },
+  {
+    "path": "信号与系统/10_题库/复习资料/期末练习四_题面整理.md",
+    "bytes": 8835,
+    "sha256": "239942281cc26901bad322bd9a3827865b86b93c1e398a97335c449bb2f3ab45"
   },
   {
     "path": "信号与系统/10_题库/实验与课设/2026_课程设计选题_题面整理.md",
@@ -626,18 +691,18 @@
   },
   {
     "path": "信号与系统/40_派生视图/主题题表.md",
-    "bytes": 48679,
-    "sha256": "7c7ec9cd2dd2ae0b7bdbdd35bc5c8639bfe797baabec900f09e1709099a9e768"
+    "bytes": 56700,
+    "sha256": "2334454a3bd6657c9aed772340d12c366f7d559dca25c4688d6a721ba04549fd"
   },
   {
     "path": "信号与系统/40_派生视图/考频矩阵.md",
-    "bytes": 23229,
-    "sha256": "15810879c25dfbe00f2dd5cbd6fbe7d3c1a8f88ea63b0f3c14a34dc72f236dd6"
+    "bytes": 23640,
+    "sha256": "bfea95c077173b532aa95a7aa147d81f494cae08d76bc80f5e2d6e6ca2599677"
   },
   {
     "path": "信号与系统/README.md",
     "bytes": 2010,
-    "sha256": "753f0a3cf1175b97c38a4dde6d120c3656c94ab6a8d2aedcfca5528c2cda997d"
+    "sha256": "d2d211ff970147be2c755c600cbeaa5f79403319df0e3bec449df53d74e14aa1"
   },
   {
     "path": "信号与系统/课程口径.md",
@@ -1600,9 +1665,519 @@
     "sha256": "a171b9101e943d3b4cfea264da787d9dbc7ed1f4feac110403f9990e2c51009c"
   },
   {
+    "path": "数字逻辑设计及应用/10_题库/README.md",
+    "bytes": 4345,
+    "sha256": "2707a44525eb0f1256c926eb9fa2cdb971c4d95593bb5bf759f19f7a1ab7eb01"
+  },
+  {
     "path": "数字逻辑设计及应用/10_题库/_标签库.md",
-    "bytes": 2128,
-    "sha256": "9d88bef204256323e9d38d88c4697c0f51764a17cce1ff1eb6a94c51d2aeac2a"
+    "bytes": 5620,
+    "sha256": "bc1d9ca90fcf337d3adecd7aff644cb73096372123aba9fd885c69233d42a072"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-I5.svg",
+    "bytes": 1401,
+    "sha256": "510253a08db09450e7e37677139e368e30599e18a7e8b26e5d1c9fff917e7067"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-I9.svg",
+    "bytes": 4041,
+    "sha256": "b7d3e8470ff81278cacb46674c6f6dafe4a6e7bc595f4f5198fd5b5004f86ef0"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-III-dev.svg",
+    "bytes": 2172,
+    "sha256": "3b4ee28c641e85996f877ac8690b484afebed625ca36fe7870e4b7f22161356c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-III-wave.svg",
+    "bytes": 1408,
+    "sha256": "437ab8f27683d359fcd7b7d13a2d0c99e40fc304cc1d7904ac83646264d27e8b"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-IV.svg",
+    "bytes": 5760,
+    "sha256": "0f0b041b6c5d118737a954baa91f6821d047df310988e50771fbd4152cadebe1"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2012-07-02-VI.svg",
+    "bytes": 1319,
+    "sha256": "7d722306f2f579287237c20263d27d6a317b3ef6ebd806a831f3168f4d2b109d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-II2.svg",
+    "bytes": 2535,
+    "sha256": "5d2b30e3afd0b3ffc45704b5f521601b87b30182a63a7a34045f203b57809a9c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-II5.svg",
+    "bytes": 2375,
+    "sha256": "2d95afc6229501382975954eba93c0a6cd682c698f17ffd5541de2363f747238"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-III-wave.svg",
+    "bytes": 1531,
+    "sha256": "8481d4c68998eb58d3b67da9d4b5fcd6274ba62e9ceea91c8b575235261e840b"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-III.svg",
+    "bytes": 4841,
+    "sha256": "68741a14a75656ae029a8b09ffa5aa18c80ad6ee1adacd9805b0ff814fe68ff0"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-IV.svg",
+    "bytes": 7015,
+    "sha256": "8615d654d9fff1f5e40fa261de16c7cd427c55a2aafec19b83d10d7803599f06"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-VI.svg",
+    "bytes": 1325,
+    "sha256": "99fc957ecd6caec7b1844e75ae7e0a89173979073a2c9e854224f1aa336650fc"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2013-07-05-VII.svg",
+    "bytes": 6437,
+    "sha256": "018803cf122d387657750199f429a510b26ef9fd3f95c67ea042395cf50c7186"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-I9.svg",
+    "bytes": 4041,
+    "sha256": "cd0427fffd6a5fa109322a054709be1b389cb65146933356ebcce39c94d42a9e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-II5-cell.svg",
+    "bytes": 4538,
+    "sha256": "62d26ec52e12b0639d6f4596464d2427e88baf1ad14500213aeb6c76cec7b615"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-II5-grid.svg",
+    "bytes": 13040,
+    "sha256": "8b186b74205c15a723f01e809930e24b2bb373af1bf9d24269f5b7b4222ae6bf"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-III.svg",
+    "bytes": 6860,
+    "sha256": "a0931942b590bf7ceccd4fe390452efb351ccfdf7f5d538d6d9d166c353829f3"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-V-wave.svg",
+    "bytes": 3217,
+    "sha256": "2242684ec862bf044cc190f639ed0a27bbdfeff188db8c6cf2c6ccf88caf4f6f"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2014-07-10-V.svg",
+    "bytes": 3832,
+    "sha256": "d371917b97c9197f646d36eb7116f1280f67308f8cc4b8ec18cbbb15cbfdbc87"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2015-07-13-II5.svg",
+    "bytes": 3689,
+    "sha256": "65c6a7b015a790ef99bc7141f697fa9d03e0dca43ecbaa9345f164e8ac5e1bf9"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2015-07-13-III-wave.svg",
+    "bytes": 1844,
+    "sha256": "3215b72ae4f9e3971a6ba3bf946c94c90d52f30eec6bd1a367002ff8d6af800a"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2015-07-13-III.svg",
+    "bytes": 4666,
+    "sha256": "7019c58bd313c725b65ad72e4781ca7d7c7fb7b6bb77ec179424cacf082300c7"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-I10.svg",
+    "bytes": 4046,
+    "sha256": "71981d1d6c2f93bcd8fc7bb95806f2c6cb921e3ff4bbc52c4bdb32cfd6492b15"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-II4.svg",
+    "bytes": 8922,
+    "sha256": "a5a5042fa701b02832997971bce1073e228eef1d5ef2d2d4b0d964509ca30bce"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-II5.svg",
+    "bytes": 6545,
+    "sha256": "832954a9d5388de56b8ee6f322ab8d30970e3befcfa4519e080db6f61b270347"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-III.svg",
+    "bytes": 4812,
+    "sha256": "31e0b3a603eef1af54575216742603e3c2a1f461ea2d5a21bbbd4f925dec2580"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-IV-wave.svg",
+    "bytes": 1537,
+    "sha256": "0af549fc94ddd3e61429878747c6ab24da71946d3ead1874cc9e49e265fd289c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-01-07-IV.svg",
+    "bytes": 8819,
+    "sha256": "507d380fe9c4096b352c2e324e683b9730db74b1217d809d9bf0cd505e04d926"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-II1.svg",
+    "bytes": 4293,
+    "sha256": "b68343c2bb72f5bcc94d43e1395374607fc23c12fe44d71dc6714d0e030ca775"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-II2.svg",
+    "bytes": 8748,
+    "sha256": "18f5e26813a14b25a22f98f5cbf4dc9652b00b4965d82f4e48e0e9815ce59e58"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-II5.svg",
+    "bytes": 4091,
+    "sha256": "30eeb78fd82011c44e9ecdfd536389eb64a90d7ea7c887a34705cbe0f66922a3"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-III.svg",
+    "bytes": 4973,
+    "sha256": "53ad2567fd1f0ec42daf9a0f5949637cac88d47ecd4e37af2ba0266ffe1e949d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-IV-wave.svg",
+    "bytes": 1808,
+    "sha256": "727f8a8de5e18370a71c8aeebcc046088c932ffb4c7b04a56181515fd1cc69bd"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-IV.svg",
+    "bytes": 4658,
+    "sha256": "ba7b7949e00a710085509f0c577a059f9a01b9590e6d614576906e2d99cbb0f8"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2016-06-29-V.svg",
+    "bytes": 6720,
+    "sha256": "7e5d52849531d1935e0f989129798baf8d245bf37f23743c64fdb7e94edad420"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-I10.svg",
+    "bytes": 4999,
+    "sha256": "4af0cc384f71e8945e41984427cc9caf0d8fe18afbaf9bd775faa1431de1aa07"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-I11.svg",
+    "bytes": 3576,
+    "sha256": "d26eb6e0c1267ab22559c6e8f98ea1dce74b6f0100be14184398cab05c30af2c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-II1.svg",
+    "bytes": 2365,
+    "sha256": "4f4cfad3d6453bb4ecec17b4d6aef42b83db3d9e09abc780b4d177cbcea2718f"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-II3.svg",
+    "bytes": 3590,
+    "sha256": "9cb457921495ceca04e815069d72264e8a52f2cbbb3e41030475faa00e5b1899"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-III-wave.svg",
+    "bytes": 1828,
+    "sha256": "90052b0a5e9f41f73f1f496760f9fdd740c5b5e9c3f7b4ce50e7f24771e865f7"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-01-10-III.svg",
+    "bytes": 4640,
+    "sha256": "bda90e1d5ab60c392c4b7a9ab934f186436e805fe2d4e57e51ac8c5cbe184361"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-07-05-III-clock.svg",
+    "bytes": 1690,
+    "sha256": "3a411fd59c7cb78b1a2ce3b5c6225b6f5c8da3da85ed8dee0f02305b8a191c44"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-07-05-III.svg",
+    "bytes": 3732,
+    "sha256": "ccaf3a8e3119740d5407adf84f1799ad27a70e4ce71e95584a85e8212b6101a4"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-07-05-IV-pins.svg",
+    "bytes": 7089,
+    "sha256": "4cbad07e2522d4cf531d73cc1d01dde1d5e8b6427789b3bae8bebd181a5a024c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-07-05-IV.svg",
+    "bytes": 2110,
+    "sha256": "4fc26ba0b4a0dd0c74b7c5430b3bfbb0f392fc9450dcee6c31f823785d67b6fe"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2017-07-05-V.svg",
+    "bytes": 5659,
+    "sha256": "65ab775c8f5b9a042ad7e829a550d28ae48745fbb3381a429162667b8dd9c937"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-01-17-I3.svg",
+    "bytes": 3842,
+    "sha256": "8f6d38a6f4080d7d5882544f92de0373b4bde0e58621daf7615bea868b2e8bae"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-01-17-IV.svg",
+    "bytes": 4659,
+    "sha256": "a1f2aaf474f752a10582dc1f07f0f95592a53171dddb14f06f2f09b43daf6cbd"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-01-17-VI.svg",
+    "bytes": 5273,
+    "sha256": "4131a2b9155feab970183f8923fcd428ae1f7c5f9ba977f9aeb321f6cc3bc95c"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-I3.svg",
+    "bytes": 5394,
+    "sha256": "e653ea22f1bfc951200b976ba69323b756a202b190bdd2bf9e9e38742a652e63"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-I4.svg",
+    "bytes": 2299,
+    "sha256": "c24e2cf10f85b10e6d8f0c57b121db5706d54d1e558f1a27c424b923e6b1644e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-I6.svg",
+    "bytes": 3997,
+    "sha256": "1f3fa8d46feef9563bcc929fc1f0bdd4214c654abec7818ef358d9528fa71d7e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-I8.svg",
+    "bytes": 2969,
+    "sha256": "b9392f346a0e4c040b270a4f750ea21bdfe7552c42b2df38461192277202f56d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-II4.svg",
+    "bytes": 2310,
+    "sha256": "b0e8e85a1e60fd12cb56214d36d2ad4aba4ba5010920fb54744f4b55196a00bb"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-III-time.svg",
+    "bytes": 1753,
+    "sha256": "ac3001770822033efd2546bff8c879b11e365cffa21623c738c9c5548080cf36"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-III.svg",
+    "bytes": 5102,
+    "sha256": "0241666d7f2050d39c9785bc4c2b10ab62d25112f25f567c05dd7e5814e59bd5"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-IV.svg",
+    "bytes": 5067,
+    "sha256": "f4589c58642690ed1f17f774da71ecb3973e9aa08ee3924dbdff1add07b2c0e6"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2018-07-05-V.svg",
+    "bytes": 5515,
+    "sha256": "12d4bce19c165e753294a32283f936927008b38950357d9e677ff6993ae5f12e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-I1.svg",
+    "bytes": 4038,
+    "sha256": "6a13e54d890fc4422b82c939fe43182afa5cb3fc6466ba9bb849921694bbccb7"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-I2.svg",
+    "bytes": 3159,
+    "sha256": "2edad385ce1b0405dd22fefadbbe398e2e062a48dec98331e11875b8ee87c43a"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-I9.svg",
+    "bytes": 4599,
+    "sha256": "06d2e01976aea39c956871c587103f2d2cf37de7a96786fe3e3d6fd59567dd9a"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-II2.svg",
+    "bytes": 2984,
+    "sha256": "471329c79de7d261f860fcc88156ff918ed3d6564be0f6ab40f5fae28646ac90"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-II4.svg",
+    "bytes": 3657,
+    "sha256": "4cc3a8f879db6068c610a8f10dd895891264690479ed07145be3919305016c84"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-IV-time.svg",
+    "bytes": 1753,
+    "sha256": "ac3001770822033efd2546bff8c879b11e365cffa21623c738c9c5548080cf36"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-IV.svg",
+    "bytes": 4035,
+    "sha256": "1b7fb576dab2e474b40f737c460478d4d548a66cf96cf4aaded994e1c9864826"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-V.svg",
+    "bytes": 5057,
+    "sha256": "572eabc9aeb830f29644db8f1ae54e5b34b49c223c446a6cad43f0e065f6e203"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-01-09-VI.svg",
+    "bytes": 5515,
+    "sha256": "12d4bce19c165e753294a32283f936927008b38950357d9e677ff6993ae5f12e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-I1.svg",
+    "bytes": 3025,
+    "sha256": "09f72c4f75e481a0f2eddd5c8a88e914fca42739977e39d9dd8232d07c052965"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-I2.svg",
+    "bytes": 2524,
+    "sha256": "d4266c510bfafefd15ebd439475b9b1b875fdc114bdbd759eec84700cc678812"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-II1.svg",
+    "bytes": 4093,
+    "sha256": "88f3271973a719f69561860fa82816ffbe3a09e15cc9133f7a770d3ccff0fe67"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-II2.svg",
+    "bytes": 2133,
+    "sha256": "2adcad55928fe8d9aa6deab94a03c79e52c630dae8875cd9d1573cc333969b37"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-II3.svg",
+    "bytes": 2357,
+    "sha256": "ce3af5c6cf15de6819c510740fb58030d8888b775c434b9f5b48434fcaaea4c4"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-II5.svg",
+    "bytes": 2973,
+    "sha256": "e4380c24c1f9cc80f693bb9112b119f6fd9417b9518ec37047c384e149c71979"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-III.svg",
+    "bytes": 2124,
+    "sha256": "d8429ff1613b4fcc24ad33460648904cef28991a315dcb3cf39433a6d42dbea0"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-IV-time.svg",
+    "bytes": 1620,
+    "sha256": "b656ca4540b4f67d1dce4802eeeffedb3911e1c140885580500744ca81ee4b38"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2019-07-02-IV.svg",
+    "bytes": 3382,
+    "sha256": "c2bd50c2fb2d4dc94057ca458ef71af10b9bb29cff02f76af2ce13cb38a2bb07"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-I4.svg",
+    "bytes": 3405,
+    "sha256": "1bce9e635ab3f9f9c8f3433b9fa3587bdcd6a7222c8e3b27f6f706d09507af6b"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-II2.svg",
+    "bytes": 4000,
+    "sha256": "4d9abee887bfacbb72d8f629c81a2851739f9471c251b363392bf46e04d4c0e6"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-II3.svg",
+    "bytes": 4796,
+    "sha256": "8ef10e2ece8afd1cc1184d82ee997fa66deebc56c9c716fd05525fe1d0bc0ef4"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-III.svg",
+    "bytes": 4090,
+    "sha256": "40e34f1d0ba411bc0037ba3e79fbe42de1f38d153e7c79fab45b55db2162fd5e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-IV.svg",
+    "bytes": 4779,
+    "sha256": "ae7df0c9e8541816b5414a050abf62cdb010bab7c14f783d9df9e2b2fdb6da66"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-01-09-VI.svg",
+    "bytes": 8085,
+    "sha256": "a32041b3d02f960c6965a0f9aeec05571583c821f07fe0fb2d0bd31a2c7bf46e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-08-25-II8.svg",
+    "bytes": 4263,
+    "sha256": "1fe15f7c577fb4524ce52e52d7690ba071f4887df1f66f8452ffbf69c48523d6"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-08-25-III.svg",
+    "bytes": 2973,
+    "sha256": "ca40d0e1e8147068b69446ea7f4131e00e41b7016da16e4274ab1ba945487570"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-08-25-IV.svg",
+    "bytes": 3318,
+    "sha256": "ae4545959e155bc0df69f2bc58efc4c869af9e4f036ee845dc2cf4cdb6ea4ab2"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-08-25-V.svg",
+    "bytes": 4546,
+    "sha256": "be4c9b59fce59fabb182c597ba3638c9c8a0c2dd5215640a2b6281a7f2357b0e"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/assets/数电-2020-08-25-VI.svg",
+    "bytes": 6274,
+    "sha256": "f402dfe06189e05f8705b2165c9f0e9fb0468b5d09e66d3794c81a1992d9f539"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2012-07-02_数电期末A卷_题面整理.md",
+    "bytes": 12883,
+    "sha256": "2cfe19cf8337e1ff0320fc06c99a5de5e1ecc566bd929fba900a325f5fab166d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2013-07-05_数电期末A卷_题面整理.md",
+    "bytes": 12125,
+    "sha256": "4e69dd5d288b8c11a27242b1a15631eeb8db9a5d7052011db8b3f05a88845fb3"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2014-07-10_数电期末A卷_题面整理.md",
+    "bytes": 12968,
+    "sha256": "ecf5454b0214feb942e71ef7b33d868a49883841e51697f1e23a86a43cf93715"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2015-07-13_数电期末A卷_题面整理.md",
+    "bytes": 9261,
+    "sha256": "1ec01d90225025938d16e1ea38574e9d37e2a0d178f149c25a7a7621c8a9c85d"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2016-01-07_数电期末A卷_题面整理.md",
+    "bytes": 11609,
+    "sha256": "8fea768653d2f367d0d16d960f5d438d0b5064d04d65c16ead88e2111910360b"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2016-06-29_数电期末A卷_题面整理.md",
+    "bytes": 9662,
+    "sha256": "db022c898b814060cb5f410272a45ae88910fc7ff4148700e7dbcc6b5913e7e9"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2017-01-10_数电期末A卷_题面整理.md",
+    "bytes": 14118,
+    "sha256": "d86460c25e7454e7db2d9a7d1acbf7bffa04200ba9c7d08d2c2012f6d4bb23ac"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2017-07-05_数电期末A卷_题面整理.md",
+    "bytes": 10354,
+    "sha256": "297f473c667a54b68bb6415ea3be99eee7fe4c6adb98f6af68042274a8aba23b"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2018-01-17_数电期末A卷_题面整理.md",
+    "bytes": 9809,
+    "sha256": "a48ae84587ed14b130b3c41ae9f01c5f7cee843f5c29e26799ada509f861d1b3"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2018-07-05_数电期末A卷_题面整理.md",
+    "bytes": 12057,
+    "sha256": "c93481cddf0c702d4b57b14af8e4b55788e670858351127382784e66bae32eb4"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2019-01-09_数电期末A卷_题面整理.md",
+    "bytes": 12654,
+    "sha256": "28f51a8e17151f4c2d60b48129611ed18388e43d1e52e779cbf17f1055f9a3d5"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2019-07-02_数电期末A卷_题面整理.md",
+    "bytes": 10881,
+    "sha256": "dc899c73901ebcb40e5ea5dc7ded80698bc8100b7c6b308159e7f1e3f05ae37f"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2020-01-09_数电期末A卷_题面整理.md",
+    "bytes": 12764,
+    "sha256": "b027f92ea7447028767a2c64bf952722cd570b833ac019443c752f873198b0f7"
+  },
+  {
+    "path": "数字逻辑设计及应用/10_题库/历年试卷/期末/2020-08-25_数电期末A卷_题面整理.md",
+    "bytes": 16726,
+    "sha256": "32f854266deea5ff99eacc4869c5cff9480138cb1fe3704d411311cdb22d8b19"
   },
   {
     "path": "数字逻辑设计及应用/10_题库/教材第2章_2.1至2.6题面整理.md",
@@ -1771,13 +2346,13 @@
   },
   {
     "path": "数字逻辑设计及应用/40_派生视图/主题题表.md",
-    "bytes": 2229,
-    "sha256": "a4e62d659bdf5bac5a146e180749749583defebd76363425d5b5d927e570b526"
+    "bytes": 18888,
+    "sha256": "9860e950d4f5919b6261027e97d2eb6cc665437b587fcba2944c7476ffb19504"
   },
   {
     "path": "数字逻辑设计及应用/40_派生视图/考频矩阵.md",
-    "bytes": 672,
-    "sha256": "ed36d41831e77888f7e3d1968fa4e5200d21d370e2e87a9313978bdf14835dce"
+    "bytes": 47800,
+    "sha256": "848459b936c23cdcd26c7bd5c9d5508fcdde5c4b485b44a754021261d2d4291e"
   },
   {
     "path": "数字逻辑设计及应用/90_缓存/s2-frequency-analysis.json",
@@ -1791,8 +2366,8 @@
   },
   {
     "path": "数字逻辑设计及应用/README.md",
-    "bytes": 2080,
-    "sha256": "9734ca56a93428682caead48c0b7c673ff9610da002f801073aeba43fcdc9fae"
+    "bytes": 2668,
+    "sha256": "c9387e5d1fceed194f96dcf0e3358bfff116c190669618b20fb7a881c9bb4c42"
   },
   {
     "path": "数字逻辑设计及应用/课程口径.md",
@@ -3346,13 +3921,13 @@
   },
   {
     "path": "概率论与数理统计/README.md",
-    "bytes": 1462,
-    "sha256": "c1328e9f44b176accdaf251db5841685cd320f4ad22b9c1680ebb5a543c0f213"
+    "bytes": 1546,
+    "sha256": "25a6e5408da7afda9dd98862ad445bb1484171a426353d3654108c0a7c586975"
   },
   {
     "path": "概率论与数理统计/课程口径.md",
-    "bytes": 1287,
-    "sha256": "5c47fa51757ae517f29878c9374e00f60158ea57905abeface004a9cac15f200"
+    "bytes": 1567,
+    "sha256": "edb5bf559d9493b11830f78dfa6a1bb6e5555228abaf9e4940cbcb722fd10af6"
   },
   {
     "path": "结构化大学物理实验/00_原材料/实验指导/2026秋_大学物理实验I指导书_普通班.pdf",
@@ -3366,18 +3941,63 @@
   },
   {
     "path": "结构化大学物理实验/10_题库/README.md",
-    "bytes": 3008,
-    "sha256": "f9d1453f9d69191b16d6afb05ffd92b704e1075f1ecf66bb3a7b5e597fbb064f"
+    "bytes": 5085,
+    "sha256": "dc6d8e1939eb329446daa64ab62e7452913880bd7d018d7c093c6c3e85b2d124"
   },
   {
     "path": "结构化大学物理实验/10_题库/_标签库.md",
-    "bytes": 7890,
-    "sha256": "347fcf48b8422ae2f39c5222d6f5db34df4ea417677a9d490e797163c550d1d6"
+    "bytes": 8314,
+    "sha256": "4f70d8f0acfa759148f4e52a10673f3eb5e00c6a8c6cc7af9152bda22e00b586"
   },
   {
     "path": "结构化大学物理实验/10_题库/assets/图11.3-3.jpg",
     "bytes": 29952,
     "sha256": "2e76780259ab91128f751c4917145b351cf7d3e3077845704192b35d8dc29400"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-伏安-二极管.svg",
+    "bytes": 3428,
+    "sha256": "2694a6f7e95b31ee4ff5d9dfea4a2cb4a741c4d5279336f3d40ce2fc265d3fb3"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-伏安-固定电阻.svg",
+    "bytes": 3254,
+    "sha256": "28f14e58d1c9950f1c6c2f5b90fbc0ed54a7b443523b2109e5d7b46880a804dd"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-偏振-布儒斯特角.svg",
+    "bytes": 1715,
+    "sha256": "45dc31138f1270562556b491b305ad749bf4351267753e94ed921b86d3b40604"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-全息-光路.svg",
+    "bytes": 2255,
+    "sha256": "d26d729d84949f8f1c56c9b774c3413a9bea6c7da5cfa272024bf12a39cd486e"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-劈尖-读数.svg",
+    "bytes": 2262,
+    "sha256": "d186bdce1a0824f06e38b6b58829e7103c8062de9b79ddb6cbb0101e70bd7965"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-模拟1-伏安图.svg",
+    "bytes": 14914,
+    "sha256": "b3826a2c80e44e953e2cfd7840ed74068055fd065338eb0f7d923da1119365b4"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-模拟3-坐标纸.svg",
+    "bytes": 10568,
+    "sha256": "d2c52396cd5f3ad2c499c2a0e9f20812eb4aaa61fed2dcc77b9e151c0f1c9e93"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-示波器-旋钮.svg",
+    "bytes": 2397,
+    "sha256": "acdf658f35945c4aca7df67c8024655795a5e8d5d5fe3da739fb15c6b7d6b4e7"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/assets/物实I-示波器-李萨如.svg",
+    "bytes": 32552,
+    "sha256": "39f9308e32431e6866da0c05555851a530cce907064791c683bc5ac51cb7e76d"
   },
   {
     "path": "结构化大学物理实验/10_题库/assets/第1章_习题11_拟合.svg",
@@ -3388,6 +4008,56 @@
     "path": "结构化大学物理实验/10_题库/assets/第1章_习题12_拟合.svg",
     "bytes": 39217,
     "sha256": "cddc12e71969783e1dde61c4c025a4888f4af43e84d0c97a341e54f7f5c4533c"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验01_偏振光实验_题面整理.md",
+    "bytes": 5456,
+    "sha256": "f474c1cfbd7a6b083f72868c4217b08b5b09442b26d73449f89cde7cb62246ed"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验02_用拉伸法测金属丝的杨氏模量_题面整理.md",
+    "bytes": 7064,
+    "sha256": "ebc399a1b7e428ac3eb6c457881f003b12d61d3a6b6dff257c47368c701da9c7"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验03_激光全息照相_题面整理.md",
+    "bytes": 7992,
+    "sha256": "5cf8e8dffdb1c0a437902f5472fbe2a26d0728804d37496951b7b9096d3bd51f"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验04_霍耳效应法测量磁场_题面整理.md",
+    "bytes": 6329,
+    "sha256": "6e395c176141df0d33aad7ef78e069f2f5980210186eb4e7a4aa8823ae32f127"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验05_示波器的使用_题面整理.md",
+    "bytes": 5937,
+    "sha256": "e5f64b1e39a24f83a087ecfc220ad4c064db1d5b0d79b6a83636446850afb3db"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验06_伏安法测量非线性电阻_题面整理.md",
+    "bytes": 7998,
+    "sha256": "6d68e06e6175240007e7a2c837a0b2a7ed3f59af028ec01381680aa0d9ff2341"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/实验指导/2026秋_物实I_实验07_等厚干涉实验—牛顿环和劈尖干涉_题面整理.md",
+    "bytes": 5622,
+    "sha256": "46cc60c63342118ae36de7b90ef87db4223a89395715892995983444273b1cc2"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/模拟试卷/2026秋_大学物理实验I_理论考试模拟试题1_题面整理.md",
+    "bytes": 13028,
+    "sha256": "698bae346c8a031d43635e83b0b48ae8c66d40fa606e4550cd850bbd1fcd5ec2"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/模拟试卷/2026秋_大学物理实验I_理论考试模拟试题2_题面整理.md",
+    "bytes": 12408,
+    "sha256": "618777421aa3060d44a131da40c8a7f0fbaab1576b9ea0f4a6d1cf780fa80688"
+  },
+  {
+    "path": "结构化大学物理实验/10_题库/模拟试卷/2026秋_大学物理实验I_理论考试模拟试题3_题面整理.md",
+    "bytes": 13716,
+    "sha256": "473a9d60c873de72130c611de411016f8153e0cc079a53d869f66af8b190a95f"
   },
   {
     "path": "结构化大学物理实验/10_题库/第01章_误差与数据处理_习题_题面整理.md",
@@ -3445,14 +4115,24 @@
     "sha256": "b75006d41d413e6a1ff530ee7f1fcdb57ab2ee4f5bb442cc2a8309112277a394"
   },
   {
+    "path": "结构化大学物理实验/40_派生视图/主题题表.md",
+    "bytes": 74425,
+    "sha256": "497a435cd6bbad537a8bdafd78931e7dde977c1f2ca0509465dd450cafa8932c"
+  },
+  {
+    "path": "结构化大学物理实验/40_派生视图/考频矩阵.md",
+    "bytes": 1739,
+    "sha256": "03d540936df0026e4b3ebf898afb015145d339a0fd4a3dc45cde558f5cfa820c"
+  },
+  {
     "path": "结构化大学物理实验/README.md",
-    "bytes": 1822,
-    "sha256": "bb18f9e4ade2f715cf56b5b5275ab549b3d8c0aa0f886fc85360980b7c832f8e"
+    "bytes": 2467,
+    "sha256": "60aec66fdf75ac29c8f49d8ba09b9f19f52e02050d72d41ace27d48ff2054eaa"
   },
   {
     "path": "结构化大学物理实验/课程口径.md",
-    "bytes": 338,
-    "sha256": "6fa15358011b7cf676ad7cc888c6e11d5f9e411fc4a477bdce85cfe8f634398f"
+    "bytes": 1418,
+    "sha256": "5bf16344c401bfdf4e478b3e03560c6c9cdd3cd4b4bea90eb1d3f51f5f08feef"
   },
   {
     "path": "软件技术基础/.gitattributes",

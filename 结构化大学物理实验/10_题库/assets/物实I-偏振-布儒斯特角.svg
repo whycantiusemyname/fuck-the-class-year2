@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="356" viewBox="0 0 588 356" role="img" aria-labelledby="t d">
+<title id="t">图 1-1　布儒斯特角测量</title><desc id="d">入射光从左向右到工作台中心。玻璃反射面过旋转中心，灰色为垂直入射的初始位置，蓝色为转后位置。反射光经过 P₂ 到接收屏，入射角 i 从法线量起。</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Cambria,Microsoft YaHei,sans-serif" font-size="19" text-anchor="middle" fill="#102339">
+<circle cx="329" cy="185" r="128" stroke="#102339" stroke-width="2.3" fill="white"/>
+<path d="M329 57V313 M201 185H457" stroke="#8392a0" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+<path d="M329 105V265" stroke="#8392a0" stroke-width="6" stroke-linejoin="round" fill="none"/>
+<path d="M260 228L397 142" stroke="#087791" stroke-width="8" stroke-linejoin="round" fill="none"/>
+<path d="M98 185H329L434 30 M165 178L179 185L165 192 M361 110L376 112L376 127" stroke="#bd5022" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+<path d="M399 57L434 81 M413 34L448 58 M420 24L455 48" stroke="#102339" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="52" y="192" font-size="19">光源</text>
+<text x="335" y="340" font-size="19">初始位置 i₀</text>
+<text x="508" y="245" font-size="19">转后位置 i₁</text>
+<text x="501" y="96" font-size="19">偏振片 P₂</text>
+<text x="486" y="26" font-size="19">接收屏</text>
+<path d="M396 144L478 224" stroke="#102339" stroke-width="1.5" fill="none"/>
+<path d="M329 185L265 85" stroke="#102339" stroke-width="1.4" fill="none"/>
+<text x="281" y="163" font-size="23">i</text>
+
+</g></svg>
