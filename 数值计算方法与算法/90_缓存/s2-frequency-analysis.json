@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "3.0",
   "status": "complete",
-  "input_fingerprint": "090a3d628b83d6c5f342f6b72b0357117160116c64d0d66620b224095cea758d",
+  "input_fingerprint": "bd2675ffd6c4034a0fd01323f52a481284481b687ce617b759654d53e367fee7",
   "input_files": [
     {
       "path": "10_题库/_标签库.md",
@@ -48,7 +48,7 @@
     "recent_year_span": 5,
     "qbank_subdir": null
   },
-  "paper_grouping_version": "document-source-pdf-locators-v2",
+  "paper_grouping_version": "one-document-one-paper-v3",
   "scope": {
     "source_scope": "10_题库",
     "qbank_subdir": null,
@@ -68,22 +68,21 @@
     "question_form_inferred": 0,
     "question_form_unknown": 0,
     "ocr_status_explicit": 113,
-    "ocr_status_legacy_default": 0,
     "ocr_status_counts": {
       "已做结构修复": 88,
       "已对照 PDF 复核": 25
     },
     "unknown_year_paper_count": 9,
     "unknown_year_papers": [
-      "教材习题1_题面整理|《数值计算方法与算法》习题1",
-      "教材习题2_题面整理|《数值计算方法与算法》习题2",
-      "教材习题3_题面整理|《数值计算方法与算法》习题3",
-      "教材习题4_题面整理|《数值计算方法与算法》习题4",
-      "教材习题5_题面整理|《数值计算方法与算法》习题5",
-      "教材习题6_题面整理|《数值计算方法与算法》习题6",
-      "教材习题7_题面整理|《数值计算方法与算法》习题7",
-      "教材习题8_题面整理|《数值计算方法与算法》习题8",
-      "教材附录1上机作业_题面整理|《数值计算方法与算法》第四版附录1"
+      "教材习题1_题面整理",
+      "教材习题2_题面整理",
+      "教材习题3_题面整理",
+      "教材习题4_题面整理",
+      "教材习题5_题面整理",
+      "教材习题6_题面整理",
+      "教材习题7_题面整理",
+      "教材习题8_题面整理",
+      "教材附录1上机作业_题面整理"
     ],
     "tag_count_matches": true,
     "theme_mapping_complete": true
@@ -144,7 +143,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -219,7 +218,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -294,7 +293,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -369,7 +368,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -444,7 +443,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -519,7 +518,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -594,7 +593,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -669,7 +668,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -744,7 +743,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -819,7 +818,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -894,7 +893,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -969,7 +968,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1044,7 +1043,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1119,7 +1118,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1194,7 +1193,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1269,7 +1268,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1344,7 +1343,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1419,7 +1418,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1494,7 +1493,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1569,7 +1568,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1644,7 +1643,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1719,7 +1718,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1794,7 +1793,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1869,7 +1868,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -1944,7 +1943,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2019,7 +2018,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2094,7 +2093,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2169,7 +2168,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2244,7 +2243,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2319,7 +2318,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2394,7 +2393,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2469,7 +2468,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2544,7 +2543,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2619,7 +2618,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2694,7 +2693,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2769,7 +2768,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2844,7 +2843,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2919,7 +2918,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -2994,7 +2993,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3069,7 +3068,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3144,7 +3143,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3219,7 +3218,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3294,7 +3293,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3369,7 +3368,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3444,7 +3443,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -3523,7 +3522,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3591,7 +3590,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3659,7 +3658,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3727,7 +3726,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3795,7 +3794,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3863,7 +3862,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3931,7 +3930,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -3999,7 +3998,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4067,7 +4066,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4135,7 +4134,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4203,7 +4202,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4271,7 +4270,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4339,7 +4338,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4407,7 +4406,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4475,7 +4474,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4543,7 +4542,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4611,7 +4610,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4679,7 +4678,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4747,7 +4746,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4815,7 +4814,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4883,7 +4882,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -4951,7 +4950,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5019,7 +5018,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5087,7 +5086,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5155,7 +5154,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5223,7 +5222,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5291,7 +5290,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5359,7 +5358,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5427,7 +5426,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5495,7 +5494,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5563,7 +5562,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5631,7 +5630,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5699,7 +5698,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5767,7 +5766,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5835,7 +5834,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5903,7 +5902,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -5971,7 +5970,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6039,7 +6038,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6107,7 +6106,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6175,7 +6174,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6243,7 +6242,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6311,7 +6310,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6379,7 +6378,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6447,7 +6446,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6515,7 +6514,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6583,7 +6582,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6651,7 +6650,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -6666,7 +6665,7 @@
   "year_series": [],
   "paper_series": [
     {
-      "paper_key": "教材习题1_题面整理|《数值计算方法与算法》习题1",
+      "paper_key": "教材习题1_题面整理",
       "file": "教材习题1_题面整理",
       "source": "《数值计算方法与算法》习题1",
       "paper_type": "其他",
@@ -6689,7 +6688,7 @@
       }
     },
     {
-      "paper_key": "教材习题2_题面整理|《数值计算方法与算法》习题2",
+      "paper_key": "教材习题2_题面整理",
       "file": "教材习题2_题面整理",
       "source": "《数值计算方法与算法》习题2",
       "paper_type": "其他",
@@ -6709,7 +6708,7 @@
       }
     },
     {
-      "paper_key": "教材习题3_题面整理|《数值计算方法与算法》习题3",
+      "paper_key": "教材习题3_题面整理",
       "file": "教材习题3_题面整理",
       "source": "《数值计算方法与算法》习题3",
       "paper_type": "其他",
@@ -6731,7 +6730,7 @@
       }
     },
     {
-      "paper_key": "教材习题4_题面整理|《数值计算方法与算法》习题4",
+      "paper_key": "教材习题4_题面整理",
       "file": "教材习题4_题面整理",
       "source": "《数值计算方法与算法》习题4",
       "paper_type": "其他",
@@ -6756,7 +6755,7 @@
       }
     },
     {
-      "paper_key": "教材习题5_题面整理|《数值计算方法与算法》习题5",
+      "paper_key": "教材习题5_题面整理",
       "file": "教材习题5_题面整理",
       "source": "《数值计算方法与算法》习题5",
       "paper_type": "其他",
@@ -6780,7 +6779,7 @@
       }
     },
     {
-      "paper_key": "教材习题6_题面整理|《数值计算方法与算法》习题6",
+      "paper_key": "教材习题6_题面整理",
       "file": "教材习题6_题面整理",
       "source": "《数值计算方法与算法》习题6",
       "paper_type": "其他",
@@ -6808,7 +6807,7 @@
       }
     },
     {
-      "paper_key": "教材习题7_题面整理|《数值计算方法与算法》习题7",
+      "paper_key": "教材习题7_题面整理",
       "file": "教材习题7_题面整理",
       "source": "《数值计算方法与算法》习题7",
       "paper_type": "其他",
@@ -6830,7 +6829,7 @@
       }
     },
     {
-      "paper_key": "教材习题8_题面整理|《数值计算方法与算法》习题8",
+      "paper_key": "教材习题8_题面整理",
       "file": "教材习题8_题面整理",
       "source": "《数值计算方法与算法》习题8",
       "paper_type": "其他",
@@ -6852,7 +6851,7 @@
       }
     },
     {
-      "paper_key": "教材附录1上机作业_题面整理|《数值计算方法与算法》第四版附录1",
+      "paper_key": "教材附录1上机作业_题面整理",
       "file": "教材附录1上机作业_题面整理",
       "source": "《数值计算方法与算法》第四版附录1",
       "paper_type": "其他",

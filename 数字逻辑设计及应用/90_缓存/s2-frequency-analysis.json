@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "3.0",
   "status": "complete",
-  "input_fingerprint": "6c61af86463e4544dad7cc206cc0e5af4f20ae4645b1ffeb42059bb22d105f9b",
+  "input_fingerprint": "b797b3efd3e520cd827bc84b36348169e17e4f0ef333ce2fbef1c76a31ec99a0",
   "input_files": [
     {
       "path": "10_题库/_标签库.md",
@@ -20,7 +20,7 @@
     "recent_year_span": 5,
     "qbank_subdir": null
   },
-  "paper_grouping_version": "document-source-pdf-locators-v2",
+  "paper_grouping_version": "one-document-one-paper-v3",
   "scope": {
     "source_scope": "10_题库",
     "qbank_subdir": null,
@@ -40,14 +40,13 @@
     "question_form_inferred": 0,
     "question_form_unknown": 0,
     "ocr_status_explicit": 12,
-    "ocr_status_legacy_default": 0,
     "ocr_status_counts": {
       "已对照 PDF 复核": 12
     },
     "unknown_year_paper_count": 2,
     "unknown_year_papers": [
-      "教材第2章_2.1至2.6题面整理|数字逻辑设计及应用教材第2章",
-      "教材第2章_2.7至2.12题面整理|数字逻辑设计及应用教材第2章"
+      "教材第2章_2.1至2.6题面整理",
+      "教材第2章_2.7至2.12题面整理"
     ],
     "tag_count_matches": true,
     "theme_mapping_complete": true
@@ -108,7 +107,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -183,7 +182,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -258,7 +257,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": {
             "historical_distribution": {},
@@ -337,7 +336,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -405,7 +404,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -473,7 +472,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -541,7 +540,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -609,7 +608,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -677,7 +676,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -745,7 +744,7 @@
           "transition_count": 0,
           "primary_trend": "样本不足",
           "trend_priority": 7,
-          "importance_role": "该卷型未覆盖",
+          "importance_role": "无可比学年",
           "secondary_trends": [],
           "tag_change": null,
           "representatives": {
@@ -760,7 +759,7 @@
   "year_series": [],
   "paper_series": [
     {
-      "paper_key": "教材第2章_2.1至2.6题面整理|数字逻辑设计及应用教材第2章",
+      "paper_key": "教材第2章_2.1至2.6题面整理",
       "file": "教材第2章_2.1至2.6题面整理",
       "source": "数字逻辑设计及应用教材第2章",
       "paper_type": "其他",
@@ -776,7 +775,7 @@
       }
     },
     {
-      "paper_key": "教材第2章_2.7至2.12题面整理|数字逻辑设计及应用教材第2章",
+      "paper_key": "教材第2章_2.7至2.12题面整理",
       "file": "教材第2章_2.7至2.12题面整理",
       "source": "数字逻辑设计及应用教材第2章",
       "paper_type": "其他",
