@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="256" viewBox="0 0 888 256" role="img" aria-labelledby="ttl txt">
+  <title id="ttl">带头结点的双向循环链表</title>
+  <desc id="txt">h 指向头结点。上排实线为 next，从头结点经 a₁、a₂ 至 aₙ 后返回头结点。下排虚线为 prior，方向相反，头结点的前驱是 aₙ。</desc>
+  <defs>
+    <marker id="n" orient="auto" markerWidth="8" markerHeight="8" refX="7.2" refY="4"><path d="M0 0 8 4 0 8Z" fill="#145f79"/></marker>
+    <marker id="p" orient="auto" markerWidth="8" markerHeight="8" refX="7.2" refY="4"><path d="M0 0 8 4 0 8Z" fill="#96431d"/></marker>
+    <marker id="h" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path d="M0 0 7 3.5 0 7Z" fill="#182638"/></marker>
+  </defs>
+  <rect width="888" height="256" fill="white"/>
+  <g stroke="#182638" fill="white" stroke-width="2">
+    <rect x="75" y="92" width="124" height="72" rx="5" fill="#edf2f7"/>
+    <rect x="274" y="92" width="119" height="72" rx="5"/>
+    <rect x="469" y="92" width="119" height="72" rx="5"/>
+    <rect x="702" y="92" width="119" height="72" rx="5"/>
+    <path d="M102 92V164M172 92V164M301 92V164M366 92V164M496 92V164M561 92V164M729 92V164M794 92V164"/>
+    <path d="M36 51H109V88" fill="none" marker-end="url(#h)"/>
+  </g>
+  <g font-family="Cambria,Georgia,serif" font-size="28" fill="#182638" text-anchor="middle">
+    <text x="25" y="58" font-style="italic">h</text>
+    <text x="137" y="134" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="18">头结点</text>
+    <text x="333" y="136">a₁</text><text x="529" y="136">a₂</text><text x="761" y="136">aₙ</text>
+    <text x="645" y="135" font-size="32">⋯</text>
+    <text x="447" y="26" fill="#145f79" font-size="20">next</text><text x="447" y="242" fill="#96431d" font-size="20">prior</text>
+  </g>
+  <g stroke="#145f79" fill="none" stroke-width="2.4" marker-end="url(#n)">
+    <path d="M185 112H271"/><path d="M380 112H466"/><path d="M574 112H626"/><path d="M663 112H699"/>
+    <path d="M808 112H853V41H154V89"/>
+  </g>
+  <g stroke="#96431d" fill="none" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#p)">
+    <path d="M288 144H202"/><path d="M482 144H396"/><path d="M715 144H663"/><path d="M626 144H591"/>
+    <path d="M88 144H39V211H761V167"/>
+  </g>
+  <path fill="none" stroke="#145f79" stroke-linecap="round" stroke-width="7" d="M185 112h.1M380 112h.1M574 112h.1M808 112h.1"/>
+  <path fill="none" stroke="#96431d" stroke-linecap="round" stroke-width="7" d="M88 144h.1M288 144h.1M482 144h.1M715 144h.1"/>
+</svg>
