@@ -2856,18 +2856,18 @@
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题2_随机变量的分布_题面整理.md",
-    "bytes": 23639,
-    "sha256": "37c55fca1f8fb0ef334c58100ce6443e3e261766a93b39012c44350206bbc2f8"
+    "bytes": 23119,
+    "sha256": "d5f08b92b3b87368117c88809e85ccd28b9e24883a0fcea2faf29d1f39f08ad9"
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题3_多维随机变量_题面整理.md",
-    "bytes": 30114,
-    "sha256": "091b75bb4a5feec01b75b04ea6037677a241493aebc2b98be2d4a2c065de9c3f"
+    "bytes": 29536,
+    "sha256": "f74764e97db9599faacb41bd741b0be701c55a4085f0dd86f4af2e7c7abf696a"
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题4_随机变量的数字特征_题面整理.md",
-    "bytes": 15996,
-    "sha256": "85e7877bf201a01cb5b465d6b67c77a89d4e37db7b3688e0c0d7f51b28a86da9"
+    "bytes": 15424,
+    "sha256": "acf031af473108a0e75c121f178cb723031c4abe2f76d43b1d047108102a075b"
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题5_大数定律和中心极限定理_题面整理.md",
@@ -2881,8 +2881,8 @@
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题7_参数估计_题面整理.md",
-    "bytes": 20583,
-    "sha256": "bcd4fbda222be94d327f8bd94d90b3a4e356b936838dfecfbf1d0f815a6ccf2b"
+    "bytes": 20352,
+    "sha256": "93713fdd170092e30590ba04c54f888da6a918830c4c77b148834f0f69bd82fb"
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题8_假设检验_题面整理.md",
@@ -2891,8 +2891,8 @@
   },
   {
     "path": "概率论与数理统计/10_题库/教材习题/教材习题9_回归分析_题面整理.md",
-    "bytes": 18830,
-    "sha256": "90ad915f06fc21431567f99d32d23d4ba8742dc47a8b7a0564cd2d98619ab53c"
+    "bytes": 18687,
+    "sha256": "72f6b5cca636226a3a58770635621e6a95bafc078aa17c208f64ec867202e259"
   },
   {
     "path": "概率论与数理统计/10_题库/老师PPT题目/C1_1_题面整理.md",
@@ -3156,8 +3156,8 @@
   },
   {
     "path": "概率论与数理统计/20_知识/README.md",
-    "bytes": 4678,
-    "sha256": "22c7cbd65fd5de7c360c02ed9df4cbb99dbc42bd7b77f559856419674401e9be"
+    "bytes": 4773,
+    "sha256": "000e1198615459a753f213d291e061dedfa56cdf0b62f91b7bc031afb896034e"
   },
   {
     "path": "概率论与数理统计/20_知识/S10启动卡/第01章_概率论的基本概念_S10启动卡.md",
@@ -3211,53 +3211,53 @@
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第01章_概率论的基本概念_grounding.md",
-    "bytes": 1960,
-    "sha256": "c92768d7f8099fcb160dd5b78001b86a715a87bf776e2a46e13a6e75e86dbb60"
+    "bytes": 2446,
+    "sha256": "fb4f95a39f453e4f1ae3e0b41eefe90f5866e4deaeea4c8bb0b14069695ff317"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第02章_随机变量的分布_grounding.md",
-    "bytes": 1726,
-    "sha256": "d2dbc84e78e9ab06d0648c85cab00a23c1890bd229bceff433d2675fd21178d7"
+    "bytes": 2135,
+    "sha256": "e06113e407d92c247787b145e7b4ea462f0b6a1b30ad6e3632151c66e650cc2d"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第03章_多维随机变量_grounding.md",
-    "bytes": 1418,
-    "sha256": "8ece4d6f4576dc512fdcce9272577ed4124a2ae2526146d24b708b6a600279c0"
+    "bytes": 2203,
+    "sha256": "e0964056c77de9fb53581eb763a2aeef416a8035c3ce5224d8bf8082b46198ed"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第04章_随机变量的数字特征_grounding.md",
-    "bytes": 1671,
-    "sha256": "84a422fd6aeeb68a51b84589261d090b1b9bd94e646a8efe0b42c0a25951b654"
+    "bytes": 2249,
+    "sha256": "60cdeada58f2ef81ec66eeec1468caf8dd6e888aa670797a8ca1abd6716a6dcb"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第05章_大数定律和中心极限定理_grounding.md",
-    "bytes": 1934,
-    "sha256": "ab3a840dd8ba14414e0c7db15f42decd6a49fdb9a0cefcf1a1aa7008afb50238"
+    "bytes": 2226,
+    "sha256": "1b0a0fadf23a081b91117b62e8820a9eb441e9e175ec4a901ed81e43223800e2"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第06章_数理统计的基本概念_grounding.md",
-    "bytes": 1884,
-    "sha256": "0dc07e826578be8ba6da1a6ce73032d685b3b3c6c2f3459de2154738e2999ff6"
+    "bytes": 2352,
+    "sha256": "1c400638acffad6a20007da563a9964a5f9d78edad8653776e353c0d932e7442"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第07章_参数估计_grounding.md",
-    "bytes": 1836,
-    "sha256": "528d988c64c80617acdc3baa3923c3bd317ec7795ac5b871ae49e77855ec21ea"
+    "bytes": 2072,
+    "sha256": "ba182acec3135062ff1468709da85376b797970fca9f3055106e19dac6cfab4d"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第08章_假设检验_grounding.md",
-    "bytes": 1738,
-    "sha256": "613a046dee21cea93769c116392179c1c1d31566220ed15654bd3f17a223b0d8"
+    "bytes": 1995,
+    "sha256": "e5baa8d0cb1a57fdf4caae646d11981d5b0b92ee4cc6f2f99caf929680c7ecd3"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第09章_回归分析_grounding.md",
-    "bytes": 1667,
-    "sha256": "70f04997c57584e1d4078932f81b07829daa2c533672994bed90831f56681898"
+    "bytes": 1931,
+    "sha256": "beab7207219c7a7b07366dd3943a7729e8ea2b583b1c86c3bdd773184f6cb650"
   },
   {
     "path": "概率论与数理统计/20_知识/grounding/第10章_方差分析_grounding.md",
-    "bytes": 1684,
-    "sha256": "1584f621bb06f2696029c19b05edc84ce88ad31436a556a03bb61bf67e1a4d5e"
+    "bytes": 1951,
+    "sha256": "c994a7b822056bb4155d1cfeb71c07b3121fecc166be5daf5f82a4bdf9fbe8f5"
   },
   {
     "path": "概率论与数理统计/20_知识/主干讲解/第01章_概率论的基本概念_主干讲解.md",
@@ -4411,8 +4411,8 @@
   },
   {
     "path": "软件技术基础/20_知识/README.md",
-    "bytes": 2091,
-    "sha256": "94079eb9bebb27e408194f28db12224597ffccd84d17a69a6f23173839ce4692"
+    "bytes": 2285,
+    "sha256": "c46ff6a6ac4abead985a32431e6d0116c0f7d892912068c3847edc46e02a61a9"
   },
   {
     "path": "软件技术基础/20_知识/S10启动卡/第01章_数据结构_S10启动卡.md",
@@ -4441,28 +4441,28 @@
   },
   {
     "path": "软件技术基础/20_知识/grounding/第01章_数据结构_grounding.md",
-    "bytes": 3079,
-    "sha256": "112784c1b7720fcf37a0c6ea80945afb3665a4c8649e4b1bb57a42f351578096"
+    "bytes": 3827,
+    "sha256": "5e13d7bd7a5e3674868e2ee7ad61e11eb7b9ba346260f4f1d7422a928e18a718"
   },
   {
     "path": "软件技术基础/20_知识/grounding/第02章_操作系统_grounding.md",
-    "bytes": 3408,
-    "sha256": "43a86450dadfbe7fc70b85cb5a545900882f23d018b8951f89789573f3858070"
+    "bytes": 3756,
+    "sha256": "575b833089596b42dbd66e04e96e6259aa72f95ffc9ac6b3dc20a09f0aef5fd4"
   },
   {
     "path": "软件技术基础/20_知识/grounding/第03章_软件工程方法_grounding.md",
-    "bytes": 3351,
-    "sha256": "64cb29f8c5b33eb0052aca8e21236e9261cecf3c86808c2fc21cb5f9faf86fd4"
+    "bytes": 3693,
+    "sha256": "73584ff4652990ff2a1f51a363cbd70f98a1a86a198f8d467626f2590e35bd63"
   },
   {
     "path": "软件技术基础/20_知识/grounding/第04章_数据库技术_grounding.md",
-    "bytes": 3234,
-    "sha256": "3c116b249a68d55e8ec7098e0d6c018aa79383ede98c8b932ae78085daf28acc"
+    "bytes": 3585,
+    "sha256": "8ae7bac389db2bb916fc490cadce963b3b7748e504ab69d92839bb566877cef4"
   },
   {
     "path": "软件技术基础/20_知识/grounding/第05章_网络技术基础_grounding.md",
-    "bytes": 3320,
-    "sha256": "e10aabe2b12852b6e2bb70f6b6bcd99ae75eb2aefd3ac965d8367d4df420a9ff"
+    "bytes": 3802,
+    "sha256": "342997d20bc19446ebfe4ae08a9fae86e2558a5904d0d25fb98a8adbcbcb9217"
   },
   {
     "path": "软件技术基础/20_知识/主干讲解/第01章_数据结构_主干讲解.md",
