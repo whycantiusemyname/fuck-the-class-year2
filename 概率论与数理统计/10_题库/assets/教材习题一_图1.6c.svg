@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="814" height="176" viewBox="0 0 814 176" role="img" aria-labelledby="fig16c-title fig16c-desc">
+  <title id="fig16c-title">图 1.6（c）各级串联，每级由 A、B 两个组件并联</title>
+  <desc id="fig16c-desc">左右空心端点之间依次串联第 1、2、…、n 级。各级内部上路为 A，下路为 B，下标均为该级序号。第 2 级与第 n 级间的水平连线上以三点表示省略的级。</desc>
+  <rect width="814" height="176" fill="#fff"/>
+  <g fill="none" stroke="#192633" stroke-width="2" stroke-linejoin="miter">
+    <path d="M21 88H78 M78 88V44H108 M78 88V132H108 M188 44H218V132H188 M218 88H278 M278 88V44H308 M278 88V132H308 M388 44H418V132H388 M418 88H482 M532 88H596 M596 88V44H626 M596 88V132H626 M706 44H736V132H706 M736 88H793"/>
+    <circle cx="16" cy="88" r="5"/>
+    <circle cx="798" cy="88" r="5"/>
+  </g>
+  <g fill="#192633">
+    <circle cx="497" cy="88" r="2.1"/>
+    <circle cx="507" cy="88" r="2.1"/>
+    <circle cx="517" cy="88" r="2.1"/>
+  </g>
+  <g fill="#fff" stroke="#111c26" stroke-width="2.4">
+    <rect x="108" y="18" width="80" height="52"/>
+    <rect x="108" y="106" width="80" height="52"/>
+    <rect x="308" y="18" width="80" height="52"/>
+    <rect x="308" y="106" width="80" height="52"/>
+    <rect x="626" y="18" width="80" height="52"/>
+    <rect x="626" y="106" width="80" height="52"/>
+  </g>
+  <g fill="#101a24" font-family="Times New Roman, Liberation Serif, serif" font-size="30" font-style="italic" text-anchor="middle">
+    <text x="148" y="52">A<tspan dx="2" dy="7" font-size="19" font-style="normal">1</tspan></text>
+    <text x="148" y="140">B<tspan dx="2" dy="7" font-size="19" font-style="normal">1</tspan></text>
+    <text x="348" y="52">A<tspan dx="2" dy="7" font-size="19" font-style="normal">2</tspan></text>
+    <text x="348" y="140">B<tspan dx="2" dy="7" font-size="19" font-style="normal">2</tspan></text>
+    <text x="666" y="52">A<tspan dx="2" dy="7" font-size="19" font-style="italic">n</tspan></text>
+    <text x="666" y="140">B<tspan dx="2" dy="7" font-size="19" font-style="italic">n</tspan></text>
+  </g>
+</svg>

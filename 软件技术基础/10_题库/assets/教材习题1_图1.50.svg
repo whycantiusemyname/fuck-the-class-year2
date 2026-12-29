@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="491" viewBox="0 0 588 491" role="img" aria-labelledby="title desc">
+<title id="title">图 1.50　二叉树（A–K 为辅助代号）</title>
+<desc id="desc">图 1.50 的原扫描件中，结点内的符号无法辨认。A–K 是整理时添加的辅助代号。根为 A。按左孩子、右孩子的顺序，A 的孩子为 B、C，B 的孩子为 D、E，C 的孩子为 F、G，E 的孩子为 H、I，I 的孩子为 J、K。其余结点均为叶结点。</desc>
+<rect width="588" height="491" fill="#fff"/>
+<g font-family="Cambria, Georgia, Times New Roman, serif" text-anchor="middle" fill="#172f46" stroke-linejoin="round" stroke-linecap="round">
+<g id="edge-A-left-B">
+<path d="M294 46 L147 136" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-A-right-C">
+<path d="M294 46 L441 136" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-B-left-D">
+<path d="M147 136 L61 226" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-B-right-E">
+<path d="M147 136 L233 226" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-C-left-F">
+<path d="M441 136 L355 226" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-C-right-G">
+<path d="M441 136 L527 226" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-E-left-H">
+<path d="M233 226 L159 316" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-E-right-I">
+<path d="M233 226 L307 316" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-I-left-J">
+<path d="M307 316 L242 406" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<g id="edge-I-right-K">
+<path d="M307 316 L372 406" stroke="#195574" stroke-width="2.8" fill="none"/>
+</g>
+<circle cx="294" cy="46" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="294" y="55" font-size="28" fill="#172f46">A</text>
+<circle cx="147" cy="136" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="147" y="145" font-size="28" fill="#172f46">B</text>
+<circle cx="441" cy="136" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="441" y="145" font-size="28" fill="#172f46">C</text>
+<circle cx="61" cy="226" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="61" y="235" font-size="28" fill="#172f46">D</text>
+<circle cx="233" cy="226" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="233" y="235" font-size="28" fill="#172f46">E</text>
+<circle cx="355" cy="226" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="355" y="235" font-size="28" fill="#172f46">F</text>
+<circle cx="527" cy="226" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="527" y="235" font-size="28" fill="#172f46">G</text>
+<circle cx="159" cy="316" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="159" y="325" font-size="28" fill="#172f46">H</text>
+<circle cx="307" cy="316" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="307" y="325" font-size="28" fill="#172f46">I</text>
+<circle cx="242" cy="406" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="242" y="415" font-size="28" fill="#172f46">J</text>
+<circle cx="372" cy="406" r="26" fill="#eaf3f8" stroke="#172f46" stroke-width="2.3"/>
+<text x="372" y="415" font-size="28" fill="#172f46">K</text>
+<text x="294" y="474" font-size="18" fill="#3c5468" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">图 1.50　A–K 为整理时添加的辅助代号</text>
+</g></svg>

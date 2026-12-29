@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="206" viewBox="0 0 480 206" role="img" aria-labelledby="fig16a-title fig16a-desc">
+  <title id="fig16a-title">图 1.6（a）A 后接 B、C 并联支路</title>
+  <desc id="fig16a-desc">左右两端为空心圆。左端经 A 后分为上下两路，上路为 B，下路为 C，两路在右端前汇合。</desc>
+  <rect width="480" height="206" fill="#fff"/>
+  <g fill="none" stroke="#192633" stroke-width="2" stroke-linejoin="miter">
+    <path d="M21 103H72 M152 103H208 M208 103V41H268 M208 103V165H268 M348 41H408V165H348 M408 103H459"/>
+    <circle cx="16" cy="103" r="5"/>
+    <circle cx="464" cy="103" r="5"/>
+  </g>
+  <g fill="#fff" stroke="#111c26" stroke-width="2.4">
+    <rect x="72" y="77" width="80" height="52"/>
+    <rect x="268" y="15" width="80" height="52"/>
+    <rect x="268" y="139" width="80" height="52"/>
+  </g>
+  <g fill="#101a24" font-family="Times New Roman, Liberation Serif, serif" font-size="30" font-style="italic" text-anchor="middle">
+    <text x="112" y="113">A</text>
+    <text x="308" y="51">B</text>
+    <text x="308" y="175">C</text>
+  </g>
+</svg>

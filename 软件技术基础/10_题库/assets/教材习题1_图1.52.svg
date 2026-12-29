@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="576" viewBox="0 0 882 576" role="img" aria-labelledby="title desc">
+<title id="title">图 1.52　按原顺序排列的邻接表</title>
+<desc id="desc">图 1.52 的表头从上到下为 F、G、H、I、J、K、L、M。各行沿指针从左向右读取，依次为 F（G、H、K），G（F、I、L、J），H（F、K），I（G、L），J（G、L），K（G、H、M），L（I、G、J），M（K、F）。链尾指针域中的 ∧ 表示空指针。各行的邻接关系并不完全对称。</desc>
+<rect width="882" height="576" fill="#fff"/>
+<g font-family="Cambria, Georgia, Times New Roman, serif" text-anchor="middle" fill="#172f46" stroke-linejoin="round" stroke-linecap="round">
+<rect x="26" y="19" width="144" height="512" fill="#eaf3f8" stroke="#172f46" stroke-width="2"/>
+<path d="M98 19 V531" stroke="#172f46" stroke-width="2" fill="none"/>
+<path d="M26 83 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 147 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 211 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 275 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 339 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 403 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<path d="M26 467 H170" stroke="#172f46" stroke-width="1.9" fill="none"/>
+<g id="row-F" data-neighbors="G H K">
+<text x="62" y="60" font-size="28" fill="#172f46">F</text>
+<circle cx="134" cy="51" r="4.2" fill="#195574"/>
+<g transform="translate(134 51) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="28" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 28 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="60" font-size="27" fill="#172f46">G</text>
+<circle cx="312" cy="51" r="4.2" fill="#195574"/>
+<g transform="translate(312 51) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="28" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 28 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="60" font-size="27" fill="#172f46">H</text>
+<circle cx="484" cy="51" r="4.2" fill="#195574"/>
+<g transform="translate(484 51) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="572" y="28" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M628 28 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="600" y="60" font-size="27" fill="#172f46">K</text>
+<path d="M647 57 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-G" data-neighbors="F I L J">
+<text x="62" y="124" font-size="28" fill="#172f46">G</text>
+<circle cx="134" cy="115" r="4.2" fill="#195574"/>
+<g transform="translate(134 115) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="92" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 92 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="124" font-size="27" fill="#172f46">F</text>
+<circle cx="312" cy="115" r="4.2" fill="#195574"/>
+<g transform="translate(312 115) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="92" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 92 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="124" font-size="27" fill="#172f46">I</text>
+<circle cx="484" cy="115" r="4.2" fill="#195574"/>
+<g transform="translate(484 115) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="572" y="92" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M628 92 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="600" y="124" font-size="27" fill="#172f46">L</text>
+<circle cx="656" cy="115" r="4.2" fill="#195574"/>
+<g transform="translate(656 115) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="744" y="92" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M800 92 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="772" y="124" font-size="27" fill="#172f46">J</text>
+<path d="M819 121 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-H" data-neighbors="F K">
+<text x="62" y="188" font-size="28" fill="#172f46">H</text>
+<circle cx="134" cy="179" r="4.2" fill="#195574"/>
+<g transform="translate(134 179) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="156" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 156 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="188" font-size="27" fill="#172f46">F</text>
+<circle cx="312" cy="179" r="4.2" fill="#195574"/>
+<g transform="translate(312 179) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="156" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 156 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="188" font-size="27" fill="#172f46">K</text>
+<path d="M475 185 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-I" data-neighbors="G L">
+<text x="62" y="252" font-size="28" fill="#172f46">I</text>
+<circle cx="134" cy="243" r="4.2" fill="#195574"/>
+<g transform="translate(134 243) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="220" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 220 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="252" font-size="27" fill="#172f46">G</text>
+<circle cx="312" cy="243" r="4.2" fill="#195574"/>
+<g transform="translate(312 243) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="220" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 220 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="252" font-size="27" fill="#172f46">L</text>
+<path d="M475 249 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-J" data-neighbors="G L">
+<text x="62" y="316" font-size="28" fill="#172f46">J</text>
+<circle cx="134" cy="307" r="4.2" fill="#195574"/>
+<g transform="translate(134 307) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="284" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 284 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="316" font-size="27" fill="#172f46">G</text>
+<circle cx="312" cy="307" r="4.2" fill="#195574"/>
+<g transform="translate(312 307) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="284" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 284 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="316" font-size="27" fill="#172f46">L</text>
+<path d="M475 313 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-K" data-neighbors="G H M">
+<text x="62" y="380" font-size="28" fill="#172f46">K</text>
+<circle cx="134" cy="371" r="4.2" fill="#195574"/>
+<g transform="translate(134 371) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="348" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 348 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="380" font-size="27" fill="#172f46">G</text>
+<circle cx="312" cy="371" r="4.2" fill="#195574"/>
+<g transform="translate(312 371) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="348" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 348 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="380" font-size="27" fill="#172f46">H</text>
+<circle cx="484" cy="371" r="4.2" fill="#195574"/>
+<g transform="translate(484 371) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="572" y="348" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M628 348 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="600" y="380" font-size="27" fill="#172f46">M</text>
+<path d="M647 377 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-L" data-neighbors="I G J">
+<text x="62" y="444" font-size="28" fill="#172f46">L</text>
+<circle cx="134" cy="435" r="4.2" fill="#195574"/>
+<g transform="translate(134 435) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="412" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 412 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="444" font-size="27" fill="#172f46">I</text>
+<circle cx="312" cy="435" r="4.2" fill="#195574"/>
+<g transform="translate(312 435) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="412" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 412 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="444" font-size="27" fill="#172f46">G</text>
+<circle cx="484" cy="435" r="4.2" fill="#195574"/>
+<g transform="translate(484 435) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="572" y="412" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M628 412 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="600" y="444" font-size="27" fill="#172f46">J</text>
+<path d="M647 441 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-M" data-neighbors="K F">
+<text x="62" y="508" font-size="28" fill="#172f46">M</text>
+<circle cx="134" cy="499" r="4.2" fill="#195574"/>
+<g transform="translate(134 499) rotate(0.00000)">
+<path d="M0 0 H84.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M92.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="228" y="476" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M284 476 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="256" y="508" font-size="27" fill="#172f46">K</text>
+<circle cx="312" cy="499" r="4.2" fill="#195574"/>
+<g transform="translate(312 499) rotate(0.00000)">
+<path d="M0 0 H78.800" stroke="#195574" stroke-width="2.25" fill="none"/>
+<path d="M86.000 0 l-12 -4.80 v9.60 Z" fill="#195574"/></g>
+<rect x="400" y="476" width="112" height="46" fill="#fff" stroke="#172f46" stroke-width="2"/>
+<path d="M456 476 v46" stroke="#172f46" stroke-width="1.8" fill="none"/>
+<text x="428" y="508" font-size="27" fill="#172f46">F</text>
+<path d="M475 505 l9 -14 l9 14" stroke="#172f46" stroke-width="2.6" fill="none"/>
+</g>
+<text x="441" y="559" font-size="18" fill="#3c5468" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">图 1.52</text>
+</g></svg>

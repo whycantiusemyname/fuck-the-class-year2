@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="242" viewBox="0 0 1160 242" role="img" aria-labelledby="scs-title scs-desc">
+<title id="scs-title">EX.6 SCS 系统输入与输出</title>
+<desc id="scs-desc">从左至右为输入 {X_t, t ∈ Z}、SCS 系统、输出 {Y_t, t ≥ 0}。两支绿色箭头均指向右方。</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1faff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ddf4ff"/></linearGradient>
+  <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffcfcf"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ffcfcf"/></linearGradient>
+</defs>
+<rect width="1160" height="242" fill="url(#paper)"/>
+<g id="signals" fill="#000066" font-family="Times New Roman" font-weight="bold" font-size="63">
+  <text x="45" y="75">{<tspan x="76" font-style="italic">X</tspan><tspan x="120" y="91" font-size="42" font-style="italic">t</tspan><tspan x="141" y="75">,</tspan><tspan x="171" font-style="italic">t</tspan><tspan x="211" font-size="51" font-family="Cambria Math" font-weight="normal">∈</tspan><tspan x="267" font-style="italic">Z</tspan><tspan x="311">}</tspan></text>
+  <text x="843" y="75">{<tspan x="873" font-style="italic">Y</tspan><tspan x="912" y="91" font-size="42" font-style="italic">t</tspan><tspan x="933" y="75">,</tspan><tspan x="960" font-style="italic">t</tspan><tspan x="999" font-size="55" font-family="Cambria Math" font-weight="normal">≥</tspan><tspan x="1053">0</tspan><tspan x="1089">}</tspan></text>
+</g>
+<g id="arrows" fill="#32946a">
+  <polygon points="28,151 342,151 342,143 365,154 342,165 342,157 28,157"/>
+  <polygon points="844,151 1100,151 1100,143 1123,154 1100,165 1100,157 844,157"/>
+</g>
+<rect id="system" x="400" y="101" width="399" height="106" stroke="#32946a" stroke-width="6" fill="url(#box)"/>
+<text x="599.5" y="177" text-anchor="middle" fill="#000066" font-size="63" font-weight="bold" font-family="Times New Roman">SCS<tspan font-family="KaiTi">系统</tspan></text>
+</svg>

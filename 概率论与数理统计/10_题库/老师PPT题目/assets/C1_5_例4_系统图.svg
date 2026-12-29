@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="278" viewBox="62 252 576 139" role="img" aria-labelledby="rel-title rel-desc">
+<title id="rel-title">例 4 六元件系统结构</title>
+<desc id="rel-desc">三组支路沿主线串联，从左到右上排为 1、3、5，下排为 2、4、6。课件中 3 和 4 的框右侧与接线之间留有细缝。</desc>
+<defs>
+  <linearGradient id="peach"><stop stop-color="#ffe0bf"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ffe0bf"/></linearGradient>
+</defs>
+<rect x="62" y="252" width="576" height="139" fill="url(#peach)"/>
+<g id="components" stroke="#000066" stroke-width="1.5" fill="#ccffcc">
+  <rect x="180.1" y="264.1" width="57.9" height="42.3"/>
+  <rect x="180.1" y="330.1" width="57.9" height="42.3"/>
+  <rect x="306.1" y="264.1" width="57.9" height="42.3"/>
+  <rect x="306.1" y="336.1" width="57.9" height="42.3"/>
+  <rect x="450.1" y="264.1" width="57.9" height="42.3"/>
+  <rect x="450.1" y="329.7" width="57.9" height="42.4"/>
+</g>
+<g id="wires" stroke="#000066" stroke-width="1.5" fill="none" stroke-linejoin="round">
+  <path d="M180.1 282.1 H156.1 V354.1 H180.1"/>
+  <path d="M306.1 282.4 H282.1 V354.4 H306.1"/>
+  <path d="M450.1 282.4 H426.1 V354.4 H450.1"/>
+  <path d="M233.9 354.4 H257.9 L258.1 282.4 H234.1"/>
+  <path d="M365.9 354.4 H389.9 L390.1 282.4 H366.1"/>
+  <path d="M507.9 354 H531.9 L532.1 282 H508.1"/>
+  <path d="M78.1 318.1 H156.1"/>
+  <path d="M258.1 318.4 H282.1"/>
+  <path d="M390.1 318.4 H426.1"/>
+  <path d="M532 318.1 H622"/>
+</g>
+<g fill="#000066" text-anchor="middle" font-size="28" font-weight="bold" font-family="Times New Roman,serif">
+  <text x="209" y="294">1</text><text x="209" y="360">2</text>
+  <text x="335" y="294">3</text><text x="335" y="366">4</text>
+  <text x="479" y="294">5</text><text x="479" y="360">6</text>
+</g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1604" height="556" viewBox="0 0 1604 556" role="img" aria-labelledby="title desc">
+  <title id="title">图11.3-3　光电二极管第三象限伏安特性的测定</title>
+  <desc id="desc">左侧为 LED 驱动电路，尾纤把光送到 PIN 管。W1 的滑端 a 接 IC1 同相端及电压表 U 的上端，PIN 阴极 b 接 IC1 反相端，b 线跨过两条竖线而不相接。R4 跨接 b 与 IC1 输出 c。K 在 a、c 间选择，公共端经 R7、电阻箱 R8 接 IC2 输出，R8 滑端接 IC2 同相端。c 经 R5、R6 接地，中点接 IC2 反相端。左侧公共地及右侧 R6 的接地符号均按教材绘出。</desc>
+  <rect width="1604" height="556" fill="#fff"/>
+  <g fill="none" stroke="#152332" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+    <g id="supply">
+      <path d="M145 150V110Q145 96 159 96H521Q535 96 535 110V150M340 96V85M277 96V123"/>
+      <circle cx="340" cy="77" r="8" stroke-width="4"/>
+      <circle cx="403" cy="31" r="8" stroke-width="4"/>
+    </g>
+    <g id="bias-led">
+      <path d="M145 214V384M145 308H207M145 450V472Q145 486 159 486H605Q619 486 619 472V460"/>
+      <path d="M145 464H187Q200 464 200 451V430Q200 417 187 417H173"/>
+      <path d="M158 417L185 409L181 417L185 425Z" fill="#152332" stroke="none"/>
+      <path d="M277 191V271M277 349V384M277 450V486"/>
+      <circle cx="277" cy="157" r="34" stroke-width="4"/>
+      <path d="M256 209H298L277 246ZM254 246H300" stroke-width="4"/>
+      <circle cx="253" cy="310" r="46" stroke-width="4"/>
+      <path d="M230 281V339M230 297L277 271M230 323L277 349" stroke-width="4"/>
+      <path d="M273 347L246 341L252 335L254 327Z" fill="#152332" stroke="none"/>
+      <path d="M339 486V520M315 520H363" stroke-width="4"/>
+    </g>
+    <g id="optical-fiber">
+      <path d="M290 257C338 267 381 305 362 346C347 377 313 354 326 327C337 302 373 311 388 346S404 391 425 397Q438 401 449 410" stroke-width="2.7"/>
+    </g>
+    <g id="pin">
+      <path d="M451 410V486M429 410H473M451 410L430 447H472Z" stroke-width="4"/>
+    </g>
+    <g id="divider">
+      <path d="M535 214V255M535 321V486M566 288H758M619 288V392"/>
+      <path d="M548 288L576 280L572 288L576 296Z" fill="#152332" stroke="none"/>
+      <circle cx="619" cy="426" r="34" stroke-width="4"/>
+    </g>
+    <g id="input-b">
+      <path d="M521 372a14 14 0 0 1 28 0M605 372a14 14 0 0 1 28 0" stroke="white" stroke-width="9"/>
+      <path d="M451 410V385Q451 372 464 372H521a14 14 0 0 1 28 0H605a14 14 0 0 1 28 0H758"/>
+    </g>
+    <g id="ic1">
+      <path d="M758 264L890 330L758 396Z" stroke-width="4"/>
+      <path d="M769 290H789M779 280V300M769 370H789"/>
+      <path d="M890 330H984M984 275V450M696 372V437Q696 450 709 450H808M874 450H1075"/>
+    </g>
+    <g id="selector">
+      <path d="M696 288V182Q696 169 709 169H971Q984 169 984 182V183"/>
+      <path d="M992 229H1025Q1038 229 1038 216V187Q1038 174 1051 174H1075"/>
+      <path d="M978 223L955 198" stroke-width="5"/>
+      <g stroke-width="4" fill="#fff">
+        <circle cx="984" cy="191" r="8"/>
+        <circle cx="984" cy="229" r="8"/>
+        <circle cx="984" cy="267" r="8"/>
+      </g>
+    </g>
+    <g id="ic2">
+      <path d="M1328 264L1460 330L1328 396Z" stroke-width="4"/>
+      <path d="M1339 290H1359M1349 280V300M1339 370H1359"/>
+      <path d="M1141 174H1224M1290 174H1500Q1513 174 1513 187V330M1460 330H1555"/>
+      <path d="M1257 204V275Q1257 288 1270 288H1328"/>
+      <path d="M1257 187L1249 215L1257 211L1265 215Z" fill="#152332" stroke="none"/>
+      <path d="M1141 450H1377M1257 450V385Q1257 372 1270 372H1328M1443 450H1550Q1563 450 1563 463V520"/>
+      <path d="M1539 520H1587" stroke-width="4"/>
+      <circle cx="1563" cy="330" r="8" stroke-width="4"/>
+      <circle cx="1575" cy="297" r="8" stroke-width="4"/>
+    </g>
+  </g>
+  <g fill="#152332" id="resistors">
+    <rect id="R1" x="132" y="150" width="26" height="64"/>
+    <rect id="led-adjust" x="132" y="384" width="26" height="66"/>
+    <rect id="R2" x="264" y="384" width="26" height="66"/>
+    <rect id="R3" x="522" y="150" width="26" height="64"/>
+    <rect id="W1" x="522" y="255" width="26" height="66"/>
+    <rect id="R4" x="808" y="437" width="66" height="26"/>
+    <rect id="R5" x="1075" y="437" width="66" height="26"/>
+    <rect id="R6" x="1377" y="437" width="66" height="26"/>
+    <rect id="R7" x="1075" y="161" width="66" height="26"/>
+    <rect id="R8" x="1224" y="161" width="66" height="26"/>
+  </g>
+  <g id="junctions" fill="#152332">
+    <circle cx="277" cy="96" r="4.2"/><circle cx="340" cy="96" r="4.2"/>
+    <circle cx="145" cy="308" r="4.2"/><circle cx="145" cy="464" r="4.2"/>
+    <circle cx="277" cy="486" r="4.2"/><circle cx="339" cy="486" r="4.2"/>
+    <circle cx="451" cy="486" r="4.2"/><circle cx="535" cy="486" r="4.2"/>
+    <circle cx="619" cy="288" r="4.2"/><circle cx="696" cy="288" r="4.2"/>
+    <circle cx="696" cy="372" r="4.2"/><circle cx="984" cy="330" r="4.2"/>
+    <circle cx="984" cy="450" r="4.2"/><circle cx="1257" cy="450" r="4.2"/>
+    <circle cx="1513" cy="330" r="4.2"/>
+  </g>
+  <g fill="#101c2a" font-family="Times New Roman, serif" font-size="33" text-anchor="middle">
+    <text x="277" y="168" font-size="31">mA</text>
+    <text x="361" y="236">LED</text>
+    <text x="431" y="350">PIN</text>
+    <text x="451" y="525">GND</text>
+    <text x="619" y="438">U</text>
+    <text x="921" y="228">K</text>
+    <text x="841" y="423">IC1</text>
+    <text x="1410" y="423">IC2</text>
+    <g font-family="Microsoft YaHei, SimSun, Noto Sans CJK SC, sans-serif" font-size="28">
+      <text x="68" y="409">LED</text><text x="68" y="445">电流调节</text>
+      <text x="1230" y="135">电阻箱</text>
+    </g>
+    <g font-style="italic">
+      <text x="375" y="70">U<tspan dy="9" font-size="23" font-style="normal">C</tspan></text>
+      <text x="1537" y="303">U</text>
+      <text x="731" y="277">a</text><text x="732" y="406">b</text>
+      <text x="1013" y="181">a</text><text x="1010" y="340">c</text>
+      <text x="101" y="192">R<tspan dy="9" font-style="normal" font-size="23">1</tspan></text>
+      <text x="320" y="426">R<tspan dy="9" font-style="normal" font-size="23">2</tspan></text>
+      <text x="580" y="192">R<tspan dy="9" font-style="normal" font-size="23">3</tspan></text>
+      <text x="485" y="296" font-style="normal">W<tspan dy="9" font-size="23">1</tspan></text>
+      <text x="841" y="502">R<tspan dy="9" font-style="normal" font-size="23">4</tspan></text>
+      <text x="1108" y="502">R<tspan dy="9" font-style="normal" font-size="23">5</tspan></text>
+      <text x="1410" y="502">R<tspan dy="9" font-style="normal" font-size="23">6</tspan></text>
+      <text x="1108" y="135">R<tspan dy="9" font-style="normal" font-size="23">7</tspan></text>
+      <text x="1297" y="135">R<tspan dy="9" font-style="normal" font-size="23">8</tspan></text>
+    </g>
+  </g>
+</svg>

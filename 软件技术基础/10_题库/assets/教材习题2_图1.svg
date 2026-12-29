@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="277" viewBox="0 0 516 277" role="img" aria-labelledby="title desc">
+<title id="title">图 1　计算进程和打印进程共用一个缓冲区</title>
+<desc id="desc">图 1 左侧从计算进程（CP）指向缓冲区的箭头标为 S₁，右侧从同一缓冲区指向打印进程（IOP）的箭头标为 S₂。</desc>
+<rect width="516" height="277" fill="#fff"/>
+<g font-family="Cambria, Georgia, Times New Roman, serif" text-anchor="middle" fill="#172f46" stroke-linejoin="round" stroke-linecap="round">
+<rect x="146" y="154" width="224" height="78" fill="#eaf3f8" stroke="#172f46" stroke-width="2"/>
+<text x="258" y="202" font-size="26" fill="#172f46" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">缓冲区</text>
+<g transform="translate(68 29) rotate(44.76990)">
+<path d="M0 0 H166.471" stroke="#195574" stroke-width="2.9" fill="none"/>
+<path d="M176.071 0 l-16 -6.40 v12.80 Z" fill="#195574"/></g>
+<g transform="translate(323 153) rotate(-44.76990)">
+<path d="M0 0 H166.471" stroke="#195574" stroke-width="2.9" fill="none"/>
+<path d="M176.071 0 l-16 -6.40 v12.80 Z" fill="#195574"/></g>
+<text x="79" y="109" font-size="24" fill="#172f46" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">计算</text>
+<text x="79" y="140" font-size="24" fill="#172f46" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">进程</text>
+<text x="437" y="109" font-size="24" fill="#172f46" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">打印</text>
+<text x="437" y="140" font-size="24" fill="#172f46" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">进程</text>
+<text x="169" y="72" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">1</tspan></text>
+<text x="347" y="72" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">2</tspan></text>
+<text x="258" y="260" font-size="18" fill="#3c5468" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">图 1</text>
+</g></svg>

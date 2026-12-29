@@ -1,11 +1,19 @@
 {
   "schema_version": "3.0",
   "status": "complete",
-  "input_fingerprint": "bd2675ffd6c4034a0fd01323f52a481284481b687ce617b759654d53e367fee7",
+  "input_fingerprint": "dfb59d254db16d3fc7bd52dc29ef5baedd17e5a9bd4edc844184182d0683f3ac",
   "input_files": [
     {
       "path": "10_题库/_标签库.md",
-      "sha256": "ebb62b0312768456561e1533cdfb289d50797aaf35c4221bdadf824ebbafa838"
+      "sha256": "bfb3987bcd85396320ff1d908bf9da2a5990b8ffaa9008a9526557d1bace57e8"
+    },
+    {
+      "path": "10_题库/复习资料/复习题_题面整理.md",
+      "sha256": "55cd1afe55121aa6bf4707137f181bc7d2ca9e78f86d5b1e6b273ba74b58107c"
+    },
+    {
+      "path": "10_题库/复习资料/数值计算_练习题扫描汇编_题面整理.md",
+      "sha256": "35685bdd2927b90d91a393008b6a0addf583ef1221555d1f88df5c1dbb4cf499"
     },
     {
       "path": "10_题库/教材习题1_题面整理.md",
@@ -42,6 +50,46 @@
     {
       "path": "10_题库/教材附录1上机作业_题面整理.md",
       "sha256": "98084531535f672071c9c38740c70b2e9ecb6a053b0776b10202e23e118ef3a9"
+    },
+    {
+      "path": "10_题库/课程作业/09-04_课程作业_题面整理.md",
+      "sha256": "f2c9aa3d7966af11e6cf742e0e6c8c4c507800af5fce1887f2673be48970aee5"
+    },
+    {
+      "path": "10_题库/课程作业/09-11_课程作业_题面整理.md",
+      "sha256": "6958978836b98454d500e6b150ea8bdcffc65df1ca2246eb5782e595bf55336d"
+    },
+    {
+      "path": "10_题库/课程作业/09-18_课程作业_题面整理.md",
+      "sha256": "4b773322c0fcf21a2afe8caf1434a3b99fbf782b5699a2efe594e52089fba3e6"
+    },
+    {
+      "path": "10_题库/课程作业/10-09_课程作业_题面整理.md",
+      "sha256": "0627be6346ed6fb40310b138f2336c899cc7366d43d695ba62f9a1deed7b2cf6"
+    },
+    {
+      "path": "10_题库/课程作业/10-23_课程作业_题面整理.md",
+      "sha256": "31dd8500e9106679efcdea4f4d419d7d2854bfcf9e3de0502251b310b9cbeb89"
+    },
+    {
+      "path": "10_题库/课程作业/10-30_课程作业_题面整理.md",
+      "sha256": "58e6bf9af5bd8d5691310a0f0bd5c0c6c850f0838e75db6b44555271e4dd16d4"
+    },
+    {
+      "path": "10_题库/课程作业/11-13_课程作业_题面整理.md",
+      "sha256": "7e910bebc907912fe2923e3a0b572d5766c46fc19f4f78e568780bfe77f2cb0e"
+    },
+    {
+      "path": "10_题库/课程作业/11-20_课程作业_题面整理.md",
+      "sha256": "39b8bba8d92cada787693080eb9e1e5119358f5edbc7222fa4a3c84a43b776be"
+    },
+    {
+      "path": "10_题库/课程作业/11-27_课程作业_题面整理.md",
+      "sha256": "26f3b35dc2e65e3d8e2c5c299ada4798f91bac6220a4c3ed821351b61fceee5f"
+    },
+    {
+      "path": "10_题库/随堂测试/随堂测试_题面整理.md",
+      "sha256": "8abc5d6e8bedbc13feea526b1c5a993bb32ee6647323f11ed6842dac2dc5ab37"
     }
   ],
   "parameters": {
@@ -52,28 +100,31 @@
   "scope": {
     "source_scope": "10_题库",
     "qbank_subdir": null,
-    "question_count": 113,
-    "unique_anchor_count": 113,
-    "paper_count": 9,
-    "tag_count": 47,
-    "theme_count": 45,
-    "observed_tag_count": 47,
-    "observed_theme_count": 45,
+    "question_count": 184,
+    "unique_anchor_count": 184,
+    "paper_count": 21,
+    "tag_count": 51,
+    "theme_count": 46,
+    "observed_tag_count": 51,
+    "observed_theme_count": 46,
     "paper_types": {
-      "其他": 9
+      "其他": 21
     }
   },
   "quality": {
-    "question_form_explicit": 113,
+    "question_form_explicit": 184,
     "question_form_inferred": 0,
     "question_form_unknown": 0,
-    "ocr_status_explicit": 113,
+    "ocr_status_explicit": 184,
     "ocr_status_counts": {
       "已做结构修复": 88,
-      "已对照 PDF 复核": 25
+      "已对照 PDF 复核": 94,
+      "待复核": 2
     },
-    "unknown_year_paper_count": 9,
+    "unknown_year_paper_count": 21,
     "unknown_year_papers": [
+      "复习资料/复习题_题面整理",
+      "复习资料/数值计算_练习题扫描汇编_题面整理",
       "教材习题1_题面整理",
       "教材习题2_题面整理",
       "教材习题3_题面整理",
@@ -82,7 +133,17 @@
       "教材习题6_题面整理",
       "教材习题7_题面整理",
       "教材习题8_题面整理",
-      "教材附录1上机作业_题面整理"
+      "教材附录1上机作业_题面整理",
+      "课程作业/09-04_课程作业_题面整理",
+      "课程作业/09-11_课程作业_题面整理",
+      "课程作业/09-18_课程作业_题面整理",
+      "课程作业/10-09_课程作业_题面整理",
+      "课程作业/10-23_课程作业_题面整理",
+      "课程作业/10-30_课程作业_题面整理",
+      "课程作业/11-13_课程作业_题面整理",
+      "课程作业/11-20_课程作业_题面整理",
+      "课程作业/11-27_课程作业_题面整理",
+      "随堂测试/随堂测试_题面整理"
     ],
     "tag_count_matches": true,
     "theme_mapping_complete": true
@@ -90,81 +151,6 @@
   "themes": [
     {
       "name": "Newton-Cotes 求积",
-      "question_count": 2,
-      "known_score_total": 0,
-      "exam_profiles": {
-        "其他": {
-          "paper_type": "其他",
-          "recent_start_year": null,
-          "latest_year": null,
-          "historical": {
-            "years": [],
-            "year_count": 0,
-            "paper_count": 0,
-            "coverage_numerator": 0,
-            "coverage_denominator": 0,
-            "coverage_rate": null,
-            "year_coverage_numerator": 0,
-            "year_coverage_denominator": 0,
-            "year_coverage_rate": null,
-            "average_questions_per_paper": null,
-            "known_form_count": 0,
-            "form_distribution": {},
-            "long_ratio": null,
-            "known_score_count": 0,
-            "known_score_total": 0,
-            "known_score_per_paper": null,
-            "median_score": null
-          },
-          "recent": {
-            "years": [],
-            "year_count": 0,
-            "paper_count": 0,
-            "coverage_numerator": 0,
-            "coverage_denominator": 0,
-            "coverage_rate": null,
-            "year_coverage_numerator": 0,
-            "year_coverage_denominator": 0,
-            "year_coverage_rate": null,
-            "average_questions_per_paper": null,
-            "known_form_count": 0,
-            "form_distribution": {},
-            "long_ratio": null,
-            "known_score_count": 0,
-            "known_score_total": 0,
-            "known_score_per_paper": null,
-            "median_score": null
-          },
-          "coverage_delta": 0.0,
-          "first_seen_year": null,
-          "last_seen_year": null,
-          "current_consecutive_present": 0,
-          "current_consecutive_absent": 0,
-          "transition_count": 0,
-          "primary_trend": "样本不足",
-          "trend_priority": 7,
-          "importance_role": "无可比学年",
-          "secondary_trends": [],
-          "tag_change": {
-            "historical_distribution": {},
-            "recent_distribution": {},
-            "historical_dominant_tag": null,
-            "historical_dominant_share": null,
-            "recent_dominant_tag": null,
-            "recent_dominant_share": null,
-            "recent_dominant_tag_years": 0,
-            "migrated": false
-          },
-          "representatives": {
-            "historical": [],
-            "recent": []
-          },
-          "year_series": []
-        }
-      }
-    },
-    {
-      "name": "Runge-Kutta 单步法",
       "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
@@ -239,8 +225,83 @@
       }
     },
     {
+      "name": "Runge-Kutta 单步法",
+      "question_count": 5,
+      "known_score_total": 12.0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": {
+            "historical_distribution": {},
+            "recent_distribution": {},
+            "historical_dominant_tag": null,
+            "historical_dominant_share": null,
+            "recent_dominant_tag": null,
+            "recent_dominant_share": null,
+            "recent_dominant_tag_years": 0,
+            "migrated": false
+          },
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
       "name": "三对角方程组求解",
-      "question_count": 2,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -390,7 +451,7 @@
     },
     {
       "name": "区间压缩求根",
-      "question_count": 1,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -465,7 +526,7 @@
     },
     {
       "name": "单步初值问题求解",
-      "question_count": 4,
+      "question_count": 8,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -615,7 +676,7 @@
     },
     {
       "name": "复化求积计算",
-      "question_count": 4,
+      "question_count": 6,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -690,7 +751,7 @@
     },
     {
       "name": "外推加速求积",
-      "question_count": 1,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -840,7 +901,7 @@
     },
     {
       "name": "多步初值问题求解",
-      "question_count": 3,
+      "question_count": 4,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -915,7 +976,7 @@
     },
     {
       "name": "多步法精度分析",
-      "question_count": 2,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -1065,8 +1126,8 @@
     },
     {
       "name": "多项式插值构造",
-      "question_count": 9,
-      "known_score_total": 0,
+      "question_count": 19,
+      "known_score_total": 4.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -1140,7 +1201,7 @@
     },
     {
       "name": "定常迭代构造",
-      "question_count": 5,
+      "question_count": 8,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -1215,7 +1276,7 @@
     },
     {
       "name": "对称方程组分解",
-      "question_count": 1,
+      "question_count": 2,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -1365,8 +1426,8 @@
     },
     {
       "name": "导数型迭代求根",
-      "question_count": 5,
-      "known_score_total": 0,
+      "question_count": 8,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -1440,8 +1501,8 @@
     },
     {
       "name": "导数约束插值",
-      "question_count": 6,
-      "known_score_total": 0,
+      "question_count": 10,
+      "known_score_total": 24.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -2039,6 +2100,81 @@
       }
     },
     {
+      "name": "有效数字与稳定计算",
+      "question_count": 5,
+      "known_score_total": 2.0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": {
+            "historical_distribution": {},
+            "recent_distribution": {},
+            "historical_dominant_tag": null,
+            "historical_dominant_share": null,
+            "recent_dominant_tag": null,
+            "recent_dominant_share": null,
+            "recent_dominant_tag_years": 0,
+            "migrated": false
+          },
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
       "name": "极值特征对计算",
       "question_count": 2,
       "known_score_total": 0,
@@ -2115,7 +2251,7 @@
     },
     {
       "name": "样条插值建模",
-      "question_count": 4,
+      "question_count": 5,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -2265,8 +2401,8 @@
     },
     {
       "name": "求积公式设计",
-      "question_count": 3,
-      "known_score_total": 0,
+      "question_count": 9,
+      "known_score_total": 12.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -2415,8 +2551,8 @@
     },
     {
       "name": "消元稳定性与选主元",
-      "question_count": 2,
-      "known_score_total": 0,
+      "question_count": 3,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -2640,7 +2776,7 @@
     },
     {
       "name": "矩阵三角分解",
-      "question_count": 6,
+      "question_count": 7,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -2715,8 +2851,8 @@
     },
     {
       "name": "离散数据拟合",
-      "question_count": 1,
-      "known_score_total": 0,
+      "question_count": 2,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -2940,7 +3076,7 @@
     },
     {
       "name": "范数分析工具",
-      "question_count": 1,
+      "question_count": 4,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3015,8 +3151,8 @@
     },
     {
       "name": "谱与病态性分析",
-      "question_count": 1,
-      "known_score_total": 0,
+      "question_count": 6,
+      "known_score_total": 6.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -3240,7 +3376,7 @@
     },
     {
       "name": "迭代收敛判定",
-      "question_count": 5,
+      "question_count": 9,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3315,8 +3451,8 @@
     },
     {
       "name": "迭代格式与收敛",
-      "question_count": 2,
-      "known_score_total": 0,
+      "question_count": 9,
+      "known_score_total": 12.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -3469,7 +3605,7 @@
       "name": "常微分方程数值解｜Euler 方法",
       "chapter": "第七章",
       "theme": "单步初值问题求解",
-      "question_count": 4,
+      "question_count": 7,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3605,7 +3741,75 @@
       "name": "常微分方程数值解｜Runge-Kutta 方法",
       "chapter": "第七章",
       "theme": "Runge-Kutta 单步法",
-      "question_count": 3,
+      "question_count": 5,
+      "known_score_total": 12.0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": null,
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
+      "name": "常微分方程数值解｜梯形方法",
+      "chapter": "第七章",
+      "theme": "单步初值问题求解",
+      "question_count": 1,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3673,7 +3877,7 @@
       "name": "常微分方程数值解｜线性多步法计算",
       "chapter": "第七章",
       "theme": "多步初值问题求解",
-      "question_count": 3,
+      "question_count": 4,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3741,7 +3945,7 @@
       "name": "常微分方程数值解｜线性多步法阶数与截断误差",
       "chapter": "第七章",
       "theme": "多步法精度分析",
-      "question_count": 2,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -3809,8 +4013,8 @@
       "name": "插值｜Hermite 插值",
       "chapter": "第一章",
       "theme": "导数约束插值",
-      "question_count": 6,
-      "known_score_total": 0,
+      "question_count": 10,
+      "known_score_total": 24.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -3877,8 +4081,8 @@
       "name": "插值｜Lagrange 插值",
       "chapter": "第一章",
       "theme": "多项式插值构造",
-      "question_count": 5,
-      "known_score_total": 0,
+      "question_count": 10,
+      "known_score_total": 4.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -3945,7 +4149,7 @@
       "name": "插值｜Newton 插值与差商",
       "chapter": "第一章",
       "theme": "多项式插值构造",
-      "question_count": 4,
+      "question_count": 8,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -4013,7 +4217,7 @@
       "name": "插值｜三次样条插值",
       "chapter": "第一章",
       "theme": "样条插值建模",
-      "question_count": 4,
+      "question_count": 5,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -4081,6 +4285,74 @@
       "name": "插值｜分段线性插值",
       "chapter": "第一章",
       "theme": "分段插值建模",
+      "question_count": 1,
+      "known_score_total": 0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": null,
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
+      "name": "插值｜等距节点差分公式",
+      "chapter": "第一章",
+      "theme": "多项式插值构造",
       "question_count": 1,
       "known_score_total": 0,
       "exam_profiles": {
@@ -4421,7 +4693,7 @@
       "name": "数值积分｜Newton-Cotes 基本公式",
       "chapter": "第六章",
       "theme": "Newton-Cotes 求积",
-      "question_count": 2,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -4489,7 +4761,7 @@
       "name": "数值积分｜Romberg 积分",
       "chapter": "第六章",
       "theme": "外推加速求积",
-      "question_count": 1,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -4625,7 +4897,7 @@
       "name": "数值积分｜复化求积",
       "chapter": "第六章",
       "theme": "复化求积计算",
-      "question_count": 4,
+      "question_count": 6,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -4693,8 +4965,76 @@
       "name": "数值积分｜求积公式构造与代数精度",
       "chapter": "第六章",
       "theme": "求积公式设计",
-      "question_count": 3,
-      "known_score_total": 0,
+      "question_count": 9,
+      "known_score_total": 12.0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": null,
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
+      "name": "数值误差｜有效数字与相消误差",
+      "chapter": "绪论",
+      "theme": "有效数字与稳定计算",
+      "question_count": 5,
+      "known_score_total": 2.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -4829,8 +5169,8 @@
       "name": "最小二乘｜多项式拟合",
       "chapter": "第二章",
       "theme": "离散数据拟合",
-      "question_count": 1,
-      "known_score_total": 0,
+      "question_count": 2,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -5438,11 +5778,79 @@
       }
     },
     {
+      "name": "线性方程组直接法｜Cholesky 分解",
+      "chapter": "第四章",
+      "theme": "对称方程组分解",
+      "question_count": 1,
+      "known_score_total": 0,
+      "exam_profiles": {
+        "其他": {
+          "paper_type": "其他",
+          "recent_start_year": null,
+          "latest_year": null,
+          "historical": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "recent": {
+            "years": [],
+            "year_count": 0,
+            "paper_count": 0,
+            "coverage_numerator": 0,
+            "coverage_denominator": 0,
+            "coverage_rate": null,
+            "year_coverage_numerator": 0,
+            "year_coverage_denominator": 0,
+            "year_coverage_rate": null,
+            "average_questions_per_paper": null,
+            "known_form_count": 0,
+            "form_distribution": {},
+            "long_ratio": null,
+            "known_score_count": 0,
+            "known_score_total": 0,
+            "known_score_per_paper": null,
+            "median_score": null
+          },
+          "coverage_delta": 0.0,
+          "first_seen_year": null,
+          "last_seen_year": null,
+          "current_consecutive_present": 0,
+          "current_consecutive_absent": 0,
+          "transition_count": 0,
+          "primary_trend": "样本不足",
+          "trend_priority": 7,
+          "importance_role": "无可比学年",
+          "secondary_trends": [],
+          "tag_change": null,
+          "representatives": {
+            "historical": [],
+            "recent": []
+          },
+          "year_series": []
+        }
+      }
+    },
+    {
       "name": "线性方程组直接法｜Gauss 消元与列主元",
       "chapter": "第四章",
       "theme": "消元稳定性与选主元",
-      "question_count": 2,
-      "known_score_total": 0,
+      "question_count": 3,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -5713,7 +6121,7 @@
       "name": "线性方程组直接法｜三角分解",
       "chapter": "第四章",
       "theme": "矩阵三角分解",
-      "question_count": 6,
+      "question_count": 7,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -5849,7 +6257,7 @@
       "name": "线性方程组直接法｜追赶法",
       "chapter": "第四章",
       "theme": "三对角方程组求解",
-      "question_count": 2,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -5917,7 +6325,7 @@
       "name": "线性方程组迭代法｜Jacobi 与 Gauss-Seidel 计算",
       "chapter": "第五章",
       "theme": "定常迭代构造",
-      "question_count": 5,
+      "question_count": 8,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -5985,7 +6393,7 @@
       "name": "线性方程组迭代法｜向量与矩阵范数",
       "chapter": "第五章",
       "theme": "范数分析工具",
-      "question_count": 1,
+      "question_count": 4,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -6189,8 +6597,8 @@
       "name": "线性方程组迭代法｜谱半径与条件数",
       "chapter": "第五章",
       "theme": "谱与病态性分析",
-      "question_count": 1,
-      "known_score_total": 0,
+      "question_count": 6,
+      "known_score_total": 6.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -6257,7 +6665,7 @@
       "name": "线性方程组迭代法｜迭代收敛性",
       "chapter": "第五章",
       "theme": "迭代收敛判定",
-      "question_count": 5,
+      "question_count": 9,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -6325,8 +6733,8 @@
       "name": "非线性方程｜Newton 迭代",
       "chapter": "第三章",
       "theme": "导数型迭代求根",
-      "question_count": 5,
-      "known_score_total": 0,
+      "question_count": 8,
+      "known_score_total": 8.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -6393,8 +6801,8 @@
       "name": "非线性方程｜不动点迭代与收敛性",
       "chapter": "第三章",
       "theme": "迭代格式与收敛",
-      "question_count": 2,
-      "known_score_total": 0,
+      "question_count": 9,
+      "known_score_total": 12.0,
       "exam_profiles": {
         "其他": {
           "paper_type": "其他",
@@ -6461,7 +6869,7 @@
       "name": "非线性方程｜二分法",
       "chapter": "第三章",
       "theme": "区间压缩求根",
-      "question_count": 1,
+      "question_count": 3,
       "known_score_total": 0,
       "exam_profiles": {
         "其他": {
@@ -6664,6 +7072,82 @@
   ],
   "year_series": [],
   "paper_series": [
+    {
+      "paper_key": "复习资料/复习题_题面整理",
+      "file": "复习资料/复习题_题面整理",
+      "source": "数值计算方法与算法 · 复习课件",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 7,
+      "theme_counts": {
+        "三对角方程组求解": 1,
+        "对称方程组分解": 1,
+        "导数约束插值": 1,
+        "求积公式设计": 1,
+        "谱与病态性分析": 1,
+        "迭代收敛判定": 1,
+        "迭代格式与收敛": 1
+      },
+      "tag_counts": {
+        "插值｜Hermite 插值": 1,
+        "数值积分｜求积公式构造与代数精度": 1,
+        "线性方程组直接法｜Cholesky 分解": 1,
+        "线性方程组直接法｜追赶法": 1,
+        "线性方程组迭代法｜谱半径与条件数": 1,
+        "线性方程组迭代法｜迭代收敛性": 1,
+        "非线性方程｜不动点迭代与收敛性": 1
+      }
+    },
+    {
+      "paper_key": "复习资料/数值计算_练习题扫描汇编_题面整理",
+      "file": "复习资料/数值计算_练习题扫描汇编_题面整理",
+      "source": "数值计算方法与算法 · 练习题扫描汇编",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 37,
+      "theme_counts": {
+        "Runge-Kutta 单步法": 1,
+        "区间压缩求根": 1,
+        "单步初值问题求解": 2,
+        "多步法精度分析": 1,
+        "多项式插值构造": 5,
+        "定常迭代构造": 2,
+        "导数型迭代求根": 3,
+        "导数约束插值": 2,
+        "有效数字与稳定计算": 3,
+        "样条插值建模": 1,
+        "求积公式设计": 2,
+        "消元稳定性与选主元": 1,
+        "矩阵三角分解": 1,
+        "离散数据拟合": 1,
+        "范数分析工具": 2,
+        "谱与病态性分析": 4,
+        "迭代收敛判定": 2,
+        "迭代格式与收敛": 3
+      },
+      "tag_counts": {
+        "常微分方程数值解｜Euler 方法": 1,
+        "常微分方程数值解｜Runge-Kutta 方法": 1,
+        "常微分方程数值解｜梯形方法": 1,
+        "常微分方程数值解｜线性多步法阶数与截断误差": 1,
+        "插值｜Hermite 插值": 2,
+        "插值｜Lagrange 插值": 3,
+        "插值｜Newton 插值与差商": 2,
+        "插值｜三次样条插值": 1,
+        "数值积分｜求积公式构造与代数精度": 2,
+        "数值误差｜有效数字与相消误差": 3,
+        "最小二乘｜多项式拟合": 1,
+        "线性方程组直接法｜Gauss 消元与列主元": 1,
+        "线性方程组直接法｜三角分解": 1,
+        "线性方程组迭代法｜Jacobi 与 Gauss-Seidel 计算": 2,
+        "线性方程组迭代法｜向量与矩阵范数": 2,
+        "线性方程组迭代法｜谱半径与条件数": 4,
+        "线性方程组迭代法｜迭代收敛性": 2,
+        "非线性方程｜Newton 迭代": 3,
+        "非线性方程｜不动点迭代与收敛性": 3,
+        "非线性方程｜二分法": 1
+      }
+    },
     {
       "paper_key": "教材习题1_题面整理",
       "file": "教材习题1_题面整理",
@@ -6892,9 +7376,172 @@
         "线性方程组迭代法｜迭代收敛性": 2,
         "非线性方程｜非线性方程组 Newton 法": 1
       }
+    },
+    {
+      "paper_key": "课程作业/09-04_课程作业_题面整理",
+      "file": "课程作业/09-04_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 09-04 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 3,
+      "theme_counts": {
+        "区间压缩求根": 1,
+        "有效数字与稳定计算": 2
+      },
+      "tag_counts": {
+        "数值误差｜有效数字与相消误差": 2,
+        "非线性方程｜二分法": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/09-11_课程作业_题面整理",
+      "file": "课程作业/09-11_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 09-11 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 2,
+      "theme_counts": {
+        "多项式插值构造": 2
+      },
+      "tag_counts": {
+        "插值｜Lagrange 插值": 2
+      }
+    },
+    {
+      "paper_key": "课程作业/09-18_课程作业_题面整理",
+      "file": "课程作业/09-18_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 09-18 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 3,
+      "theme_counts": {
+        "多项式插值构造": 2,
+        "导数约束插值": 1
+      },
+      "tag_counts": {
+        "插值｜Hermite 插值": 1,
+        "插值｜Newton 插值与差商": 1,
+        "插值｜等距节点差分公式": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/10-09_课程作业_题面整理",
+      "file": "课程作业/10-09_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 10-09 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 2,
+      "theme_counts": {
+        "Newton-Cotes 求积": 1,
+        "求积公式设计": 1
+      },
+      "tag_counts": {
+        "数值积分｜Newton-Cotes 基本公式": 1,
+        "数值积分｜求积公式构造与代数精度": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/10-23_课程作业_题面整理",
+      "file": "课程作业/10-23_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 10-23 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 4,
+      "theme_counts": {
+        "复化求积计算": 2,
+        "外推加速求积": 1,
+        "求积公式设计": 1
+      },
+      "tag_counts": {
+        "数值积分｜Romberg 积分": 1,
+        "数值积分｜复化求积": 2,
+        "数值积分｜求积公式构造与代数精度": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/10-30_课程作业_题面整理",
+      "file": "课程作业/10-30_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 10-30 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 3,
+      "theme_counts": {
+        "单步初值问题求解": 2,
+        "多步初值问题求解": 1
+      },
+      "tag_counts": {
+        "常微分方程数值解｜Euler 方法": 2,
+        "常微分方程数值解｜线性多步法计算": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/11-13_课程作业_题面整理",
+      "file": "课程作业/11-13_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 11-13 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 2,
+      "theme_counts": {
+        "迭代格式与收敛": 2
+      },
+      "tag_counts": {
+        "非线性方程｜不动点迭代与收敛性": 2
+      }
+    },
+    {
+      "paper_key": "课程作业/11-20_课程作业_题面整理",
+      "file": "课程作业/11-20_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 11-20 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 1,
+      "theme_counts": {
+        "定常迭代构造": 1
+      },
+      "tag_counts": {
+        "线性方程组迭代法｜Jacobi 与 Gauss-Seidel 计算": 1
+      }
+    },
+    {
+      "paper_key": "课程作业/11-27_课程作业_题面整理",
+      "file": "课程作业/11-27_课程作业_题面整理",
+      "source": "数值计算方法与算法 · 11-27 课程作业",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 2,
+      "theme_counts": {
+        "范数分析工具": 1,
+        "迭代收敛判定": 1
+      },
+      "tag_counts": {
+        "线性方程组迭代法｜向量与矩阵范数": 1,
+        "线性方程组迭代法｜迭代收敛性": 1
+      }
+    },
+    {
+      "paper_key": "随堂测试/随堂测试_题面整理",
+      "file": "随堂测试/随堂测试_题面整理",
+      "source": "数值计算方法与算法 · 随堂测试",
+      "paper_type": "其他",
+      "academic_year": null,
+      "question_count": 5,
+      "theme_counts": {
+        "Runge-Kutta 单步法": 1,
+        "外推加速求积": 1,
+        "多项式插值构造": 1,
+        "求积公式设计": 1,
+        "迭代格式与收敛": 1
+      },
+      "tag_counts": {
+        "常微分方程数值解｜Runge-Kutta 方法": 1,
+        "插值｜Newton 插值与差商": 1,
+        "数值积分｜Romberg 积分": 1,
+        "数值积分｜求积公式构造与代数精度": 1,
+        "非线性方程｜不动点迭代与收敛性": 1
+      }
     }
   ],
   "warnings": [
-    "9 份试卷缺少可用学年，只参加总频次"
+    "21 份试卷缺少可用学年，只参加总频次"
   ]
 }

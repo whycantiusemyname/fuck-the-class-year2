@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">图 2　get、copy、put 三个进程与两个缓冲区</title>
+<desc id="desc">图 2 的四条有向连线依次为 get 到 buffer1（S₁）、buffer1 到 copy（S₂）、copy 到 buffer2（S₄）、buffer2 到 put（S₃）。</desc>
+<rect width="900" height="310" fill="#fff"/>
+<g font-family="Cambria, Georgia, Times New Roman, serif" text-anchor="middle" fill="#172f46" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="84" cy="59" rx="58" ry="37" stroke="#172f46" stroke-width="2.2" fill="#fff"/>
+<text x="84" y="67" font-size="27" fill="#172f46">get</text>
+<ellipse cx="450" cy="59" rx="58" ry="37" stroke="#172f46" stroke-width="2.2" fill="#fff"/>
+<text x="450" y="67" font-size="27" fill="#172f46">copy</text>
+<ellipse cx="816" cy="59" rx="58" ry="37" stroke="#172f46" stroke-width="2.2" fill="#fff"/>
+<text x="816" y="67" font-size="27" fill="#172f46">put</text>
+<rect x="136" y="198" width="262" height="66" fill="#eaf3f8" stroke="#172f46" stroke-width="2"/>
+<text x="267" y="240" font-size="27" fill="#172f46">buffer1</text>
+<rect x="502" y="198" width="262" height="66" fill="#eaf3f8" stroke="#172f46" stroke-width="2"/>
+<text x="633" y="240" font-size="27" fill="#172f46">buffer2</text>
+<g id="arc-S1">
+<g transform="translate(127 85) rotate(48.81407)">
+<path d="M0 0 H139.822" stroke="#195574" stroke-width="2.7" fill="none"/>
+<path d="M148.822 0 l-15 -6.00 v12.00 Z" fill="#195574"/></g>
+<text x="143" y="177" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">1</tspan></text>
+</g>
+<g id="arc-S2">
+<g transform="translate(309 197) rotate(-48.81407)">
+<path d="M0 0 H139.822" stroke="#195574" stroke-width="2.7" fill="none"/>
+<path d="M148.822 0 l-15 -6.00 v12.00 Z" fill="#195574"/></g>
+<text x="390" y="177" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">2</tspan></text>
+</g>
+<g id="arc-S4">
+<g transform="translate(493 85) rotate(48.81407)">
+<path d="M0 0 H139.822" stroke="#195574" stroke-width="2.7" fill="none"/>
+<path d="M148.822 0 l-15 -6.00 v12.00 Z" fill="#195574"/></g>
+<text x="509" y="177" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">4</tspan></text>
+</g>
+<g id="arc-S3">
+<g transform="translate(675 197) rotate(-48.81407)">
+<path d="M0 0 H139.822" stroke="#195574" stroke-width="2.7" fill="none"/>
+<path d="M148.822 0 l-15 -6.00 v12.00 Z" fill="#195574"/></g>
+<text x="756" y="177" font-size="27" fill="#195574">S<tspan dy="6" font-size="18">3</tspan></text>
+</g>
+<text x="450" y="293" font-size="18" fill="#3c5468" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif">图 2</text>
+</g></svg>

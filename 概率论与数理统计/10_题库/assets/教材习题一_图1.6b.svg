@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="260" viewBox="0 0 508 260" role="img" aria-labelledby="fig16b-title fig16b-desc">
+  <title id="fig16b-title">图 1.6（b）三条并联支路，每路串联两个 A 类组件</title>
+  <desc id="fig16b-desc">左右两端为空心圆，分别接左、右公共竖线。上路 A₁ 与 A₄ 串联，中路 A₂ 与 A₅ 串联，下路 A₃ 与 A₆ 串联，各支路的中点互不连接。</desc>
+  <rect width="508" height="260" fill="#fff"/>
+  <g fill="none" stroke="#192633" stroke-width="2" stroke-linejoin="miter">
+    <path d="M21 130H78 M78 130V42H142 M78 130H142 M78 130V218H142 M222 42H286 M222 130H286 M222 218H286 M366 42H430V218H366 M366 130H430 M430 130H487"/>
+    <circle cx="16" cy="130" r="5"/>
+    <circle cx="492" cy="130" r="5"/>
+  </g>
+  <g fill="#fff" stroke="#111c26" stroke-width="2.4">
+    <rect x="142" y="16" width="80" height="52"/>
+    <rect x="286" y="16" width="80" height="52"/>
+    <rect x="142" y="104" width="80" height="52"/>
+    <rect x="286" y="104" width="80" height="52"/>
+    <rect x="142" y="192" width="80" height="52"/>
+    <rect x="286" y="192" width="80" height="52"/>
+  </g>
+  <g fill="#101a24" font-family="Times New Roman, Liberation Serif, serif" font-size="30" font-style="italic" text-anchor="middle">
+    <text x="182" y="50">A<tspan dx="2" dy="7" font-size="19" font-style="normal">1</tspan></text>
+    <text x="326" y="50">A<tspan dx="2" dy="7" font-size="19" font-style="normal">4</tspan></text>
+    <text x="182" y="138">A<tspan dx="2" dy="7" font-size="19" font-style="normal">2</tspan></text>
+    <text x="326" y="138">A<tspan dx="2" dy="7" font-size="19" font-style="normal">5</tspan></text>
+    <text x="182" y="226">A<tspan dx="2" dy="7" font-size="19" font-style="normal">3</tspan></text>
+    <text x="326" y="226">A<tspan dx="2" dy="7" font-size="19" font-style="normal">6</tspan></text>
+  </g>
+</svg>

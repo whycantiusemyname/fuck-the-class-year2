@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="564" viewBox="75 148 560 235" role="img" aria-labelledby="net-title net-desc">
+<title id="net-title">办公系统信息传输网络</title>
+<desc id="net-desc">十五个红色节点，左侧 A、右侧 B。灰线没有箭头。三支橙色箭头从 A 旁指向右上、近水平向右和右下的红点。中下部交叉处没有节点标记。保留课件的线端偏移和空隙。</desc>
+<defs>
+  <linearGradient id="sky"><stop stop-color="#d7ebff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#d7ebff"/></linearGradient>
+</defs>
+<rect x="75" y="148" width="560" height="235" fill="url(#sky)"/>
+<g id="nodes" fill="#a50021" stroke="#5b5249" stroke-width=".7">
+  <ellipse id="A" cx="116.55" cy="256.15" rx="6.23" ry="5.22"/>
+  <ellipse id="B" cx="590.85" cy="224.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v1" cx="172.65" cy="193.4" rx="6.23" ry="5.22"/>
+  <ellipse id="v2" cx="241.35" cy="214.25" rx="6.23" ry="5.22"/>
+  <ellipse id="v3" cx="335.05" cy="167.2" rx="6.23" ry="5.22"/>
+  <ellipse id="v4" cx="341.25" cy="224.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v5" cx="422.4" cy="224.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v6" cx="266.25" cy="261.4" rx="6.23" ry="5.22"/>
+  <ellipse id="v7" cx="347.55" cy="292.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v8" cx="484.8" cy="292.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v9" cx="559.65" cy="313.75" rx="6.23" ry="5.22"/>
+  <ellipse id="v10" cx="197.65" cy="339.85" rx="6.23" ry="5.22"/>
+  <ellipse id="v11" cx="285" cy="360.8" rx="6.23" ry="5.22"/>
+  <ellipse id="v12" cx="335.05" cy="339.85" rx="6.23" ry="5.22"/>
+  <ellipse id="v13" cx="453.6" cy="355.5" rx="6.23" ry="5.22"/>
+</g>
+<g id="lines" fill="none" stroke="#5b5249" stroke-width=".84">
+  <line id="near-A-v10" x1="116.5" y1="256.2" x2="197.6" y2="339.8"/>
+  <line id="near-A-v6" x1="122.8" y1="256.2" x2="266.3" y2="261.4"/>
+  <line id="near-A-v2" x1="116.5" y1="256.2" x2="247.6" y2="214.3"/>
+  <line id="near-A-v1" x1="116.5" y1="250.9" x2="172.7" y2="193.4"/>
+  <line id="near-v1-v3" x1="178.9" y1="193.4" x2="335" y2="167.3"/>
+  <line id="near-v1-v2" x1="178.9" y1="193.4" x2="247.6" y2="214.3"/>
+  <line id="near-v2-v4" x1="247.6" y1="214.3" x2="341.3" y2="224.8"/>
+  <line id="near-v2-v3" x1="241.3" y1="214.3" x2="335" y2="167.3"/>
+  <line id="near-v10-v11" x1="197.6" y1="339.8" x2="291.2" y2="360.7"/>
+  <line id="near-v10-v6" x1="197.6" y1="339.8" x2="272.5" y2="261.4"/>
+  <line id="near-v6-v7" x1="266.3" y1="261.4" x2="347.5" y2="292.8"/>
+  <line id="near-v11-v12" x1="278.8" y1="360.7" x2="341.3" y2="334.6"/>
+  <line id="near-v10-v7" x1="197.6" y1="339.8" x2="353.8" y2="298"/>
+  <line id="near-v6-v4" x1="272.5" y1="261.4" x2="347.5" y2="224.8"/>
+  <line id="near-v6-v12" x1="266.3" y1="266.6" x2="335" y2="339.8"/>
+  <line id="near-v12-v8" x1="335" y1="339.8" x2="484.8" y2="292.8"/>
+  <line id="near-v7-v8" x1="347.5" y1="292.8" x2="497.3" y2="292.8"/>
+  <line id="near-v7-v5" x1="353.8" y1="292.8" x2="422.4" y2="224.8"/>
+  <line id="near-v4-v5" x1="347.5" y1="224.8" x2="422.4" y2="224.8"/>
+  <line id="near-v8-B" x1="484.8" y1="287.5" x2="597.1" y2="224.8"/>
+  <line id="near-v8-v9" x1="484.8" y1="292.8" x2="565.9" y2="319"/>
+  <line id="near-v11-v13" x1="291.2" y1="366" x2="453.6" y2="355.6"/>
+  <line id="near-v13-v9" x1="453.6" y1="355.6" x2="559.7" y2="319"/>
+  <line id="near-v13-v8" x1="453.6" y1="355.6" x2="484.8" y2="292.8"/>
+  <line id="near-v9-B" x1="559.7" y1="308.5" x2="597.1" y2="219.5"/>
+  <line id="near-v5-B" x1="422.4" y1="224.8" x2="590.9" y2="219.5"/>
+  <line id="near-v3-B" x1="335" y1="167.3" x2="597.1" y2="219.5"/>
+</g>
+<g id="arrows" fill="#ff9933">
+  <polygon id="arrow-v1" points="119,248.5 167.8,196.5 164.6,195.5 174.1,192.1 171.2,201.7 170,198.55 121.15,250.57"/>
+  <polygon id="arrow-v6" points="126.06,256.56 255.06,256.56 255.06,253.56 264.06,258.06 255.06,262.56 255.06,259.56 126.06,259.56"/>
+  <polygon id="arrow-v10" points="127.16,263.04 200.05,341.31 201.22,338.17 204.06,347.82 194.63,344.3 197.85,343.35 124.96,265.08"/>
+</g>
+<g font-family="Times New Roman,serif" font-weight="bold" font-style="italic" font-size="31" fill="#000066">
+  <text x="106" y="260" text-anchor="end">A</text>
+  <text x="601" y="229">B</text>
+</g>
+</svg>
