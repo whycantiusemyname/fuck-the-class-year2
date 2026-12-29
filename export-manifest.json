@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2885,
-    "sha256": "d7576a967b12b645d94a1bb2ebeff5e1abc498310a763d6b485ee72c8c2e7e25"
+    "bytes": 2919,
+    "sha256": "e5975539122ab8d43c7e8625cbe06f16fb6ef54457b1b9776c4809add031e882"
   },
   {
     "path": "tools/publish_policy.py",
@@ -2765,6 +2765,16 @@
     "sha256": "7ef1b126eb7a8b97a0b6d28e9623213befe7baee74a7051ac30fffaac25846a2"
   },
   {
+    "path": "软件技术基础/00_原材料/历年试卷/期中/2009-2010-2_软件技术基础期中卷与答案.pdf",
+    "bytes": 245258,
+    "sha256": "bd8d3d5d5ebcefe5038b4c0d3fd71648639cac3030a2c36506d5f420a5df0e60"
+  },
+  {
+    "path": "软件技术基础/00_原材料/历年试卷/期中/2010-2011-2_软件技术基础期中卷与答案.pdf",
+    "bytes": 227508,
+    "sha256": "1dc51733bf262d5f3f3ed70eee50a8f5cf2a0a395a332bd96c3e397eb494f2f4"
+  },
+  {
     "path": "软件技术基础/00_原材料/实验指导/编程实验1_顺序表.pdf",
     "bytes": 242930,
     "sha256": "8b041ce0f89b7342f334d479880cd58bc260c4b4554bf9cc0db219296ffeb139"
@@ -2796,8 +2806,8 @@
   },
   {
     "path": "软件技术基础/10_题库/_标签库.md",
-    "bytes": 6369,
-    "sha256": "0ba8f0b49e35a7bb928c0e6e5ebe9c60ee0b00a0da98a4b57de675df6355c95e"
+    "bytes": 6650,
+    "sha256": "560a4978259b7be4f66bc4f5723ec5108a04d5b87fc7fdcd166994673e67cacc"
   },
   {
     "path": "软件技术基础/10_题库/assets/教材习题1_图1.50-1.51.jpg",
@@ -2823,6 +2833,21 @@
     "path": "软件技术基础/10_题库/assets/编程实验2_循环双链表.svg",
     "bytes": 2615,
     "sha256": "bd3707d1b35c7bb1a4fddbc7da268a56ae56b804caab460718a0a53257993884"
+  },
+  {
+    "path": "软件技术基础/10_题库/assets/软件期中_图G邻接表.svg",
+    "bytes": 7006,
+    "sha256": "551309d5e58d4bbcc50875165b0cebcec853a8ffb5da7a86f9fdf6c988c62129"
+  },
+  {
+    "path": "软件技术基础/10_题库/历年试卷/期中/2009-2010-2_软件技术基础期中_题面整理.md",
+    "bytes": 16195,
+    "sha256": "9b8c71ecad2508cc92eb23a5272be16b5cc526adc3ccffd0df48352a96dc3dd3"
+  },
+  {
+    "path": "软件技术基础/10_题库/历年试卷/期中/2010-2011-2_软件技术基础期中_题面整理.md",
+    "bytes": 14134,
+    "sha256": "3d38752c8a3d881e5a93e9745fbe47bc81bfa573b5ed5266e2b2203399ec4bf2"
   },
   {
     "path": "软件技术基础/10_题库/教材习题1_题面整理.md",
@@ -2956,8 +2981,8 @@
   },
   {
     "path": "软件技术基础/40_派生视图/主题题表.md",
-    "bytes": 29386,
-    "sha256": "543c5adfa5d5554f69ca0576c8ddf98a8cfc2bf27075e1dce73e8cfe29317a63"
+    "bytes": 108592,
+    "sha256": "644e5365ad1bc900b5d30985908b7f1ddf9d9afc415b7acf25c27c1ef6686213"
   },
   {
     "path": "软件技术基础/40_派生视图/教材习题解答完成索引.md",
@@ -2971,8 +2996,8 @@
   },
   {
     "path": "软件技术基础/40_派生视图/考频矩阵.md",
-    "bytes": 9019,
-    "sha256": "033c4a7ba6a0df916e19878b65cb5940d94964d461e836d51f1a582b41c86ef7"
+    "bytes": 36748,
+    "sha256": "301b846a8a3a1d5731b27d51b36b9fbbfa0e5babcb7c29b54528bfc6e579bc15"
   },
   {
     "path": "软件技术基础/90_缓存/pdf-to-markdown/软件技术基础_第4版_扫描版/assets/final/p0001-0180_001.jpg",
@@ -4086,8 +4111,8 @@
   },
   {
     "path": "软件技术基础/README.md",
-    "bytes": 1604,
-    "sha256": "a66333d35f5b6a6de4533f45ba93121a4cdde389d8c9ca249ed880e1888b94e9"
+    "bytes": 2318,
+    "sha256": "849d1778a73193a7ba4acba6358c60c6fcdbed1c2306220c952bcb953108c7a3"
   },
   {
     "path": "软件技术基础/课程口径.md",
